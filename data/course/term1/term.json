@@ -18,6 +18,36 @@
   ]
  },
  "blueprint": [],
+ "wall": {
+  "draft": true,
+  "words": [
+   {
+    "text": "Four-chord loop",
+    "definition": "The same four chords played over and over, underneath a whole song.",
+    "listen": "Let It Be, Lesson 4"
+   },
+   {
+    "text": "Balance",
+    "definition": "How loud each part is next to the others, so the most important part can be heard.",
+    "listen": ""
+   },
+   {
+    "text": "Cover",
+    "definition": "A new version of someone else's song that changes some things and keeps the rest.",
+    "listen": "Lesson 10"
+   }
+  ],
+  "goals": [
+   {
+    "text": "I can play my part through the loop without stopping.",
+    "detail": "You keep going when you slip, and come back in on the next chord."
+   },
+   {
+    "text": "I can name my role in the band and who I listen to.",
+    "detail": "Melody, harmony, bass or groove, and the player you lock in with."
+   }
+  ]
+ },
  "lessons": [
   {
    "number": 1,

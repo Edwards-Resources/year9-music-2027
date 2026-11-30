@@ -8,3 +8,7 @@ __pycache__/
 # existing when the session ends, and the working entry lives in
 # School Master/.claude/launch.json anyway.
 .claude/
+
+# Bump It Up Wall class files hold real student names. Never commit one.
+# (assets/wall/units.json is built from course data and is fine.)
+*wall.json

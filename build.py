@@ -207,12 +207,13 @@ def term_page(site, course, term, current_no, reading_term):
                      f'<div class="plan-scroll">{plots.large(term["n"])}</div>')
     at = S.assessment(a["name"], kind=a["type"], issued=a["issued"], due=a["due"],
                       weighting=a["weighting"])
+    wg = S.words_goals(S.wall_live(term.get("wall")), brief="The wall in class tracks these all term.")
 
     built = sum(1 for l in ls if l.get("body"))
     note = "" if built == len(ls) else f"{built} of {len(ls)} lessons have a page so far."
     sched = S.schedule(term_schedule(term, current_no if live else None), base=base,
                        label="Every lesson", note=note)
-    return S.page(shell_site(site, course), title=term["name"], body=hd + up + plan + at + sched,
+    return S.page(shell_site(site, course), title=term["name"], body=hd + up + plan + wg + at + sched,
                   description=f"{term['name']}, lesson by lesson.",
                   crumbs=[("Home", "/"), (term["name"], None)], nav_current=term["id"],
                   extras=blueprint_card(site, term))
@@ -394,6 +395,11 @@ def main():
     pages += 1
 
     shutil.copytree(ASSETS, os.path.join(OUT, "assets"))
+    # The unit lists for the Bump It Up Wall's teacher window. Built even
+    # before the wall itself is on the site; it names no student.
+    key = shell_site(site, course)["key"]
+    write(["assets", "wall", "units.json"],
+          S.wall_json(key, [S.wall_unit(f'{key}.{t["id"]}', t["name"], S.wall_live(t.get("wall"))) for t in TERMS]))
     open(os.path.join(OUT, ".nojekyll"), "w").close()
 
     total = sum(len(t["lessons"]) for t in TERMS)
