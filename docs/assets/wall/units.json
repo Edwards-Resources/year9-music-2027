@@ -1,5 +1,170 @@
 {
  "version": 1,
  "site": "y9-2027",
- "units": []
+ "units": [
+  {
+   "id": "y9-2027.term1",
+   "name": "Like a Version",
+   "words": [
+    {
+     "id": "y9-2027.term1.w.groove",
+     "text": "Groove",
+     "element": "Duration",
+     "definition": "The combined feel of the drums and bass, and the way it makes the beat sit.",
+     "listen": ""
+    },
+    {
+     "id": "y9-2027.term1.w.chord-progression",
+     "text": "Chord progression",
+     "element": "Pitch",
+     "definition": "The order chords move in, and the pattern that order makes when it repeats.",
+     "listen": "Let It Be, With or Without You and Someone Like You, Lesson 4"
+    },
+    {
+     "id": "y9-2027.term1.w.roman-numerals",
+     "text": "Roman numerals",
+     "element": "Pitch",
+     "definition": "A way of naming a chord by its position in the key rather than by its letter, so a progression can be moved to any key.",
+     "listen": ""
+    },
+    {
+     "id": "y9-2027.term1.w.texture",
+     "text": "Texture",
+     "element": "Texture",
+     "definition": "How many layers of sound there are and how they relate to each other.",
+     "listen": ""
+    },
+    {
+     "id": "y9-2027.term1.w.ensemble-role",
+     "text": "Ensemble role",
+     "element": "Texture",
+     "definition": "What a player is carrying in a texture: melody, harmony, bass or groove.",
+     "listen": ""
+    },
+    {
+     "id": "y9-2027.term1.w.timbre",
+     "text": "Timbre",
+     "element": "Performing media and timbre",
+     "definition": "What makes two instruments or voices sound different when they play the same pitch at the same volume.",
+     "listen": ""
+    },
+    {
+     "id": "y9-2027.term1.w.dynamics",
+     "text": "Dynamics",
+     "element": "Dynamics and expression",
+     "definition": "How loud or soft the music is, and how that changes.",
+     "listen": ""
+    },
+    {
+     "id": "y9-2027.term1.w.balance",
+     "text": "Balance",
+     "element": "Dynamics and expression",
+     "definition": "The relative loudness of the parts in an ensemble, and whether the part that matters can be heard.",
+     "listen": ""
+    },
+    {
+     "id": "y9-2027.term1.w.articulation",
+     "text": "Articulation",
+     "element": "Dynamics and expression",
+     "definition": "How a note is started and released: short, smooth, accented or held.",
+     "listen": ""
+    },
+    {
+     "id": "y9-2027.term1.w.phrasing",
+     "text": "Phrasing",
+     "element": "Dynamics and expression",
+     "definition": "How a performer shapes a line into musical sentences.",
+     "listen": ""
+    },
+    {
+     "id": "y9-2027.term1.w.structure",
+     "text": "Structure",
+     "element": "Structure",
+     "definition": "The order and proportion of a song's sections, most often intro, verse, chorus, bridge and outro.",
+     "listen": ""
+    },
+    {
+     "id": "y9-2027.term1.w.hook",
+     "text": "Hook",
+     "element": "Structure",
+     "definition": "The short, memorable idea a song is built to deliver.",
+     "listen": ""
+    },
+    {
+     "id": "y9-2027.term1.w.cover-version",
+     "text": "Cover version",
+     "element": "Covers",
+     "definition": "A new performance or recording of a song already recorded by somebody else.",
+     "listen": ""
+    },
+    {
+     "id": "y9-2027.term1.w.original",
+     "text": "Original",
+     "element": "Covers",
+     "definition": "The first released version of a song, the one a cover is measured against.",
+     "listen": ""
+    },
+    {
+     "id": "y9-2027.term1.w.arrangement",
+     "text": "Arrangement",
+     "element": "Covers",
+     "definition": "The decisions about who plays what, in what order and with what texture, when a song is prepared for performance.",
+     "listen": ""
+    },
+    {
+     "id": "y9-2027.term1.w.lead-sheet",
+     "text": "Lead sheet",
+     "element": "Reading and writing",
+     "definition": "A single page carrying the melody, the chord symbols and the lyrics of a song, and nothing else.",
+     "listen": ""
+    },
+    {
+     "id": "y9-2027.term1.w.chord-chart",
+     "text": "Chord chart",
+     "element": "Reading and writing",
+     "definition": "A chart of the chords and their order, without the melody written out.",
+     "listen": ""
+    },
+    {
+     "id": "y9-2027.term1.w.well-formed-dot-point",
+     "text": "Well-formed dot point",
+     "element": "Reading and writing",
+     "definition": "One element, what it sounds like and where in the excerpt, then why it is there.",
+     "listen": ""
+    }
+   ],
+   "goals": [
+    {
+     "id": "y9-2027.term1.g.perform-my-cover",
+     "text": "I can perform my cover with control and expression.",
+     "detail": "Tone, timing and expression hold up from start to finish, and the part that matters can be heard."
+    },
+    {
+     "id": "y9-2027.term1.g.follow-a-chart",
+     "text": "I can rehearse from a chord chart or lead sheet.",
+     "detail": "You follow it through a whole song without losing your place, and without a recording."
+    },
+    {
+     "id": "y9-2027.term1.g.spot-the-change",
+     "text": "I can name the element a cover changed.",
+     "detail": "You say which element changed and describe the change accurately."
+    },
+    {
+     "id": "y9-2027.term1.g.dot-point",
+     "text": "I can write a well-formed dot point.",
+     "detail": "It names one feature, says what it sounds like and where, then why it is there."
+    },
+    {
+     "id": "y9-2027.term1.g.fix-in-rehearsal",
+     "text": "I can fix a problem in rehearsal using musical terms.",
+     "detail": "You name the problem in musical terms and run a step that fixes it."
+    },
+    {
+     "id": "y9-2027.term1.g.verse-and-chorus",
+     "text": "I can write a short verse and chorus song in flat.io.",
+     "detail": "The chorus lands as a hook, the verse sounds different, and the rhythm has no missing beats."
+    }
+   ]
+  }
+ ]
 }

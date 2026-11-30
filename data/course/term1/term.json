@@ -19,7 +19,6 @@
  },
  "blueprint": [],
  "wall": {
-  "draft": true,
   "words": [
    {
     "element": "Duration",
