@@ -164,6 +164,425 @@
      "text": "I can write a short verse and chorus song in flat.io.",
      "detail": "The chorus lands as a hook, the verse sounds different, and the rhythm has no missing beats."
     }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "title": "The room becomes a band",
+     "cues": [
+      {
+       "id": "y9-2027.term1.w.ensemble-role",
+       "to": "met_it"
+      },
+      {
+       "id": "y9-2027.term1.w.groove",
+       "to": "met_it"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Safe practice, set-up and pack-down",
+     "cues": []
+    },
+    {
+     "n": 3,
+     "title": "flat.io opens, and the weekly aural routine begins",
+     "cues": []
+    },
+    {
+     "n": 4,
+     "title": "The four-chord loop, heard then played",
+     "cues": [
+      {
+       "id": "y9-2027.term1.w.chord-progression",
+       "to": "met_it"
+      },
+      {
+       "id": "y9-2027.term1.w.roman-numerals",
+       "to": "met_it"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "Reading a chart, reading a lead sheet",
+     "cues": [
+      {
+       "id": "y9-2027.term1.w.lead-sheet",
+       "to": "met_it"
+      },
+      {
+       "id": "y9-2027.term1.w.chord-chart",
+       "to": "met_it"
+      },
+      {
+       "id": "y9-2027.term1.g.follow-a-chart",
+       "to": "met_it"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "title": "AT1 issued, and the first performance to the room",
+     "cues": [
+      {
+       "id": "y9-2027.term1.g.perform-my-cover",
+       "to": "met_it"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "title": "Balance in the room",
+     "cues": [
+      {
+       "id": "y9-2027.term1.w.balance",
+       "to": "met_it"
+      },
+      {
+       "id": "y9-2027.term1.w.dynamics",
+       "to": "met_it"
+      },
+      {
+       "id": "y9-2027.term1.w.texture",
+       "to": "met_it"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "title": "Singing the top line, playing the parts",
+     "cues": [
+      {
+       "id": "y9-2027.term1.w.phrasing",
+       "to": "met_it"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "title": "Aural routine: metre, beat and the chord change",
+     "cues": [
+      {
+       "id": "y9-2027.term1.w.chord-progression",
+       "to": "hear_it"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "title": "Cover versus original: the one changed element",
+     "cues": [
+      {
+       "id": "y9-2027.term1.w.cover-version",
+       "to": "met_it"
+      },
+      {
+       "id": "y9-2027.term1.w.original",
+       "to": "met_it"
+      },
+      {
+       "id": "y9-2027.term1.g.spot-the-change",
+       "to": "met_it"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "title": "ALARM and the well-formed dot point",
+     "cues": [
+      {
+       "id": "y9-2027.term1.w.well-formed-dot-point",
+       "to": "met_it"
+      },
+      {
+       "id": "y9-2027.term1.g.dot-point",
+       "to": "met_it"
+      },
+      {
+       "id": "y9-2027.term1.g.spot-the-change",
+       "to": "explain_it"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "title": "AT1 repertoire locked, and why this song",
+     "cues": [
+      {
+       "id": "y9-2027.term1.w.arrangement",
+       "to": "met_it"
+      },
+      {
+       "id": "y9-2027.term1.w.cover-version",
+       "to": "explain_it"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "title": "What the studio did",
+     "cues": [
+      {
+       "id": "y9-2027.term1.w.timbre",
+       "to": "met_it"
+      },
+      {
+       "id": "y9-2027.term1.w.dynamics",
+       "to": "hear_it"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "title": "A cover from outside the anglophone mainstream",
+     "cues": [
+      {
+       "id": "y9-2027.term1.g.spot-the-change",
+       "to": "explain_it"
+      },
+      {
+       "id": "y9-2027.term1.w.well-formed-dot-point",
+       "to": "explain_it"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "title": "Playing the difference",
+     "cues": [
+      {
+       "id": "y9-2027.term1.w.articulation",
+       "to": "met_it"
+      },
+      {
+       "id": "y9-2027.term1.w.phrasing",
+       "to": "hear_it"
+      },
+      {
+       "id": "y9-2027.term1.g.perform-my-cover",
+       "to": "hear_it"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "title": "Rehearsal that fixes rather than describes",
+     "cues": [
+      {
+       "id": "y9-2027.term1.g.fix-in-rehearsal",
+       "to": "met_it"
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "title": "Recording a rehearsal and listening back",
+     "cues": [
+      {
+       "id": "y9-2027.term1.w.balance",
+       "to": "hear_it"
+      },
+      {
+       "id": "y9-2027.term1.g.dot-point",
+       "to": "hear_it"
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "title": "Feedback round 1",
+     "cues": [
+      {
+       "id": "y9-2027.term1.g.fix-in-rehearsal",
+       "to": "hear_it"
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "title": "Arrangement choices: why this song, played this way",
+     "cues": [
+      {
+       "id": "y9-2027.term1.w.arrangement",
+       "to": "explain_it"
+      },
+      {
+       "id": "y9-2027.term1.w.timbre",
+       "to": "hear_it"
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "title": "Sharing a recording: copyright, permission and identity",
+     "cues": []
+    },
+    {
+     "n": 21,
+     "title": "Feedback round 2, and the run-through",
+     "cues": [
+      {
+       "id": "y9-2027.term1.g.fix-in-rehearsal",
+       "to": "explain_it"
+      },
+      {
+       "id": "y9-2027.term1.g.perform-my-cover",
+       "to": "explain_it"
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "title": "AT1 performances, day 1",
+     "cues": [
+      {
+       "id": "y9-2027.term1.g.perform-my-cover",
+       "to": "own_it"
+      },
+      {
+       "id": "y9-2027.term1.g.follow-a-chart",
+       "to": "own_it"
+      }
+     ]
+    },
+    {
+     "n": 23,
+     "title": "AT1 performances, day 2, and staging",
+     "cues": [
+      {
+       "id": "y9-2027.term1.w.ensemble-role",
+       "to": "own_it"
+      },
+      {
+       "id": "y9-2027.term1.w.arrangement",
+       "to": "own_it"
+      }
+     ]
+    },
+    {
+     "n": 24,
+     "title": "Reflection against the criteria",
+     "cues": [
+      {
+       "id": "y9-2027.term1.g.spot-the-change",
+       "to": "own_it"
+      },
+      {
+       "id": "y9-2027.term1.g.dot-point",
+       "to": "explain_it"
+      }
+     ]
+    },
+    {
+     "n": 25,
+     "title": "Verse and chorus taken apart",
+     "cues": [
+      {
+       "id": "y9-2027.term1.w.structure",
+       "to": "met_it"
+      },
+      {
+       "id": "y9-2027.term1.w.hook",
+       "to": "met_it"
+      }
+     ]
+    },
+    {
+     "n": 26,
+     "title": "The process log opens",
+     "cues": []
+    },
+    {
+     "n": 27,
+     "title": "Choosing a progression and a groove",
+     "cues": [
+      {
+       "id": "y9-2027.term1.w.groove",
+       "to": "explain_it"
+      },
+      {
+       "id": "y9-2027.term1.w.chord-progression",
+       "to": "explain_it"
+      },
+      {
+       "id": "y9-2027.term1.w.roman-numerals",
+       "to": "explain_it"
+      }
+     ]
+    },
+    {
+     "n": 28,
+     "title": "Writing the chorus first",
+     "cues": [
+      {
+       "id": "y9-2027.term1.w.hook",
+       "to": "explain_it"
+      },
+      {
+       "id": "y9-2027.term1.g.verse-and-chorus",
+       "to": "met_it"
+      }
+     ]
+    },
+    {
+     "n": 29,
+     "title": "What the song is about",
+     "cues": []
+    },
+    {
+     "n": 30,
+     "title": "Notating melody over the progression",
+     "cues": [
+      {
+       "id": "y9-2027.term1.g.verse-and-chorus",
+       "to": "hear_it"
+      }
+     ]
+    },
+    {
+     "n": 31,
+     "title": "The verse, and making it different",
+     "cues": [
+      {
+       "id": "y9-2027.term1.w.structure",
+       "to": "explain_it"
+      },
+      {
+       "id": "y9-2027.term1.g.verse-and-chorus",
+       "to": "explain_it"
+      }
+     ]
+    },
+    {
+     "n": 32,
+     "title": "Lyric and music together",
+     "cues": [
+      {
+       "id": "y9-2027.term1.w.phrasing",
+       "to": "own_it"
+      }
+     ]
+    },
+    {
+     "n": 33,
+     "title": "Share and log: closing the term",
+     "cues": [
+      {
+       "id": "y9-2027.term1.g.verse-and-chorus",
+       "to": "own_it"
+      },
+      {
+       "id": "y9-2027.term1.g.dot-point",
+       "to": "own_it"
+      },
+      {
+       "id": "y9-2027.term1.w.structure",
+       "to": "own_it"
+      }
+     ]
+    }
    ]
   }
  ]

@@ -19,7 +19,6 @@
  },
  "blueprint": [],
  "wall": {
-  "cuesDraft": true,
   "words": [
    {
     "element": "Duration",
@@ -204,7 +203,17 @@
       "text": "Role cards"
      }
     ]
-   }
+   },
+   "wall": [
+    {
+     "item": "Ensemble role",
+     "to": "met_it"
+    },
+    {
+     "item": "Groove",
+     "to": "met_it"
+    }
+   ]
   },
   {
    "number": 2,
@@ -478,7 +487,17 @@
       }
      ]
     }
-   }
+   },
+   "wall": [
+    {
+     "item": "Chord progression",
+     "to": "met_it"
+    },
+    {
+     "item": "Roman numerals",
+     "to": "met_it"
+    }
+   ]
   },
   {
    "number": 5,
@@ -562,7 +581,21 @@
       }
      ]
     }
-   }
+   },
+   "wall": [
+    {
+     "item": "Lead sheet",
+     "to": "met_it"
+    },
+    {
+     "item": "Chord chart",
+     "to": "met_it"
+    },
+    {
+     "item": "follow-a-chart",
+     "to": "met_it"
+    }
+   ]
   },
   {
    "number": 6,
@@ -622,7 +655,13 @@
       "text": "Class repertoire"
      }
     ]
-   }
+   },
+   "wall": [
+    {
+     "item": "perform-my-cover",
+     "to": "met_it"
+    }
+   ]
   },
   {
    "number": 7,
@@ -687,7 +726,21 @@
       "text": "Recording device for playback comparison"
      }
     ]
-   }
+   },
+   "wall": [
+    {
+     "item": "Balance",
+     "to": "met_it"
+    },
+    {
+     "item": "Dynamics",
+     "to": "met_it"
+    },
+    {
+     "item": "Texture",
+     "to": "met_it"
+    }
+   ]
   },
   {
    "number": 8,
@@ -747,7 +800,13 @@
       "text": "Class repertoire in two parts"
      }
     ]
-   }
+   },
+   "wall": [
+    {
+     "item": "Phrasing",
+     "to": "met_it"
+    }
+   ]
   },
   {
    "number": 9,
@@ -806,7 +865,13 @@
       "text": "Aural routine sheet 3"
      }
     ]
-   }
+   },
+   "wall": [
+    {
+     "item": "Chord progression",
+     "to": "hear_it"
+    }
+   ]
   },
   {
    "number": 10,
@@ -865,7 +930,21 @@
       "text": "Comparison table"
      }
     ]
-   }
+   },
+   "wall": [
+    {
+     "item": "Cover version",
+     "to": "met_it"
+    },
+    {
+     "item": "Original",
+     "to": "met_it"
+    },
+    {
+     "item": "spot-the-change",
+     "to": "met_it"
+    }
+   ]
   },
   {
    "number": 11,
@@ -953,7 +1032,21 @@
       }
      ]
     }
-   }
+   },
+   "wall": [
+    {
+     "item": "Well-formed dot point",
+     "to": "met_it"
+    },
+    {
+     "item": "dot-point",
+     "to": "met_it"
+    },
+    {
+     "item": "spot-the-change",
+     "to": "explain_it"
+    }
+   ]
   },
   {
    "number": 12,
@@ -1012,7 +1105,17 @@
       "text": "Interpretation listening set"
      }
     ]
-   }
+   },
+   "wall": [
+    {
+     "item": "Arrangement",
+     "to": "met_it"
+    },
+    {
+     "item": "Cover version",
+     "to": "explain_it"
+    }
+   ]
   },
   {
    "number": 13,
@@ -1071,7 +1174,17 @@
       "text": "Playback with headphones"
      }
     ]
-   }
+   },
+   "wall": [
+    {
+     "item": "Timbre",
+     "to": "met_it"
+    },
+    {
+     "item": "Dynamics",
+     "to": "hear_it"
+    }
+   ]
   },
   {
    "number": 14,
@@ -1133,7 +1246,17 @@
       "text": "Global music culture listening set"
      }
     ]
-   }
+   },
+   "wall": [
+    {
+     "item": "spot-the-change",
+     "to": "explain_it"
+    },
+    {
+     "item": "Well-formed dot point",
+     "to": "explain_it"
+    }
+   ]
   },
   {
    "number": 15,
@@ -1193,7 +1316,21 @@
       "text": "Annotated charts"
      }
     ]
-   }
+   },
+   "wall": [
+    {
+     "item": "Articulation",
+     "to": "met_it"
+    },
+    {
+     "item": "Phrasing",
+     "to": "hear_it"
+    },
+    {
+     "item": "perform-my-cover",
+     "to": "hear_it"
+    }
+   ]
   },
   {
    "number": 16,
@@ -1275,7 +1412,13 @@
       }
      ]
     }
-   }
+   },
+   "wall": [
+    {
+     "item": "fix-in-rehearsal",
+     "to": "met_it"
+    }
+   ]
   },
   {
    "number": 17,
@@ -1335,7 +1478,17 @@
       "text": "Headphones"
      }
     ]
-   }
+   },
+   "wall": [
+    {
+     "item": "Balance",
+     "to": "hear_it"
+    },
+    {
+     "item": "dot-point",
+     "to": "hear_it"
+    }
+   ]
   },
   {
    "number": 18,
@@ -1400,7 +1553,13 @@
       "text": "Feedback proforma"
      }
     ]
-   }
+   },
+   "wall": [
+    {
+     "item": "fix-in-rehearsal",
+     "to": "hear_it"
+    }
+   ]
   },
   {
    "number": 19,
@@ -1465,7 +1624,17 @@
       "text": "Arrangement decision sheet"
      }
     ]
-   }
+   },
+   "wall": [
+    {
+     "item": "Arrangement",
+     "to": "explain_it"
+    },
+    {
+     "item": "Timbre",
+     "to": "hear_it"
+    }
+   ]
   },
   {
    "number": 20,
@@ -1602,7 +1771,17 @@
       "text": "Running order"
      }
     ]
-   }
+   },
+   "wall": [
+    {
+     "item": "fix-in-rehearsal",
+     "to": "explain_it"
+    },
+    {
+     "item": "perform-my-cover",
+     "to": "explain_it"
+    }
+   ]
   },
   {
    "number": 22,
@@ -1667,7 +1846,17 @@
       "text": "Running order"
      }
     ]
-   }
+   },
+   "wall": [
+    {
+     "item": "perform-my-cover",
+     "to": "own_it"
+    },
+    {
+     "item": "follow-a-chart",
+     "to": "own_it"
+    }
+   ]
   },
   {
    "number": 23,
@@ -1727,7 +1916,17 @@
       "text": "Recording setup"
      }
     ]
-   }
+   },
+   "wall": [
+    {
+     "item": "Ensemble role",
+     "to": "own_it"
+    },
+    {
+     "item": "Arrangement",
+     "to": "own_it"
+    }
+   ]
   },
   {
    "number": 24,
@@ -1790,7 +1989,17 @@
       "text": "Performance video"
      }
     ]
-   }
+   },
+   "wall": [
+    {
+     "item": "spot-the-change",
+     "to": "own_it"
+    },
+    {
+     "item": "dot-point",
+     "to": "explain_it"
+    }
+   ]
   },
   {
    "number": 25,
@@ -1871,7 +2080,17 @@
       }
      ]
     }
-   }
+   },
+   "wall": [
+    {
+     "item": "Structure",
+     "to": "met_it"
+    },
+    {
+     "item": "Hook",
+     "to": "met_it"
+    }
+   ]
   },
   {
    "number": 26,
@@ -2010,7 +2229,21 @@
       "text": "Drum loop bank"
      }
     ]
-   }
+   },
+   "wall": [
+    {
+     "item": "Groove",
+     "to": "explain_it"
+    },
+    {
+     "item": "Chord progression",
+     "to": "explain_it"
+    },
+    {
+     "item": "Roman numerals",
+     "to": "explain_it"
+    }
+   ]
   },
   {
    "number": 28,
@@ -2073,7 +2306,17 @@
       "text": "Headphones"
      }
     ]
-   }
+   },
+   "wall": [
+    {
+     "item": "Hook",
+     "to": "explain_it"
+    },
+    {
+     "item": "verse-and-chorus",
+     "to": "met_it"
+    }
+   ]
   },
   {
    "number": 29,
@@ -2222,7 +2465,13 @@
       }
      ]
     }
-   }
+   },
+   "wall": [
+    {
+     "item": "verse-and-chorus",
+     "to": "hear_it"
+    }
+   ]
   },
   {
    "number": 31,
@@ -2285,7 +2534,17 @@
       "text": "Playback speakers"
      }
     ]
-   }
+   },
+   "wall": [
+    {
+     "item": "Structure",
+     "to": "explain_it"
+    },
+    {
+     "item": "verse-and-chorus",
+     "to": "explain_it"
+    }
+   ]
   },
   {
    "number": 32,
@@ -2348,7 +2607,13 @@
       "text": "Process log"
      }
     ]
-   }
+   },
+   "wall": [
+    {
+     "item": "Phrasing",
+     "to": "own_it"
+    }
+   ]
   },
   {
    "number": 33,
@@ -2411,7 +2676,21 @@
       "text": "Process log"
      }
     ]
-   }
+   },
+   "wall": [
+    {
+     "item": "verse-and-chorus",
+     "to": "own_it"
+    },
+    {
+     "item": "dot-point",
+     "to": "own_it"
+    },
+    {
+     "item": "Structure",
+     "to": "own_it"
+    }
+   ]
   }
  ]
 }
