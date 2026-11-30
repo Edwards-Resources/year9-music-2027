@@ -1829,151 +1829,211 @@
   {
    "number": 25,
    "week": 9,
-   "title": "Arranging an Australian work",
-   "contentCode": "C13",
-   "contentPoint": "Adapting or arranging for new purposes",
+   "title": "Motif: the smallest usable idea",
+   "contentCode": "C1",
+   "contentPoint": "Compositional devices to generate material",
    "assessmentEvent": false,
    "outcomes": [
     "MU5-COM-01",
     "MU5-COM-02"
    ],
-   "intention": "We are learning to arrange an existing work for a different purpose and audience.",
+   "intention": "We are learning to generate musical material from a small idea.",
    "criteria": [
-    "I can plan an arrangement that suits the players in this room."
+    "I can write a motif and develop it using at least two devices."
    ],
    "steps": [
-    "An Australian work from the term's repertoire arranged for the people and instruments actually in the room.",
-    "What changes when the forces change: register, texture, who carries the melody and what is lost.",
-    "Arrangement plan drafted and logged."
+    "What a motif is and what makes one usable: short, distinctive, and able to survive being changed.",
+    "Compositional devices for generating material from a motif: repetition, sequence, inversion, augmentation, fragmentation.",
+    "Students generate four motifs in flat.io and keep the two that survive development."
    ],
    "resources": [
-    "Charts.",
-    "Instrument range charts.",
-    "Process log."
+    "flat.io.",
+    "Device reference sheet.",
+    "Screen and game listening set."
    ],
-   "enduring": "Arranging is a decision about purpose, audience and forces.",
+   "enduring": "A motif is built to be developed, not to be finished.",
    "body": {
-    "lead": "We are learning to arrange an existing work for a different purpose and audience.",
-    "repertoire": "Music of Australia",
-    "bring": "Process log",
+    "lead": "We are learning to generate musical material from a small idea.",
+    "repertoire": "Popular music",
+    "bring": "Headphones",
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Take an Australian work from this term and arrange it for the people and instruments in this room."
+      "text": "A motif is a short, distinctive idea that can survive being changed. I'll play four of them and you decide which one would still be interesting after twenty bars."
      },
      {
       "kind": "In the room",
-      "text": "What changes when the instruments change? Think about register, texture, who carries the melody and what gets lost along the way."
+      "text": "We look at the devices that get more music out of a motif. They are repetition, sequence, inversion, augmentation and fragmentation, and I'll show each one on the same three notes."
      },
      {
-      "kind": "On your own",
-      "text": "Draft your arrangement plan and log it. The plan should say who it's for, what it's for and which instruments play it."
+      "kind": "In flat.io",
+      "text": "Write four motifs of your own and develop each one twice. Keep the two that held up best."
      }
     ],
     "criteria": [
-     "I can plan an arrangement that suits the players in this room.",
-     "I can say what my arrangement loses as well as what it gains."
-    ],
-    "listen": [
-     {
-      "title": "Great Southern Land",
-      "meta": "Icehouse",
-      "embed": "IOBd0PwQouE"
-     }
+     "I can write a motif that is short and distinctive.",
+     "I can develop it using at least two devices."
     ],
     "patched": [
      {
       "n": "R1",
-      "text": "Charts"
+      "text": "flat.io"
      },
      {
       "n": "R2",
-      "text": "Instrument range charts"
+      "text": "Device reference sheet"
      },
      {
       "n": "R3",
-      "text": "Process log"
+      "text": "Screen and game listening set"
      }
-    ]
+    ],
+    "explain": {
+     "title": "Five ways to develop a motif",
+     "body": [
+      {
+       "p": "A motif is a short idea of a few notes. It's distinctive enough to recognise and simple enough to be changed twenty times over. The five devices below let you get those twenty changes out of it without writing new material."
+      },
+      {
+       "ul": [
+        "**Repetition.** The motif comes back unchanged. It's the easy option, so use it to set up the idea before you do anything else to it.",
+        "**Sequence.** The motif repeats at a different pitch and keeps its shape.",
+        "**Inversion.** Every interval flips direction, so a rise becomes a fall of the same size. The rhythm stays the same and the shape turns upside down.",
+        "**Augmentation.** Every note value gets longer, usually twice as long. It's the same tune, but slower and heavier.",
+        "**Fragmentation.** You keep only part of the motif, usually the most distinctive part, and repeat it on its own."
+       ]
+      },
+      {
+       "p": "A motif that works with all five is short, has a clear rhythm and doesn't depend on one register to make sense. Before you decide a new motif is worth developing, run it through all five in your head. If none of them do anything interesting to it, the motif is probably the problem."
+      }
+     ]
+    }
    }
   },
   {
    "number": 26,
    "week": 9,
-   "title": "Protocols when arranging",
-   "contentCode": "C17",
-   "contentPoint": "Cultural significance and protocols in composing",
+   "title": "Leitmotif: an idea attached to something",
+   "contentCode": "C1",
+   "contentPoint": "Compositional devices to generate material",
    "assessmentEvent": false,
    "outcomes": [
     "MU5-COM-01",
     "MU5-COM-02"
    ],
-   "intention": "We are learning to apply protocols when we adapt somebody else's music.",
+   "intention": "We are learning how a motif can carry meaning across a whole work.",
    "criteria": [
-    "I can check my arrangement against the protocols and say what I may not change."
+    "I can transform a motif so it means something different but stays recognisable."
    ],
    "steps": [
-    "Cultural significance and respectful protocols applied to arranging, including what may not be arranged and why.",
-    "Permission, attribution and intellectual property in a real case.",
-    "Each arrangement plan checked against the protocols before work continues."
+    "Leitmotif as a technique: a motif attached to a character, place or idea, and changed as that thing changes.",
+    "Two contrasting screen works from the register examined for how the leitmotif is transformed.",
+    "Students attach one of their motifs to a character and write two transformations of it."
    ],
    "resources": [
-    "Protocol checklist.",
-    "Consultation guidance.",
-    "Process log."
+    "flat.io.",
+    "Listening set from the repertoire register."
    ],
-   "enduring": "Some material may be studied and not adapted, and knowing the difference is the skill.",
+   "enduring": "The same idea, changed, is how music tells a story over time.",
    "body": {
-    "lead": "We are learning to apply protocols when we adapt somebody else's music.",
-    "repertoire": "Music of Australia",
-    "bring": "Process log",
+    "lead": "We are learning how a motif can carry meaning across a whole work.",
+    "repertoire": "Art music",
+    "bring": "Headphones",
     "clauses": [
      {
       "kind": "In the room",
-      "text": "We apply significance and the protocols to arranging. You can study some music without being allowed to adapt it, and you need to know which is which."
+      "text": "A leitmotif is a motif attached to a character, a place or an idea. It changes as that thing changes, and being attached to something is what gives it meaning."
      },
      {
       "kind": "In the room",
-      "text": "We look at permission, attribution and intellectual property in a real case."
+      "text": "We look at how two screen works transform the same idea, starting with Interstellar and then Howl's Moving Castle. What stays the same so you can still recognise it, and what changes?"
      },
      {
-      "kind": "On your own",
-      "text": "I check your plan against the protocols before you put any more work into it."
+      "kind": "In flat.io",
+      "text": "Attach one of your motifs to a character and write two transformations of it. We should still be able to recognise the character in both."
      }
     ],
     "criteria": [
-     "I can check my arrangement against the protocols.",
-     "I can say what I may not change."
+     "I can transform a motif so it means something different.",
+     "I can keep it recognisable while I change it."
     ],
+    "listen": [],
     "patched": [
      {
       "n": "R1",
-      "text": "Protocol checklist"
+      "text": "flat.io"
      },
      {
       "n": "R2",
-      "text": "Consultation guidance"
-     },
-     {
-      "n": "R3",
-      "text": "Process log"
+      "text": "Listening set from the repertoire register"
      }
     ],
-    "explain": {
-     "title": "Can you study it, or adapt it too?",
-     "body": [
+    "guide": {
+     "brief": "In each of these screen works, listen to one idea as it grows. Press a name to play it from the start, or press a time to jump to that moment.",
+     "works": [
       {
-       "p": "Some music can be studied and talked about but not adapted or performed differently from how it was made. You have to work out which situation you're in each time. It isn't a rule you can learn off by heart."
-      },
-      {
-       "ul": [
-        "**Permission covers what you do with a work.** Being able to hear a work, or having studied it under the protocols, doesn't mean you're allowed to arrange it. Those are two separate permissions.",
-        "**Your arrangement still needs attribution after you change it.** You still credit the original creator and the tradition or community it comes from, even if you change the instruments or the style.",
-        "**Intellectual property here isn't just copyright.** Some music is owned by a community and has cultural protocols that apply whoever holds the copyright. If your plan only checks copyright, it has checked the wrong thing."
+       "title": "Cornfield Chase",
+       "meta": "Hans Zimmer, 2014",
+       "embed": "JuSsvM8B4Jc",
+       "cues": [
+        {
+         "at": 2,
+         "text": "Here's the idea on its own, with almost nothing else in the texture. This is what has to stay recognisable."
+        },
+        {
+         "at": 43,
+         "text": "This is the first big step up. The texture roughly triples in level here. The idea hasn't changed, only what's built around it."
+        },
+        {
+         "at": 85,
+         "text": "This is the second step up. It's louder again and more of the orchestra is carrying it."
+        },
+        {
+         "at": 115,
+         "text": "This is the loudest the piece gets. A few seconds later it stops without resolving."
+        }
        ]
       },
       {
-       "p": "That's why we check before you put work into the arrangement. A plan is easy to change. A finished arrangement of something that shouldn't have been adapted isn't."
+       "title": "Merry-Go-Round of Life",
+       "meta": "Joe Hisaishi, 2004",
+       "embed": "2pQKqQ9sG50",
+       "cues": [
+        {
+         "at": 2,
+         "text": "Here's the theme on its own, quiet and plain. Everything after this is the same tune with more weight on it."
+        },
+        {
+         "at": 69,
+         "text": "There's a clear step up in level here. The tune hasn't changed, but the ensemble around it has grown."
+        },
+        {
+         "at": 118,
+         "text": "It gets louder again, and this time it stays at that level instead of dropping straight back."
+        },
+        {
+         "at": 150,
+         "text": "This is the fullest the piece gets. It's the same theme as the opening. It sounds far heavier, but you can still recognise the shape."
+        }
+       ]
+      }
+     ]
+    },
+    "explain": {
+     "title": "What has to stay the same in a leitmotif?",
+     "body": [
+      {
+       "p": "A motif becomes a leitmotif when it's attached to something specific, like a character, a place or an idea, and changes as that thing changes. That link is what makes it mean something. Without it, it's just a tune that keeps coming back."
+      },
+      {
+       "ul": [
+        "**Something has to stay constant.** Pick a feature, such as a rhythm, an interval shape or a contour. It has to stay the same through every transformation, or the audience loses track of it and the leitmotif stops working.",
+        "**Everything else can change.** Tempo, orchestration, harmony, dynamics and even the key can all change around that feature without breaking the link.",
+        "**The transformation has to mean something.** If a leitmotif is slowed down and darkened when its character is in danger, it's doing a job. If you make the same change for no dramatic reason, it's just variation."
+       ]
+      },
+      {
+       "p": "Ask whether a listener who doesn't know the plot could still tell this is the same idea, changed. If they'd hear it as a new idea that happens to share a few notes, it isn't working. Keep the constant feature simple enough to last through four or five transformations and specific enough that nobody could mistake it for something else."
       }
      ]
     }
@@ -1982,63 +2042,68 @@
   {
    "number": 27,
    "week": 9,
-   "title": "Arrangement workshop, draft 1",
-   "contentCode": "C13",
-   "contentPoint": "Adapting or arranging for new purposes",
+   "title": "AT4 issued, with the blueprint",
+   "contentCode": "C8",
+   "contentPoint": "Conventions of styles and media combined",
    "assessmentEvent": false,
    "outcomes": [
     "MU5-COM-01",
     "MU5-COM-02"
    ],
-   "intention": "We are learning to test an arrangement by playing it.",
+   "intention": "We are learning what AT4 asks for and what it supplies.",
    "criteria": [
-    "I can identify what is not working in my arrangement once I hear it."
+    "I can explain what is given to me in this task and what I have to bring."
    ],
    "steps": [
-    "First draft played in the room, badly, and fixed in front of the class.",
-    "The gap between the plan and the sound identified and closed.",
-    "Log entry on what changed when the arrangement was first heard."
+    "Assessment Task 4 issued: a cue composed in flat.io, with the process log and a 250-word rationale, due Term 4 Week 4. No holiday work is expected.",
+    "The scaffolding handed over with it: the timing sheet with the hit points marked, the flat.io template and the motif bank. The harmonic frame is not supplied.",
+    "How conventions of different media combine, and which convention each student is writing inside."
    ],
    "resources": [
-    "Room kit.",
-    "Draft parts.",
-    "Process log."
+    "AT4 notification and criteria.",
+    "Timing sheet.",
+    "flat.io template.",
+    "Motif bank."
    ],
-   "enduring": "An arrangement is a hypothesis until somebody plays it.",
+   "enduring": "Conventions of different styles and media can be combined to create meaning.",
    "body": {
-    "lead": "We are learning to test an arrangement by playing it.",
-    "bring": "Instrument and log",
-    "plot": "band",
+    "lead": "We are learning what AT4 asks for and what it supplies.",
+    "repertoire": "Popular music",
+    "bring": "Process log",
     "clauses": [
      {
-      "kind": "With the band",
-      "text": "We play the first drafts in the room. They'll sound rough and we fix them in front of everyone. You don't know if an arrangement works until somebody plays it."
+      "kind": "In the room",
+      "text": "Assessment Task 4 is handed out today. You compose a cue in flat.io and write a process log and a 250-word rationale. It's due in Term 4 Week 4. You don't need to work on it over the holidays."
      },
      {
       "kind": "In the room",
-      "text": "Find the gap between your plan and the sound by listening. Reading the parts again won't show you."
+      "text": "You get the timing sheet with the hit points already marked, the flat.io template and the motif bank. I've left out the harmonic frame on purpose."
      },
      {
       "kind": "On your own",
-      "text": "In your log, write what you changed as soon as you heard the draft played."
+      "text": "Read the criteria and mark the line you're least sure about. Ask me about it before the holidays. Don't leave it until the week it's due."
      }
     ],
     "criteria": [
-     "I can identify what is not working once I hear it.",
-     "I can fix one of those things before the next draft."
+     "I can explain what this task gives me.",
+     "I can say what I have to bring myself."
     ],
     "patched": [
      {
       "n": "R1",
-      "text": "Room kit"
+      "text": "AT4 notification and criteria"
      },
      {
       "n": "R2",
-      "text": "Draft parts"
+      "text": "Timing sheet"
      },
      {
       "n": "R3",
-      "text": "Process log"
+      "text": "flat.io template"
+     },
+     {
+      "n": "R4",
+      "text": "Motif bank"
      }
     ]
    }
@@ -2046,128 +2111,163 @@
   {
    "number": 28,
    "week": 10,
-   "title": "Arrangement workshop, draft 2",
-   "contentCode": "C13",
-   "contentPoint": "Adapting or arranging for new purposes",
+   "title": "Why game music loops and film music does not",
+   "contentCode": "L11",
+   "contentPoint": "Musical context and purpose",
    "assessmentEvent": false,
    "outcomes": [
-    "MU5-COM-01",
-    "MU5-COM-02"
+    "MU5-LIS-01",
+    "MU5-LIS-02"
    ],
-   "intention": "We are learning to refine an arrangement through rehearsal.",
+   "intention": "We are learning how a piece of music's purpose shapes what it is.",
    "criteria": [
-    "I can bring my arrangement to a standard the class can perform."
+    "I can explain how the purpose of a cue changes the way it is written."
    ],
    "steps": [
-    "Second draft rehearsed, with the fixes from draft one applied.",
-    "Balance, entries and endings rehearsed as they were in Term 1.",
-    "Final parts printed and the running order set."
+    "The relationship between context and purpose: a film cue is written once for a fixed length; a game loop is written for an unknown one.",
+    "Two excerpts compared for how each solves its own problem.",
+    "Written response: one dot point on purpose and one on a musical feature that serves it."
    ],
    "resources": [
-    "Room kit.",
-    "Revised parts.",
-    "Running order."
+    "Listening set.",
+    "ALARM matrix.",
+    "Comparison sheet."
    ],
-   "enduring": "The second draft is where the arrangement becomes playable.",
+   "enduring": "Context and purpose are musical facts, not background information.",
    "body": {
-    "lead": "We are learning to refine an arrangement through rehearsal.",
-    "bring": "Instrument and printed parts",
-    "plot": "band",
+    "lead": "We are learning how a piece of music's purpose shapes what it is.",
+    "repertoire": "Popular music",
+    "bring": "Headphones",
     "clauses": [
      {
-      "kind": "With the band",
-      "text": "Rehearse the second draft with the fixes from draft one. Focus on balance, entries and endings, like in Term 1."
+      "kind": "In the room",
+      "text": "A film cue is written once to a length someone else has set. Nobody knows how long a game loop will play for, because it ends when the player leaves."
      },
      {
       "kind": "In the room",
-      "text": "Print your final parts and we'll set the running order."
+      "text": "We compare how two excerpts each solve their own problem, and we name each solution as a musical decision."
      },
      {
       "kind": "On your own",
-      "text": "Mark the roadmap on your own part so nobody has to count bars in the performance."
+      "text": "Write two dot points. One is on what the music is for and the other is on a musical feature that serves it."
      }
     ],
     "criteria": [
-     "I can bring my arrangement to a standard the class can perform.",
-     "I can rehearse a fix rather than describe one."
+     "I can explain how purpose changes the way a cue is written.",
+     "I can name a musical feature that serves the purpose."
+    ],
+    "listen": [
+     {
+      "title": "Cornfield Chase",
+      "artist": "Hans Zimmer",
+      "meta": "Zimmer, 2014",
+      "embed": "JuSsvM8B4Jc"
+     },
+     {
+      "title": "First Steps",
+      "artist": "Lena Raine",
+      "meta": "Celeste, 2018",
+      "embed": "N8OHSXvneOE"
+     }
     ],
     "patched": [
      {
       "n": "R1",
-      "text": "Room kit"
+      "text": "Listening set"
      },
      {
       "n": "R2",
-      "text": "Revised parts"
+      "text": "ALARM matrix"
      },
      {
       "n": "R3",
-      "text": "Running order"
+      "text": "Comparison sheet"
      }
-    ]
+    ],
+    "explain": {
+     "title": "Fixed length or no fixed length",
+     "body": [
+      {
+       "p": "A film composer knows exactly how long a cue has to be before they write a note, because the picture is locked. A game composer writing a loop doesn't. The player decides how long that moment lasts, and the music has to keep working for however long that is."
+      },
+      {
+       "ul": [
+        "**Film music is written once for a fixed length.** You can place every gesture to land on an exact second, because that second isn't going to move.",
+        "**Game music is written to repeat indefinitely.** It can't build to an ending, or the ending arrives while the player is still exploring. It has to feel complete at any moment it might stop.",
+        "**The seam has to disappear.** A loop's last bar has to lead back into its first bar without a listener noticing the join. Film music never has to solve that problem."
+       ]
+      },
+      {
+       "p": "Neither one is harder. They're solving different problems. A film composer has to be precise against a fixed clock. A game composer has to write something with no natural ending and make that feel like a strength."
+      }
+     ]
+    }
    }
   },
   {
    "number": 29,
    "week": 10,
-   "title": "Arrangements performed to the class",
-   "contentCode": "P14",
-   "contentPoint": "Interpreting a range of genres and styles",
+   "title": "Adaptive music, layered stems and the stinger",
+   "contentCode": "L11",
+   "contentPoint": "Musical context and purpose",
    "assessmentEvent": false,
    "outcomes": [
-    "MU5-PER-01",
-    "MU5-PER-02"
+    "MU5-LIS-01",
+    "MU5-LIS-02"
    ],
-   "intention": "We are learning to interpret and present a work we have arranged.",
+   "intention": "We are learning how music can change in response to what a player does.",
    "criteria": [
-    "I can present my arrangement and explain the decisions in it."
+    "I can write two layers that work alone and together."
    ],
    "steps": [
-    "Arrangements performed to the class, unmarked, with the attribution stated before each.",
-    "Each arranger says in one sentence what they changed and why.",
-    "Recorded for the process log and for the evidence file."
+    "How game music changes with the player: layered stems added and removed, and stingers triggered by events.",
+    "One game score examined for how the layers are built so that any combination works.",
+    "Students build a two-layer loop in flat.io where either layer works alone."
    ],
    "resources": [
-    "Room kit.",
-    "Recording device.",
-    "Attribution notes."
+    "flat.io.",
+    "Game audio listening set.",
+    "Headphones."
    ],
-   "enduring": "Presenting the reasoning is part of presenting the work.",
+   "enduring": "Adaptive music is a form problem before it is a technology problem.",
    "body": {
-    "lead": "We are learning to interpret and present a work we have arranged.",
-    "repertoire": "Music of Australia",
-    "bring": "Your instrument",
-    "plot": "band",
+    "lead": "We are learning how music can change in response to what a player does.",
+    "repertoire": "Popular music",
+    "bring": "Headphones",
     "clauses": [
      {
-      "kind": "With the band",
-      "text": "Each arrangement is played to the class. It isn't marked. Say the attribution out loud before you start."
+      "kind": "In the room",
+      "text": "Game music changes while you play. Layers come in and drop out as the situation changes, and a stinger is triggered by a single event."
      },
      {
       "kind": "In the room",
-      "text": "Each arranger says one sentence about what they changed and why. Explaining your choices is part of presenting your work."
+      "text": "We take one score apart layer by layer. Every layer was written so that any combination of them still works."
      },
      {
-      "kind": "On your own",
-      "text": "We record them for your process log and the evidence file."
+      "kind": "In flat.io",
+      "text": "Build a two-layer loop where either layer works on its own, then play them together and check that nothing collides."
      }
     ],
     "criteria": [
-     "I can present my arrangement.",
-     "I can explain one decision in it."
+     "I can write two layers that work on their own.",
+     "I can make them work together as well."
+    ],
+    "listen": [
+     {
+      "title": "First Steps",
+      "artist": "Lena Raine",
+      "meta": "Celeste, 2018",
+      "embed": "N8OHSXvneOE"
+     }
     ],
     "patched": [
      {
       "n": "R1",
-      "text": "Room kit"
+      "text": "flat.io"
      },
      {
       "n": "R2",
-      "text": "Recording device"
-     },
-     {
-      "n": "R3",
-      "text": "Attribution notes"
+      "text": "Game audio listening set"
      }
     ]
    }
@@ -2212,7 +2312,7 @@
      },
      {
       "kind": "In the room",
-      "text": "To finish the term, read back the answer you wrote in Week 1. Then we talk about Term 4, where your writing turns into a rationale."
+      "text": "To finish the term, read back the answer you wrote in Week 1. Then we talk about the AT4 rationale, where this kind of writing explains your own music."
      }
     ],
     "criteria": [

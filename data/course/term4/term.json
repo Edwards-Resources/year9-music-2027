@@ -8,8 +8,8 @@
   "no": 4,
   "name": "AT4: Level Up",
   "type": "Composed cue, process log and rationale",
-  "issued": "Week 2",
-  "due": "Week 8",
+  "issued": "Term 3 Week 9",
+  "due": "Week 4",
   "weighting": "25%",
   "marks": 20,
   "outcomes": [
@@ -23,452 +23,6 @@
   {
    "number": 1,
    "week": 1,
-   "title": "Motif: the smallest usable idea",
-   "contentCode": "C1",
-   "contentPoint": "Compositional devices to generate material",
-   "assessmentEvent": false,
-   "outcomes": [
-    "MU5-COM-01",
-    "MU5-COM-02"
-   ],
-   "intention": "We are learning to generate musical material from a small idea.",
-   "criteria": [
-    "I can write a motif and develop it using at least two devices."
-   ],
-   "steps": [
-    "What a motif is and what makes one usable: short, distinctive, and able to survive being changed.",
-    "Compositional devices for generating material from a motif: repetition, sequence, inversion, augmentation, fragmentation.",
-    "Students generate four motifs in flat.io and keep the two that survive development."
-   ],
-   "resources": [
-    "flat.io.",
-    "Device reference sheet.",
-    "Screen and game listening set."
-   ],
-   "enduring": "A motif is built to be developed, not to be finished.",
-   "body": {
-    "lead": "We are learning to generate musical material from a small idea.",
-    "repertoire": "Popular music",
-    "bring": "Headphones",
-    "clauses": [
-     {
-      "kind": "In the room",
-      "text": "A motif is a short, distinctive idea that can survive being changed. I'll play four of them and you decide which one would still be interesting after twenty bars."
-     },
-     {
-      "kind": "In the room",
-      "text": "We look at the devices that get more music out of a motif. They are repetition, sequence, inversion, augmentation and fragmentation, and I'll show each one on the same three notes."
-     },
-     {
-      "kind": "In flat.io",
-      "text": "Write four motifs of your own and develop each one twice. Keep the two that held up best."
-     }
-    ],
-    "criteria": [
-     "I can write a motif that is short and distinctive.",
-     "I can develop it using at least two devices."
-    ],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "flat.io"
-     },
-     {
-      "n": "R2",
-      "text": "Device reference sheet"
-     },
-     {
-      "n": "R3",
-      "text": "Screen and game listening set"
-     }
-    ],
-    "explain": {
-     "title": "Five ways to develop a motif",
-     "body": [
-      {
-       "p": "A motif is a short idea of a few notes. It's distinctive enough to recognise and simple enough to be changed twenty times over. The five devices below let you get those twenty changes out of it without writing new material."
-      },
-      {
-       "ul": [
-        "**Repetition.** The motif comes back unchanged. It's the easy option, so use it to set up the idea before you do anything else to it.",
-        "**Sequence.** The motif repeats at a different pitch and keeps its shape.",
-        "**Inversion.** Every interval flips direction, so a rise becomes a fall of the same size. The rhythm stays the same and the shape turns upside down.",
-        "**Augmentation.** Every note value gets longer, usually twice as long. It's the same tune, but slower and heavier.",
-        "**Fragmentation.** You keep only part of the motif, usually the most distinctive part, and repeat it on its own."
-       ]
-      },
-      {
-       "p": "A motif that works with all five is short, has a clear rhythm and doesn't depend on one register to make sense. Before you decide a new motif is worth developing, run it through all five in your head. If none of them do anything interesting to it, the motif is probably the problem."
-      }
-     ]
-    }
-   }
-  },
-  {
-   "number": 2,
-   "week": 1,
-   "title": "Leitmotif: an idea attached to something",
-   "contentCode": "C1",
-   "contentPoint": "Compositional devices to generate material",
-   "assessmentEvent": false,
-   "outcomes": [
-    "MU5-COM-01",
-    "MU5-COM-02"
-   ],
-   "intention": "We are learning how a motif can carry meaning across a whole work.",
-   "criteria": [
-    "I can transform a motif so it means something different but stays recognisable."
-   ],
-   "steps": [
-    "Leitmotif as a technique: a motif attached to a character, place or idea, and changed as that thing changes.",
-    "Two contrasting screen works from the register examined for how the leitmotif is transformed.",
-    "Students attach one of their motifs to a character and write two transformations of it."
-   ],
-   "resources": [
-    "flat.io.",
-    "Listening set from the repertoire register."
-   ],
-   "enduring": "The same idea, changed, is how music tells a story over time.",
-   "body": {
-    "lead": "We are learning how a motif can carry meaning across a whole work.",
-    "repertoire": "Art music",
-    "bring": "Headphones",
-    "clauses": [
-     {
-      "kind": "In the room",
-      "text": "A leitmotif is a motif attached to a character, a place or an idea. It changes as that thing changes, and being attached to something is what gives it meaning."
-     },
-     {
-      "kind": "In the room",
-      "text": "We look at how two screen works transform the same idea, starting with Interstellar and then Howl's Moving Castle. What stays the same so you can still recognise it, and what changes?"
-     },
-     {
-      "kind": "In flat.io",
-      "text": "Attach one of your motifs to a character and write two transformations of it. We should still be able to recognise the character in both."
-     }
-    ],
-    "criteria": [
-     "I can transform a motif so it means something different.",
-     "I can keep it recognisable while I change it."
-    ],
-    "listen": [],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "flat.io"
-     },
-     {
-      "n": "R2",
-      "text": "Listening set from the repertoire register"
-     }
-    ],
-    "guide": {
-     "brief": "In each of these screen works, listen to one idea as it grows. Press a name to play it from the start, or press a time to jump to that moment.",
-     "works": [
-      {
-       "title": "Cornfield Chase",
-       "meta": "Hans Zimmer, 2014",
-       "embed": "JuSsvM8B4Jc",
-       "cues": [
-        {
-         "at": 2,
-         "text": "Here's the idea on its own, with almost nothing else in the texture. This is what has to stay recognisable."
-        },
-        {
-         "at": 43,
-         "text": "This is the first big step up. The texture roughly triples in level here. The idea hasn't changed, only what's built around it."
-        },
-        {
-         "at": 85,
-         "text": "This is the second step up. It's louder again and more of the orchestra is carrying it."
-        },
-        {
-         "at": 115,
-         "text": "This is the loudest the piece gets. A few seconds later it stops without resolving."
-        }
-       ]
-      },
-      {
-       "title": "Merry-Go-Round of Life",
-       "meta": "Joe Hisaishi, 2004",
-       "embed": "2pQKqQ9sG50",
-       "cues": [
-        {
-         "at": 2,
-         "text": "Here's the theme on its own, quiet and plain. Everything after this is the same tune with more weight on it."
-        },
-        {
-         "at": 69,
-         "text": "There's a clear step up in level here. The tune hasn't changed, but the ensemble around it has grown."
-        },
-        {
-         "at": 118,
-         "text": "It gets louder again, and this time it stays at that level instead of dropping straight back."
-        },
-        {
-         "at": 150,
-         "text": "This is the fullest the piece gets. It's the same theme as the opening. It sounds far heavier, but you can still recognise the shape."
-        }
-       ]
-      }
-     ]
-    },
-    "explain": {
-     "title": "What has to stay the same in a leitmotif?",
-     "body": [
-      {
-       "p": "A motif becomes a leitmotif when it's attached to something specific, like a character, a place or an idea, and changes as that thing changes. That link is what makes it mean something. Without it, it's just a tune that keeps coming back."
-      },
-      {
-       "ul": [
-        "**Something has to stay constant.** Pick a feature, such as a rhythm, an interval shape or a contour. It has to stay the same through every transformation, or the audience loses track of it and the leitmotif stops working.",
-        "**Everything else can change.** Tempo, orchestration, harmony, dynamics and even the key can all change around that feature without breaking the link.",
-        "**The transformation has to mean something.** If a leitmotif is slowed down and darkened when its character is in danger, it's doing a job. If you make the same change for no dramatic reason, it's just variation."
-       ]
-      },
-      {
-       "p": "Ask whether a listener who doesn't know the plot could still tell this is the same idea, changed. If they'd hear it as a new idea that happens to share a few notes, it isn't working. Keep the constant feature simple enough to last through four or five transformations and specific enough that nobody could mistake it for something else."
-      }
-     ]
-    }
-   }
-  },
-  {
-   "number": 3,
-   "week": 1,
-   "title": "Why game music loops and film music does not",
-   "contentCode": "L11",
-   "contentPoint": "Musical context and purpose",
-   "assessmentEvent": false,
-   "outcomes": [
-    "MU5-LIS-01",
-    "MU5-LIS-02"
-   ],
-   "intention": "We are learning how a piece of music's purpose shapes what it is.",
-   "criteria": [
-    "I can explain how the purpose of a cue changes the way it is written."
-   ],
-   "steps": [
-    "The relationship between context and purpose: a film cue is written once for a fixed length; a game loop is written for an unknown one.",
-    "Two excerpts compared for how each solves its own problem.",
-    "Written response: one dot point on purpose and one on a musical feature that serves it."
-   ],
-   "resources": [
-    "Listening set.",
-    "ALARM matrix.",
-    "Comparison sheet."
-   ],
-   "enduring": "Context and purpose are musical facts, not background information.",
-   "body": {
-    "lead": "We are learning how a piece of music's purpose shapes what it is.",
-    "repertoire": "Popular music",
-    "bring": "Headphones",
-    "clauses": [
-     {
-      "kind": "In the room",
-      "text": "A film cue is written once to a length someone else has set. Nobody knows how long a game loop will play for, because it ends when the player leaves."
-     },
-     {
-      "kind": "In the room",
-      "text": "We compare how two excerpts each solve their own problem, and we name each solution as a musical decision."
-     },
-     {
-      "kind": "On your own",
-      "text": "Write two dot points. One is on what the music is for and the other is on a musical feature that serves it."
-     }
-    ],
-    "criteria": [
-     "I can explain how purpose changes the way a cue is written.",
-     "I can name a musical feature that serves the purpose."
-    ],
-    "listen": [
-     {
-      "title": "Cornfield Chase",
-      "artist": "Hans Zimmer",
-      "meta": "Zimmer, 2014",
-      "embed": "JuSsvM8B4Jc"
-     },
-     {
-      "title": "First Steps",
-      "artist": "Lena Raine",
-      "meta": "Celeste, 2018",
-      "embed": "N8OHSXvneOE"
-     }
-    ],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "Listening set"
-     },
-     {
-      "n": "R2",
-      "text": "ALARM matrix"
-     },
-     {
-      "n": "R3",
-      "text": "Comparison sheet"
-     }
-    ],
-    "explain": {
-     "title": "Fixed length or no fixed length",
-     "body": [
-      {
-       "p": "A film composer knows exactly how long a cue has to be before they write a note, because the picture is locked. A game composer writing a loop doesn't. The player decides how long that moment lasts, and the music has to keep working for however long that is."
-      },
-      {
-       "ul": [
-        "**Film music is written once for a fixed length.** You can place every gesture to land on an exact second, because that second isn't going to move.",
-        "**Game music is written to repeat indefinitely.** It can't build to an ending, or the ending arrives while the player is still exploring. It has to feel complete at any moment it might stop.",
-        "**The seam has to disappear.** A loop's last bar has to lead back into its first bar without a listener noticing the join. Film music never has to solve that problem."
-       ]
-      },
-      {
-       "p": "Neither one is harder. They're solving different problems. A film composer has to be precise against a fixed clock. A game composer has to write something with no natural ending and make that feel like a strength."
-      }
-     ]
-    }
-   }
-  },
-  {
-   "number": 4,
-   "week": 2,
-   "title": "AT4 issued, with the blueprint",
-   "contentCode": "C8",
-   "contentPoint": "Conventions of styles and media combined",
-   "assessmentEvent": false,
-   "outcomes": [
-    "MU5-COM-01",
-    "MU5-COM-02"
-   ],
-   "intention": "We are learning what AT4 asks for and what it supplies.",
-   "criteria": [
-    "I can explain what is given to me in this task and what I have to bring."
-   ],
-   "steps": [
-    "Assessment Task 4 issued: a cue composed in flat.io, with the process log and a 250-word rationale, due Week 8.",
-    "The scaffolding handed over with it: the timing sheet with the hit points marked, the flat.io template and the motif bank. The harmonic frame is not supplied.",
-    "How conventions of different media combine, and which convention each student is writing inside."
-   ],
-   "resources": [
-    "AT4 notification and criteria.",
-    "Timing sheet.",
-    "flat.io template.",
-    "Motif bank."
-   ],
-   "enduring": "Conventions of different styles and media can be combined to create meaning.",
-   "body": {
-    "lead": "We are learning what AT4 asks for and what it supplies.",
-    "repertoire": "Popular music",
-    "bring": "Process log",
-    "clauses": [
-     {
-      "kind": "In the room",
-      "text": "Assessment Task 4 is handed out today. You compose a cue in flat.io and write a process log and a 250-word rationale. It's due in Week 8."
-     },
-     {
-      "kind": "In the room",
-      "text": "You get the timing sheet with the hit points already marked, the flat.io template and the motif bank. I've left out the harmonic frame on purpose."
-     },
-     {
-      "kind": "On your own",
-      "text": "Read the criteria and mark the line you're least sure about. Ask me about it this week. Don't leave it until Week 7."
-     }
-    ],
-    "criteria": [
-     "I can explain what this task gives me.",
-     "I can say what I have to bring myself."
-    ],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "AT4 notification and criteria"
-     },
-     {
-      "n": "R2",
-      "text": "Timing sheet"
-     },
-     {
-      "n": "R3",
-      "text": "flat.io template"
-     },
-     {
-      "n": "R4",
-      "text": "Motif bank"
-     }
-    ]
-   }
-  },
-  {
-   "number": 5,
-   "week": 2,
-   "title": "Adaptive music, layered stems and the stinger",
-   "contentCode": "L11",
-   "contentPoint": "Musical context and purpose",
-   "assessmentEvent": false,
-   "outcomes": [
-    "MU5-LIS-01",
-    "MU5-LIS-02"
-   ],
-   "intention": "We are learning how music can change in response to what a player does.",
-   "criteria": [
-    "I can write two layers that work alone and together."
-   ],
-   "steps": [
-    "How game music changes with the player: layered stems added and removed, and stingers triggered by events.",
-    "One game score examined for how the layers are built so that any combination works.",
-    "Students build a two-layer loop in flat.io where either layer works alone."
-   ],
-   "resources": [
-    "flat.io.",
-    "Game audio listening set.",
-    "Headphones."
-   ],
-   "enduring": "Adaptive music is a form problem before it is a technology problem.",
-   "body": {
-    "lead": "We are learning how music can change in response to what a player does.",
-    "repertoire": "Popular music",
-    "bring": "Headphones",
-    "clauses": [
-     {
-      "kind": "In the room",
-      "text": "Game music changes while you play. Layers come in and drop out as the situation changes, and a stinger is triggered by a single event."
-     },
-     {
-      "kind": "In the room",
-      "text": "We take one score apart layer by layer. Every layer was written so that any combination of them still works."
-     },
-     {
-      "kind": "In flat.io",
-      "text": "Build a two-layer loop where either layer works on its own, then play them together and check that nothing collides."
-     }
-    ],
-    "criteria": [
-     "I can write two layers that work on their own.",
-     "I can make them work together as well."
-    ],
-    "listen": [
-     {
-      "title": "First Steps",
-      "artist": "Lena Raine",
-      "meta": "Celeste, 2018",
-      "embed": "N8OHSXvneOE"
-     }
-    ],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "flat.io"
-     },
-     {
-      "n": "R2",
-      "text": "Game audio listening set"
-     }
-    ]
-   }
-  },
-  {
-   "number": 6,
-   "week": 2,
    "title": "Building a loop that bears repeating",
    "contentCode": "C10",
    "contentPoint": "Combining styles to create new ideas",
@@ -545,166 +99,8 @@
    }
   },
   {
-   "number": 7,
-   "week": 3,
-   "title": "Two media combined",
-   "contentCode": "C8",
-   "contentPoint": "Conventions of styles and media combined",
-   "assessmentEvent": false,
-   "outcomes": [
-    "MU5-COM-01",
-    "MU5-COM-02"
-   ],
-   "intention": "We are learning how conventions from different media are combined.",
-   "criteria": [
-    "I can name the conventions my cue borrows and say why."
-   ],
-   "steps": [
-    "The game that scores like a film, and the film that scores like a game: conventions borrowed across media and what is gained.",
-    "Two works from the register compared for the conventions they mix.",
-    "Students identify which conventions their own cue will borrow."
-   ],
-   "resources": [
-    "Listening set.",
-    "Convention checklist.",
-    "Process log."
-   ],
-   "enduring": "Combining conventions deliberately is a compositional decision.",
-   "body": {
-    "lead": "We are learning how conventions from different media are combined.",
-    "repertoire": "Popular music",
-    "bring": "Process log",
-    "clauses": [
-     {
-      "kind": "In the room",
-      "text": "We look at a game that's scored like a film and a film that's scored like a game. Each one borrows from the other and gets something specific out of it."
-     },
-     {
-      "kind": "In the room",
-      "text": "We compare which conventions the two works mix, and you name each one."
-     },
-     {
-      "kind": "On your own",
-      "text": "Write into your log which conventions your own cue will borrow, and what you expect each one to do for it."
-     }
-    ],
-    "criteria": [
-     "I can name the conventions my cue borrows.",
-     "I can say why I am borrowing each one."
-    ],
-    "listen": [
-     {
-      "title": "The Last of Us",
-      "artist": "Gustavo Santaolalla",
-      "meta": "2013",
-      "embed": "Pt1pOY3_W64"
-     },
-     {
-      "title": "The Grid",
-      "artist": "Daft Punk",
-      "meta": "Tron: Legacy, 2010",
-      "embed": "4-J4duzP8Ng"
-     }
-    ],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "Listening set"
-     },
-     {
-      "n": "R2",
-      "text": "Convention checklist"
-     }
-    ]
-   }
-  },
-  {
-   "number": 8,
-   "week": 3,
-   "title": "Context and purpose: what the music is for",
-   "contentCode": "L11",
-   "contentPoint": "Musical context and purpose",
-   "assessmentEvent": false,
-   "outcomes": [
-    "MU5-LIS-01",
-    "MU5-LIS-02"
-   ],
-   "intention": "We are learning to examine the relationship between context and purpose.",
-   "criteria": [
-    "I can explain what a cue is for and which element achieves it."
-   ],
-   "steps": [
-    "The relationship between a work's context and its purpose examined in three cues written for different jobs.",
-    "What the audience is being made to feel, and which element is doing it.",
-    "Timed writing: two dot points, one on purpose and one on the element that serves it."
-   ],
-   "resources": [
-    "Listening set.",
-    "ALARM matrix.",
-    "Timer."
-   ],
-   "enduring": "Music written for a job can be judged against the job.",
-   "body": {
-    "lead": "We are learning to examine the relationship between context and purpose.",
-    "repertoire": "Popular music",
-    "bring": "Headphones",
-    "clauses": [
-     {
-      "kind": "In the room",
-      "text": "We hear three cues written for three different jobs. Before we talk about the music, we say what each one's job is."
-     },
-     {
-      "kind": "In the room",
-      "text": "What is the audience being made to feel, and which element is doing it? Pick one element per cue and argue for it out loud."
-     },
-     {
-      "kind": "On your own",
-      "text": "Write two timed dot points. One is on what the cue is for and the other is on the element that achieves it."
-     }
-    ],
-    "criteria": [
-     "I can explain what a cue is for.",
-     "I can name the element that achieves it."
-    ],
-    "listen": [
-     {
-      "title": "Cornfield Chase",
-      "artist": "Hans Zimmer",
-      "meta": "Zimmer, 2014",
-      "embed": "JuSsvM8B4Jc"
-     },
-     {
-      "title": "First Steps",
-      "artist": "Lena Raine",
-      "meta": "Celeste, 2018",
-      "embed": "N8OHSXvneOE"
-     },
-     {
-      "title": "The Grid",
-      "artist": "Daft Punk",
-      "meta": "Tron: Legacy, 2010",
-      "embed": "4-J4duzP8Ng"
-     }
-    ],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "Listening set"
-     },
-     {
-      "n": "R2",
-      "text": "ALARM matrix"
-     },
-     {
-      "n": "R3",
-      "text": "Timer"
-     }
-    ]
-   }
-  },
-  {
-   "number": 9,
-   "week": 3,
+   "number": 2,
+   "week": 1,
    "title": "Motif development: taking the bank apart",
    "contentCode": "C1",
    "contentPoint": "Compositional devices to generate material",
@@ -738,7 +134,7 @@
      },
      {
       "kind": "In flat.io",
-      "text": "Choose a motif from the bank or write your own, then develop it three ways using the devices from Week 1."
+      "text": "Choose a motif from the bank or write your own, then develop it three ways using the devices from the motif lesson last term."
      },
      {
       "kind": "On your own",
@@ -762,8 +158,8 @@
    }
   },
   {
-   "number": 10,
-   "week": 4,
+   "number": 3,
+   "week": 1,
    "title": "Reading a timing sheet",
    "contentCode": "C9",
    "contentPoint": "Composing for different purposes and audiences",
@@ -850,8 +246,8 @@
    }
   },
   {
-   "number": 11,
-   "week": 4,
+   "number": 4,
+   "week": 2,
    "title": "Scoring to picture: the first 30 seconds",
    "contentCode": "C9",
    "contentPoint": "Composing for different purposes and audiences",
@@ -914,8 +310,8 @@
    }
   },
   {
-   "number": 12,
-   "week": 4,
+   "number": 5,
+   "week": 2,
    "title": "Draft checkpoint 1",
    "contentCode": "C6",
    "contentPoint": "Annotating drafts to show intent",
@@ -977,8 +373,8 @@
    }
   },
   {
-   "number": 13,
-   "week": 5,
+   "number": 6,
+   "week": 2,
    "title": "Orchestration and register",
    "contentCode": "C15",
    "contentPoint": "Instrumentation, orchestration and interpretation",
@@ -1055,76 +451,8 @@
    }
   },
   {
-   "number": 14,
-   "week": 5,
-   "title": "Changing the instrumentation, changing the meaning",
-   "contentCode": "C15",
-   "contentPoint": "Instrumentation, orchestration and interpretation",
-   "assessmentEvent": false,
-   "outcomes": [
-    "MU5-COM-01",
-    "MU5-COM-02"
-   ],
-   "intention": "We are learning to examine how interpretation is affected by orchestration.",
-   "criteria": [
-    "I can explain how a change of instrumentation changed the meaning."
-   ],
-   "steps": [
-    "A professional cue examined in two versions, and what the change of forces does to the meaning.",
-    "Interpretation as something affected by orchestration rather than added to it.",
-    "Written response: one dot point on an orchestration decision and its effect."
-   ],
-   "resources": [
-    "Listening set.",
-    "Comparison recordings.",
-    "ALARM matrix."
-   ],
-   "enduring": "The same notes, differently scored, say different things.",
-   "body": {
-    "lead": "We are learning to examine how interpretation is affected by orchestration.",
-    "repertoire": "Popular music",
-    "bring": "Headphones",
-    "clauses": [
-     {
-      "kind": "In the room",
-      "text": "We hear one professional cue in two versions. One is the spare solo-guitar titles and the other is a fuller cue from later in the same game."
-     },
-     {
-      "kind": "In the room",
-      "text": "The tune is identical, so what does the change of forces do to the meaning? Orchestration changes how we interpret the music."
-     },
-     {
-      "kind": "On your own",
-      "text": "Write one dot point on an orchestration decision in the pair and one on its effect."
-     }
-    ],
-    "criteria": [
-     "I can explain how a change of instrumentation changed the meaning.",
-     "I can support it with what I heard."
-    ],
-    "listen": [
-     {
-      "title": "The Last of Us",
-      "artist": "Gustavo Santaolalla",
-      "meta": "2013",
-      "embed": "Pt1pOY3_W64"
-     }
-    ],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "Comparison recordings"
-     },
-     {
-      "n": "R2",
-      "text": "ALARM matrix"
-     }
-    ]
-   }
-  },
-  {
-   "number": 15,
-   "week": 5,
+   "number": 7,
+   "week": 3,
    "title": "Markings that tell a player what you meant",
    "contentCode": "C6",
    "contentPoint": "Annotating drafts to show intent",
@@ -1200,8 +528,8 @@
    }
   },
   {
-   "number": 16,
-   "week": 6,
+   "number": 8,
+   "week": 3,
    "title": "Composing for the audience and the purpose",
    "contentCode": "C9",
    "contentPoint": "Composing for different purposes and audiences",
@@ -1264,8 +592,8 @@
    }
   },
   {
-   "number": 17,
-   "week": 6,
+   "number": 9,
+   "week": 3,
    "title": "Draft checkpoint 2",
    "contentCode": "C6",
    "contentPoint": "Annotating drafts to show intent",
@@ -1328,7 +656,448 @@
    }
   },
   {
-   "number": 18,
+   "number": 10,
+   "week": 4,
+   "title": "The 250-word rationale",
+   "contentCode": "C11",
+   "contentPoint": "Evaluating success and using feedback",
+   "assessmentEvent": false,
+   "outcomes": [
+    "MU5-COM-01",
+    "MU5-COM-02"
+   ],
+   "intention": "We are learning to explain compositional decisions in writing.",
+   "criteria": [
+    "I can write about a decision I made and connect it to what the cue is for."
+   ],
+   "steps": [
+    "What the rationale has to do: name the decisions, use the terminology, and connect each decision to the brief.",
+    "Deliberately half of Year 10 AT1's 500 words, so the rationale is a step rather than a cliff.",
+    "A strong and a weak model rationale marked against the criteria.",
+    "First draft written from the process log and checked with a partner: can every claim be heard in the cue?"
+   ],
+   "resources": [
+    "AT4 criteria.",
+    "Model rationales, strong and weak.",
+    "Word count tool."
+   ],
+   "enduring": "Evaluating your own work in writing is how the decisions become deliberate.",
+   "body": {
+    "lead": "We are learning to explain compositional decisions in writing.",
+    "bring": "Process log",
+    "clauses": [
+     {
+      "kind": "In the room",
+      "text": "The rationale has to name your decisions, use the terminology properly and connect every decision to the brief."
+     },
+     {
+      "kind": "In the room",
+      "text": "We read a strong model and mark it against the criteria, then do the same with a weak one, so you see the difference for yourself."
+     },
+     {
+      "kind": "On your own",
+      "text": "The rationale is 250 words, which is half of what Year 10 will ask for. Plan yours as four decisions of about sixty words each, then write the first draft from your log."
+     },
+     {
+      "kind": "In pairs",
+      "text": "Swap drafts. For every claim your partner makes, find the moment in their cue that proves it. If you can't find one, mark the claim."
+     }
+    ],
+    "criteria": [
+     "I can write about a decision I made.",
+     "I can connect it to what the cue is for."
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "AT4 criteria"
+     },
+     {
+      "n": "R2",
+      "text": "Model rationales, strong and weak"
+     }
+    ],
+    "worked": {
+     "question": "Write one paragraph of your rationale, about sixty words: name a decision, say what it does, and connect it to the brief.",
+     "brief": "250 words is too long to print twice, so here's one decision at the length your plan asks for. Both of these are about sixty words and both sound like a rationale. Only one of them names anything a marker could check against the piece.",
+     "model": "I built the boss theme from the tutorial level's four-note motif, inverted and moved from solo flute to low brass at half the speed. The register change makes the same idea sound heavier rather than curious, which is what a boss needs. The brief asks for a musical idea that returns changed, not a new one, and this is that idea returning.",
+     "rungs": [
+      {
+       "move": "Name the decision",
+       "text": "Say what you did, clearly enough that someone could check it against the recording. _Inverted the motif and moved it to low brass._ “Made the boss music scarier” describes a mood and names no decision."
+      },
+      {
+       "move": "Say what it does",
+       "text": "Say what the decision changes about the sound, such as the register, rhythm or instrumentation. Leave out how it makes you feel. _Heavier rather than curious_ names an effect a listener can hear."
+      },
+      {
+       "move": "Connect it to the brief",
+       "text": "Point to the line in the brief that the decision answers. _An idea that returns changed, not a new one_ is a requirement someone can look up. Nobody can look up “fits the boss fight”."
+      }
+     ],
+     "zero": {
+      "answer": "For the boss level I wanted the music to feel really intense and scary, because bosses are supposed to be the hardest part of the game. I used a lot of low, dark sounds to build tension, and I think it fits the fight really well and makes the moment feel important and powerful.",
+      "why": "It's the right length and it sounds like a rationale, but it doesn't name a decision. “A lot of low, dark sounds” could describe any boss cue in any game. “Fits the fight really well” waves at the brief without pointing to anything in it. If a rationale only describes a feeling, you could have written it before the piece existed. One that names a decision could only be written after."
+     }
+    }
+   }
+  },
+  {
+   "number": 11,
+   "week": 4,
+   "title": "Final revision against the rationale",
+   "contentCode": "C11",
+   "contentPoint": "Evaluating success and using feedback",
+   "assessmentEvent": false,
+   "outcomes": [
+    "MU5-COM-01",
+    "MU5-COM-02"
+   ],
+   "intention": "We are learning to evaluate our own success in communicating intent.",
+   "criteria": [
+    "I can make the cue and the rationale agree with each other."
+   ],
+   "steps": [
+    "The cue revised so that what the rationale claims is actually true of the music.",
+    "Where the two disagree, one of them changes, and the log records which and why.",
+    "Every sound in the project checked for attribution before submission.",
+    "Final playback against picture."
+   ],
+   "resources": [
+    "flat.io.",
+    "Scene playback.",
+    "Draft rationale.",
+    "Process log."
+   ],
+   "enduring": "The rationale and the piece are one submission, not two.",
+   "body": {
+    "lead": "We are learning to evaluate our own success in communicating intent.",
+    "bring": "Headphones and log",
+    "clauses": [
+     {
+      "kind": "In flat.io",
+      "text": "Revise the cue so that everything the rationale claims is true of the music."
+     },
+     {
+      "kind": "On your own",
+      "text": "Where the two disagree, one of them has to change. Log which one you changed and why you chose that one."
+     },
+     {
+      "kind": "In the room",
+      "text": "Check every sound in your project has its attribution. Then we do the final playback against the picture and read the brief out before the music starts."
+     }
+    ],
+    "criteria": [
+     "I can make the cue and the rationale agree with each other.",
+     "I can justify which of the two I changed."
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "flat.io"
+     },
+     {
+      "n": "R2",
+      "text": "Scene playback"
+     },
+     {
+      "n": "R3",
+      "text": "Draft rationale"
+     }
+    ]
+   }
+  },
+  {
+   "number": 12,
+   "week": 4,
+   "title": "AT4 due",
+   "contentCode": "C18",
+   "contentPoint": "Information, identity and intellectual property",
+   "assessmentEvent": true,
+   "outcomes": [
+    "MU5-COM-01",
+    "MU5-COM-02"
+   ],
+   "intention": "We are learning to submit composed work complete and correctly attributed.",
+   "criteria": [
+    "I can submit all three parts of the task with correct attribution."
+   ],
+   "steps": [
+    "Assessment Task 4 submitted: the cue in flat.io, the process log and the 250-word rationale.",
+    "Submission protocols: attribution, file naming and what is included.",
+    "Students state one thing they would do differently with another fortnight."
+   ],
+   "resources": [
+    "flat.io submission.",
+    "AT4 criteria.",
+    "Submission checklist."
+   ],
+   "enduring": "The submission is the cue, the log and the rationale together.",
+   "body": {
+    "lead": "We are learning to submit composed work complete and correctly attributed.",
+    "bring": "Process log",
+    "clauses": [
+     {
+      "kind": "In flat.io",
+      "text": "Submit all three parts: the cue, the process log and the 250-word rationale. If one is missing, you haven't submitted the task."
+     },
+     {
+      "kind": "In the room",
+      "text": "We go through the submission protocols against the checklist. That covers attribution, file naming and what to include."
+     },
+     {
+      "kind": "Assessed",
+      "text": "AT4 is marked against the criteria you got in Term 3 Week 9. They haven't changed."
+     }
+    ],
+    "criteria": [
+     "I can submit all three parts of the task.",
+     "I can attribute everything I used."
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "flat.io submission"
+     },
+     {
+      "n": "R2",
+      "text": "AT4 criteria"
+     },
+     {
+      "n": "R3",
+      "text": "Submission checklist"
+     }
+    ]
+   }
+  },
+  {
+   "number": 13,
+   "week": 5,
+   "title": "Two media combined",
+   "contentCode": "C8",
+   "contentPoint": "Conventions of styles and media combined",
+   "assessmentEvent": false,
+   "outcomes": [
+    "MU5-COM-01",
+    "MU5-COM-02"
+   ],
+   "intention": "We are learning how conventions from different media are combined.",
+   "criteria": [
+    "I can name the conventions my cue borrowed and say why."
+   ],
+   "steps": [
+    "The game that scores like a film, and the film that scores like a game: conventions borrowed across media and what is gained.",
+    "Two works from the register compared for the conventions they mix.",
+    "Students identify which conventions their submitted cue borrowed, and which one a second version could borrow instead."
+   ],
+   "resources": [
+    "Listening set.",
+    "Convention checklist.",
+    "Process log."
+   ],
+   "enduring": "Combining conventions deliberately is a compositional decision.",
+   "body": {
+    "lead": "We are learning how conventions from different media are combined.",
+    "repertoire": "Popular music",
+    "bring": "Process log",
+    "clauses": [
+     {
+      "kind": "In the room",
+      "text": "We look at a game that's scored like a film and a film that's scored like a game. Each one borrows from the other and gets something specific out of it."
+     },
+     {
+      "kind": "In the room",
+      "text": "We compare which conventions the two works mix, and you name each one."
+     },
+     {
+      "kind": "On your own",
+      "text": "Write into your log which conventions your own cue will borrow, and what you expect each one to do for it."
+     }
+    ],
+    "criteria": [
+     "I can name the conventions my cue borrows.",
+     "I can say why I am borrowing each one."
+    ],
+    "listen": [
+     {
+      "title": "The Last of Us",
+      "artist": "Gustavo Santaolalla",
+      "meta": "2013",
+      "embed": "Pt1pOY3_W64"
+     },
+     {
+      "title": "The Grid",
+      "artist": "Daft Punk",
+      "meta": "Tron: Legacy, 2010",
+      "embed": "4-J4duzP8Ng"
+     }
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "Listening set"
+     },
+     {
+      "n": "R2",
+      "text": "Convention checklist"
+     }
+    ]
+   }
+  },
+  {
+   "number": 14,
+   "week": 5,
+   "title": "Context and purpose: what the music is for",
+   "contentCode": "L11",
+   "contentPoint": "Musical context and purpose",
+   "assessmentEvent": false,
+   "outcomes": [
+    "MU5-LIS-01",
+    "MU5-LIS-02"
+   ],
+   "intention": "We are learning to examine the relationship between context and purpose.",
+   "criteria": [
+    "I can explain what a cue is for and which element achieves it."
+   ],
+   "steps": [
+    "The relationship between a work's context and its purpose examined in three cues written for different jobs.",
+    "What the audience is being made to feel, and which element is doing it.",
+    "Timed writing: two dot points, one on purpose and one on the element that serves it."
+   ],
+   "resources": [
+    "Listening set.",
+    "ALARM matrix.",
+    "Timer."
+   ],
+   "enduring": "Music written for a job can be judged against the job.",
+   "body": {
+    "lead": "We are learning to examine the relationship between context and purpose.",
+    "repertoire": "Popular music",
+    "bring": "Headphones",
+    "clauses": [
+     {
+      "kind": "In the room",
+      "text": "We hear three cues written for three different jobs. Before we talk about the music, we say what each one's job is."
+     },
+     {
+      "kind": "In the room",
+      "text": "What is the audience being made to feel, and which element is doing it? Pick one element per cue and argue for it out loud."
+     },
+     {
+      "kind": "On your own",
+      "text": "Write two timed dot points. One is on what the cue is for and the other is on the element that achieves it."
+     }
+    ],
+    "criteria": [
+     "I can explain what a cue is for.",
+     "I can name the element that achieves it."
+    ],
+    "listen": [
+     {
+      "title": "Cornfield Chase",
+      "artist": "Hans Zimmer",
+      "meta": "Zimmer, 2014",
+      "embed": "JuSsvM8B4Jc"
+     },
+     {
+      "title": "First Steps",
+      "artist": "Lena Raine",
+      "meta": "Celeste, 2018",
+      "embed": "N8OHSXvneOE"
+     },
+     {
+      "title": "The Grid",
+      "artist": "Daft Punk",
+      "meta": "Tron: Legacy, 2010",
+      "embed": "4-J4duzP8Ng"
+     }
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "Listening set"
+     },
+     {
+      "n": "R2",
+      "text": "ALARM matrix"
+     },
+     {
+      "n": "R3",
+      "text": "Timer"
+     }
+    ]
+   }
+  },
+  {
+   "number": 15,
+   "week": 5,
+   "title": "Changing the instrumentation, changing the meaning",
+   "contentCode": "C15",
+   "contentPoint": "Instrumentation, orchestration and interpretation",
+   "assessmentEvent": false,
+   "outcomes": [
+    "MU5-COM-01",
+    "MU5-COM-02"
+   ],
+   "intention": "We are learning to examine how interpretation is affected by orchestration.",
+   "criteria": [
+    "I can explain how a change of instrumentation changed the meaning."
+   ],
+   "steps": [
+    "A professional cue examined in two versions, and what the change of forces does to the meaning.",
+    "Interpretation as something affected by orchestration rather than added to it.",
+    "Written response: one dot point on an orchestration decision and its effect."
+   ],
+   "resources": [
+    "Listening set.",
+    "Comparison recordings.",
+    "ALARM matrix."
+   ],
+   "enduring": "The same notes, differently scored, say different things.",
+   "body": {
+    "lead": "We are learning to examine how interpretation is affected by orchestration.",
+    "repertoire": "Popular music",
+    "bring": "Headphones",
+    "clauses": [
+     {
+      "kind": "In the room",
+      "text": "We hear one professional cue in two versions. One is the spare solo-guitar titles and the other is a fuller cue from later in the same game."
+     },
+     {
+      "kind": "In the room",
+      "text": "The tune is identical, so what does the change of forces do to the meaning? Orchestration changes how we interpret the music."
+     },
+     {
+      "kind": "On your own",
+      "text": "Write one dot point on an orchestration decision in the pair and one on its effect."
+     }
+    ],
+    "criteria": [
+     "I can explain how a change of instrumentation changed the meaning.",
+     "I can support it with what I heard."
+    ],
+    "listen": [
+     {
+      "title": "The Last of Us",
+      "artist": "Gustavo Santaolalla",
+      "meta": "2013",
+      "embed": "Pt1pOY3_W64"
+     }
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "Comparison recordings"
+     },
+     {
+      "n": "R2",
+      "text": "ALARM matrix"
+     }
+    ]
+   }
+  },
+  {
+   "number": 16,
    "week": 6,
    "title": "Texture and layering",
    "contentCode": "C15",
@@ -1343,6 +1112,7 @@
     "I can build layers that still work when one is removed."
    ],
    "steps": [
+    "AT4 returned with feedback, and one thing the feedback names chosen to work on in the cue.",
     "Layers built so they can be turned on and off, for the game brief, or so the texture thins and thickens with the scene, for the film brief.",
     "How changes in instrumentation affect the interpretation of the same layer in a different combination.",
     "Stems exported and played in combinations."
@@ -1388,149 +1158,8 @@
    }
   },
   {
-   "number": 19,
-   "week": 7,
-   "title": "The 250-word rationale",
-   "contentCode": "C11",
-   "contentPoint": "Evaluating success and using feedback",
-   "assessmentEvent": false,
-   "outcomes": [
-    "MU5-COM-01",
-    "MU5-COM-02"
-   ],
-   "intention": "We are learning to explain compositional decisions in writing.",
-   "criteria": [
-    "I can write about a decision I made and connect it to what the cue is for."
-   ],
-   "steps": [
-    "What the rationale has to do: name the decisions, use the terminology, and connect each decision to the brief.",
-    "Deliberately half of Year 10 AT1's 500 words, so the rationale is a step rather than a cliff.",
-    "A model rationale read and marked against the criteria, then a weak one."
-   ],
-   "resources": [
-    "AT4 criteria.",
-    "Model rationales, strong and weak.",
-    "Word count tool."
-   ],
-   "enduring": "Evaluating your own work in writing is how the decisions become deliberate.",
-   "body": {
-    "lead": "We are learning to explain compositional decisions in writing.",
-    "bring": "Process log",
-    "clauses": [
-     {
-      "kind": "In the room",
-      "text": "The rationale has to name your decisions, use the terminology properly and connect every decision to the brief."
-     },
-     {
-      "kind": "In the room",
-      "text": "We read a strong model and mark it against the criteria, then do the same with a weak one, so you see the difference for yourself."
-     },
-     {
-      "kind": "On your own",
-      "text": "The rationale is 250 words, which is half of what Year 10 will ask for. Plan yours as four decisions of about sixty words each."
-     }
-    ],
-    "criteria": [
-     "I can write about a decision I made.",
-     "I can connect it to what the cue is for."
-    ],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "AT4 criteria"
-     },
-     {
-      "n": "R2",
-      "text": "Model rationales, strong and weak"
-     }
-    ],
-    "worked": {
-     "question": "Write one paragraph of your rationale, about sixty words: name a decision, say what it does, and connect it to the brief.",
-     "brief": "250 words is too long to print twice, so here's one decision at the length your plan asks for. Both of these are about sixty words and both sound like a rationale. Only one of them names anything a marker could check against the piece.",
-     "model": "I built the boss theme from the tutorial level's four-note motif, inverted and moved from solo flute to low brass at half the speed. The register change makes the same idea sound heavier rather than curious, which is what a boss needs. The brief asks for a musical idea that returns changed, not a new one, and this is that idea returning.",
-     "rungs": [
-      {
-       "move": "Name the decision",
-       "text": "Say what you did, clearly enough that someone could check it against the recording. _Inverted the motif and moved it to low brass._ “Made the boss music scarier” describes a mood and names no decision."
-      },
-      {
-       "move": "Say what it does",
-       "text": "Say what the decision changes about the sound, such as the register, rhythm or instrumentation. Leave out how it makes you feel. _Heavier rather than curious_ names an effect a listener can hear."
-      },
-      {
-       "move": "Connect it to the brief",
-       "text": "Point to the line in the brief that the decision answers. _An idea that returns changed, not a new one_ is a requirement someone can look up. Nobody can look up “fits the boss fight”."
-      }
-     ],
-     "zero": {
-      "answer": "For the boss level I wanted the music to feel really intense and scary, because bosses are supposed to be the hardest part of the game. I used a lot of low, dark sounds to build tension, and I think it fits the fight really well and makes the moment feel important and powerful.",
-      "why": "It's the right length and it sounds like a rationale, but it doesn't name a decision. “A lot of low, dark sounds” could describe any boss cue in any game. “Fits the fight really well” waves at the brief without pointing to anything in it. If a rationale only describes a feeling, you could have written it before the piece existed. One that names a decision could only be written after."
-     }
-    }
-   }
-  },
-  {
-   "number": 20,
-   "week": 7,
-   "title": "Rationale drafted and workshopped",
-   "contentCode": "C11",
-   "contentPoint": "Evaluating success and using feedback",
-   "assessmentEvent": false,
-   "outcomes": [
-    "MU5-COM-01",
-    "MU5-COM-02"
-   ],
-   "intention": "We are learning to use feedback to refine our own writing and work.",
-   "criteria": [
-    "I can revise my rationale so every claim points at something in the music."
-   ],
-   "steps": [
-    "First draft of the rationale written from the process log rather than from memory.",
-    "Peer feedback on whether each claim is supported by something audible in the cue.",
-    "Feedback used to refine, and the refinement logged."
-   ],
-   "resources": [
-    "Process log.",
-    "Draft rationale.",
-    "Feedback proforma."
-   ],
-   "enduring": "A claim that cannot be pointed at in the music is not a claim.",
-   "body": {
-    "lead": "We are learning to use feedback to refine our own writing and work.",
-    "bring": "Process log",
-    "clauses": [
-     {
-      "kind": "On your own",
-      "text": "Write the first draft from your log, because it has the dates and the reasons that you won't remember."
-     },
-     {
-      "kind": "In pairs",
-      "text": "Swap drafts. For every claim your partner makes, find the moment in their cue that proves it. If you can't find one, mark the claim."
-     },
-     {
-      "kind": "On your own",
-      "text": "Use the feedback, then log what you changed and what you decided to keep as it was."
-     }
-    ],
-    "criteria": [
-     "I can draft a rationale from my log.",
-     "I can revise it so every claim points at something in the music."
-    ],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "Draft rationale"
-     },
-     {
-      "n": "R2",
-      "text": "Feedback proforma"
-     }
-    ]
-   }
-  },
-  {
-   "number": 21,
-   "week": 7,
+   "number": 17,
+   "week": 6,
    "title": "Sound sources, samples and intellectual property",
    "contentCode": "C18",
    "contentPoint": "Information, identity and intellectual property",
@@ -1546,7 +1175,7 @@
    "steps": [
     "Where the sounds came from: samples, libraries, licences and what may be used in submitted work.",
     "Protocols for information, identity and intellectual property when composing and when sharing.",
-    "Each student audits their own project for anything that needs attribution."
+    "Each student audits their submitted project for anything that needs attribution before any of it is shared."
    ],
    "resources": [
     "Licence guidance.",
@@ -1605,135 +1234,8 @@
    }
   },
   {
-   "number": 22,
-   "week": 8,
-   "title": "Final revision against the rationale",
-   "contentCode": "C11",
-   "contentPoint": "Evaluating success and using feedback",
-   "assessmentEvent": false,
-   "outcomes": [
-    "MU5-COM-01",
-    "MU5-COM-02"
-   ],
-   "intention": "We are learning to evaluate our own success in communicating intent.",
-   "criteria": [
-    "I can make the cue and the rationale agree with each other."
-   ],
-   "steps": [
-    "The cue revised so that what the rationale claims is actually true of the music.",
-    "Where the two disagree, one of them changes, and the log records which and why.",
-    "Final playback against picture."
-   ],
-   "resources": [
-    "flat.io.",
-    "Scene playback.",
-    "Draft rationale.",
-    "Process log."
-   ],
-   "enduring": "The rationale and the piece are one submission, not two.",
-   "body": {
-    "lead": "We are learning to evaluate our own success in communicating intent.",
-    "bring": "Headphones and log",
-    "clauses": [
-     {
-      "kind": "In flat.io",
-      "text": "Revise the cue so that everything the rationale claims is true of the music."
-     },
-     {
-      "kind": "On your own",
-      "text": "Where the two disagree, one of them has to change. Log which one you changed and why you chose that one."
-     },
-     {
-      "kind": "In the room",
-      "text": "We do the final playback against the picture and read the brief out before the music starts."
-     }
-    ],
-    "criteria": [
-     "I can make the cue and the rationale agree with each other.",
-     "I can justify which of the two I changed."
-    ],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "flat.io"
-     },
-     {
-      "n": "R2",
-      "text": "Scene playback"
-     },
-     {
-      "n": "R3",
-      "text": "Draft rationale"
-     }
-    ]
-   }
-  },
-  {
-   "number": 23,
-   "week": 8,
-   "title": "AT4 due",
-   "contentCode": "C18",
-   "contentPoint": "Information, identity and intellectual property",
-   "assessmentEvent": true,
-   "outcomes": [
-    "MU5-COM-01",
-    "MU5-COM-02"
-   ],
-   "intention": "We are learning to submit composed work complete and correctly attributed.",
-   "criteria": [
-    "I can submit all three parts of the task with correct attribution."
-   ],
-   "steps": [
-    "Assessment Task 4 submitted: the cue in flat.io, the process log and the 250-word rationale.",
-    "Submission protocols: attribution, file naming and what is included.",
-    "Students state one thing they would do differently with another fortnight."
-   ],
-   "resources": [
-    "flat.io submission.",
-    "AT4 criteria.",
-    "Submission checklist."
-   ],
-   "enduring": "The submission is the cue, the log and the rationale together.",
-   "body": {
-    "lead": "We are learning to submit composed work complete and correctly attributed.",
-    "bring": "Process log",
-    "clauses": [
-     {
-      "kind": "In flat.io",
-      "text": "Submit all three parts: the cue, the process log and the 250-word rationale. If one is missing, you haven't submitted the task."
-     },
-     {
-      "kind": "In the room",
-      "text": "We go through the submission protocols against the checklist. That covers attribution, file naming and what to include."
-     },
-     {
-      "kind": "Assessed",
-      "text": "AT4 is marked against the criteria you got in Week 2. They haven't changed."
-     }
-    ],
-    "criteria": [
-     "I can submit all three parts of the task.",
-     "I can attribute everything I used."
-    ],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "flat.io submission"
-     },
-     {
-      "n": "R2",
-      "text": "AT4 criteria"
-     },
-     {
-      "n": "R3",
-      "text": "Submission checklist"
-     }
-    ]
-   }
-  },
-  {
-   "number": 24,
-   "week": 8,
+   "number": 18,
+   "week": 6,
    "title": "Sharing work: what may be posted",
    "contentCode": "C18",
    "contentPoint": "Information, identity and intellectual property",
@@ -1749,7 +1251,7 @@
    "steps": [
     "What may and may not be shared publicly from this project, and why the answer differs from the answer for a live cover.",
     "Identity and information online, applied to a portfolio a student might actually build.",
-    "Sharing decisions recorded for the showcase next week."
+    "Sharing decisions recorded for the showcase in Week 9."
    ],
    "resources": [
     "School media protocols.",
@@ -1785,6 +1287,421 @@
      {
       "n": "R2",
       "text": "Licence guidance"
+     }
+    ]
+   }
+  },
+  {
+   "number": 19,
+   "week": 7,
+   "title": "Arranging an Australian work",
+   "contentCode": "C13",
+   "contentPoint": "Adapting or arranging for new purposes",
+   "assessmentEvent": false,
+   "outcomes": [
+    "MU5-COM-01",
+    "MU5-COM-02"
+   ],
+   "intention": "We are learning to arrange an existing work for a different purpose and audience.",
+   "criteria": [
+    "I can plan an arrangement that suits the players in this room."
+   ],
+   "steps": [
+    "An Australian work from Term 3's repertoire arranged for the people and instruments actually in the room.",
+    "What changes when the forces change: register, texture, who carries the melody and what is lost.",
+    "Arrangement plan drafted and logged."
+   ],
+   "resources": [
+    "Charts.",
+    "Instrument range charts.",
+    "Process log."
+   ],
+   "enduring": "Arranging is a decision about purpose, audience and forces.",
+   "body": {
+    "lead": "We are learning to arrange an existing work for a different purpose and audience.",
+    "repertoire": "Music of Australia",
+    "bring": "Process log",
+    "clauses": [
+     {
+      "kind": "In the room",
+      "text": "Take an Australian work from last term and arrange it for the people and instruments in this room."
+     },
+     {
+      "kind": "In the room",
+      "text": "What changes when the instruments change? Think about register, texture, who carries the melody and what gets lost along the way."
+     },
+     {
+      "kind": "On your own",
+      "text": "Draft your arrangement plan and log it. The plan should say who it's for, what it's for and which instruments play it."
+     }
+    ],
+    "criteria": [
+     "I can plan an arrangement that suits the players in this room.",
+     "I can say what my arrangement loses as well as what it gains."
+    ],
+    "listen": [
+     {
+      "title": "Great Southern Land",
+      "meta": "Icehouse",
+      "embed": "IOBd0PwQouE"
+     }
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "Charts"
+     },
+     {
+      "n": "R2",
+      "text": "Instrument range charts"
+     },
+     {
+      "n": "R3",
+      "text": "Process log"
+     }
+    ]
+   }
+  },
+  {
+   "number": 20,
+   "week": 7,
+   "title": "Protocols when arranging",
+   "contentCode": "C17",
+   "contentPoint": "Cultural significance and protocols in composing",
+   "assessmentEvent": false,
+   "outcomes": [
+    "MU5-COM-01",
+    "MU5-COM-02"
+   ],
+   "intention": "We are learning to apply protocols when we adapt somebody else's music.",
+   "criteria": [
+    "I can check my arrangement against the protocols and say what I may not change."
+   ],
+   "steps": [
+    "Cultural significance and respectful protocols applied to arranging, including what may not be arranged and why.",
+    "Permission, attribution and intellectual property in a real case.",
+    "Each arrangement plan checked against the protocols before work continues."
+   ],
+   "resources": [
+    "Protocol checklist.",
+    "Consultation guidance.",
+    "Process log."
+   ],
+   "enduring": "Some material may be studied and not adapted, and knowing the difference is the skill.",
+   "body": {
+    "lead": "We are learning to apply protocols when we adapt somebody else's music.",
+    "repertoire": "Music of Australia",
+    "bring": "Process log",
+    "clauses": [
+     {
+      "kind": "In the room",
+      "text": "We apply significance and the protocols to arranging. You can study some music without being allowed to adapt it, and you need to know which is which."
+     },
+     {
+      "kind": "In the room",
+      "text": "We look at permission, attribution and intellectual property in a real case."
+     },
+     {
+      "kind": "On your own",
+      "text": "I check your plan against the protocols before you put any more work into it."
+     }
+    ],
+    "criteria": [
+     "I can check my arrangement against the protocols.",
+     "I can say what I may not change."
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "Protocol checklist"
+     },
+     {
+      "n": "R2",
+      "text": "Consultation guidance"
+     },
+     {
+      "n": "R3",
+      "text": "Process log"
+     }
+    ],
+    "explain": {
+     "title": "Can you study it, or adapt it too?",
+     "body": [
+      {
+       "p": "Some music can be studied and talked about but not adapted or performed differently from how it was made. You have to work out which situation you're in each time. It isn't a rule you can learn off by heart."
+      },
+      {
+       "ul": [
+        "**Permission covers what you do with a work.** Being able to hear a work, or having studied it under the protocols, doesn't mean you're allowed to arrange it. Those are two separate permissions.",
+        "**Your arrangement still needs attribution after you change it.** You still credit the original creator and the tradition or community it comes from, even if you change the instruments or the style.",
+        "**Intellectual property here isn't just copyright.** Some music is owned by a community and has cultural protocols that apply whoever holds the copyright. If your plan only checks copyright, it has checked the wrong thing."
+       ]
+      },
+      {
+       "p": "That's why we check before you put work into the arrangement. A plan is easy to change. A finished arrangement of something that shouldn't have been adapted isn't."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "number": 21,
+   "week": 7,
+   "title": "Arrangement workshop, draft 1",
+   "contentCode": "C13",
+   "contentPoint": "Adapting or arranging for new purposes",
+   "assessmentEvent": false,
+   "outcomes": [
+    "MU5-COM-01",
+    "MU5-COM-02"
+   ],
+   "intention": "We are learning to test an arrangement by playing it.",
+   "criteria": [
+    "I can identify what is not working in my arrangement once I hear it."
+   ],
+   "steps": [
+    "First draft played in the room, badly, and fixed in front of the class.",
+    "The gap between the plan and the sound identified and closed.",
+    "Log entry on what changed when the arrangement was first heard."
+   ],
+   "resources": [
+    "Room kit.",
+    "Draft parts.",
+    "Process log."
+   ],
+   "enduring": "An arrangement is a hypothesis until somebody plays it.",
+   "body": {
+    "lead": "We are learning to test an arrangement by playing it.",
+    "bring": "Instrument and log",
+    "plot": "band",
+    "clauses": [
+     {
+      "kind": "With the band",
+      "text": "We play the first drafts in the room. They'll sound rough and we fix them in front of everyone. You don't know if an arrangement works until somebody plays it."
+     },
+     {
+      "kind": "In the room",
+      "text": "Find the gap between your plan and the sound by listening. Reading the parts again won't show you."
+     },
+     {
+      "kind": "On your own",
+      "text": "In your log, write what you changed as soon as you heard the draft played."
+     }
+    ],
+    "criteria": [
+     "I can identify what is not working once I hear it.",
+     "I can fix one of those things before the next draft."
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "Room kit"
+     },
+     {
+      "n": "R2",
+      "text": "Draft parts"
+     },
+     {
+      "n": "R3",
+      "text": "Process log"
+     }
+    ]
+   }
+  },
+  {
+   "number": 22,
+   "week": 8,
+   "title": "Arrangement workshop, draft 2",
+   "contentCode": "C13",
+   "contentPoint": "Adapting or arranging for new purposes",
+   "assessmentEvent": false,
+   "outcomes": [
+    "MU5-COM-01",
+    "MU5-COM-02"
+   ],
+   "intention": "We are learning to refine an arrangement through rehearsal.",
+   "criteria": [
+    "I can bring my arrangement to a standard the class can perform."
+   ],
+   "steps": [
+    "Second draft rehearsed, with the fixes from draft one applied.",
+    "Balance, entries and endings rehearsed as they were in Term 1.",
+    "Final parts printed and the running order set."
+   ],
+   "resources": [
+    "Room kit.",
+    "Revised parts.",
+    "Running order."
+   ],
+   "enduring": "The second draft is where the arrangement becomes playable.",
+   "body": {
+    "lead": "We are learning to refine an arrangement through rehearsal.",
+    "bring": "Instrument and printed parts",
+    "plot": "band",
+    "clauses": [
+     {
+      "kind": "With the band",
+      "text": "Rehearse the second draft with the fixes from draft one. Focus on balance, entries and endings, like in Term 1."
+     },
+     {
+      "kind": "In the room",
+      "text": "Print your final parts for the dress rehearsal next lesson."
+     },
+     {
+      "kind": "On your own",
+      "text": "Mark the roadmap on your own part so nobody has to count bars in the performance."
+     }
+    ],
+    "criteria": [
+     "I can bring my arrangement to a standard the class can perform.",
+     "I can rehearse a fix rather than describe one."
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "Room kit"
+     },
+     {
+      "n": "R2",
+      "text": "Revised parts"
+     },
+     {
+      "n": "R3",
+      "text": "Running order"
+     }
+    ]
+   }
+  },
+  {
+   "number": 23,
+   "week": 8,
+   "title": "Dress rehearsal and the running order",
+   "contentCode": "P14",
+   "contentPoint": "Interpreting a range of genres and styles",
+   "assessmentEvent": false,
+   "outcomes": [
+    "MU5-PER-01",
+    "MU5-PER-02"
+   ],
+   "intention": "We are learning to prepare an arrangement for performance.",
+   "criteria": [
+    "I can play my part through a full run without stopping and state the attribution for our arrangement."
+   ],
+   "steps": [
+    "Each arrangement run once without stopping, in performance order, as it will be presented.",
+    "Attribution written for each arrangement: the work, its composer or artist, and what was changed.",
+    "One fix per group chosen from the run and rehearsed."
+   ],
+   "resources": [
+    "Room kit.",
+    "Final parts.",
+    "Running order.",
+    "Attribution notes."
+   ],
+   "enduring": "A run without stopping shows what a rehearsal with stopping hides.",
+   "body": {
+    "lead": "We are learning to prepare an arrangement for performance.",
+    "bring": "Instrument and final parts",
+    "plot": "band",
+    "clauses": [
+     {
+      "kind": "With the band",
+      "text": "Each group plays its arrangement once, start to finish, in the running order. Don't stop, even if something goes wrong. That's what next lesson will be like."
+     },
+     {
+      "kind": "On your own",
+      "text": "Write the attribution for your arrangement: the work, who wrote or recorded it, and what your group changed."
+     },
+     {
+      "kind": "In the room",
+      "text": "Pick one thing from the run that needs fixing and rehearse just that. Leave everything else alone."
+     }
+    ],
+    "criteria": [
+     "I can play my part through a full run without stopping.",
+     "I can state the attribution for our arrangement."
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "Room kit"
+     },
+     {
+      "n": "R2",
+      "text": "Final parts"
+     },
+     {
+      "n": "R3",
+      "text": "Running order"
+     },
+     {
+      "n": "R4",
+      "text": "Attribution notes"
+     }
+    ]
+   }
+  },
+  {
+   "number": 24,
+   "week": 8,
+   "title": "Arrangements performed to the class",
+   "contentCode": "P14",
+   "contentPoint": "Interpreting a range of genres and styles",
+   "assessmentEvent": false,
+   "outcomes": [
+    "MU5-PER-01",
+    "MU5-PER-02"
+   ],
+   "intention": "We are learning to interpret and present a work we have arranged.",
+   "criteria": [
+    "I can present my arrangement and explain the decisions in it."
+   ],
+   "steps": [
+    "Arrangements performed to the class, unmarked, with the attribution stated before each.",
+    "Each arranger says in one sentence what they changed and why.",
+    "Recorded for the process log and for the evidence file."
+   ],
+   "resources": [
+    "Room kit.",
+    "Recording device.",
+    "Attribution notes."
+   ],
+   "enduring": "Presenting the reasoning is part of presenting the work.",
+   "body": {
+    "lead": "We are learning to interpret and present a work we have arranged.",
+    "repertoire": "Music of Australia",
+    "bring": "Your instrument",
+    "plot": "band",
+    "clauses": [
+     {
+      "kind": "With the band",
+      "text": "Each arrangement is played to the class. It isn't marked. Say the attribution out loud before you start."
+     },
+     {
+      "kind": "In the room",
+      "text": "Each arranger says one sentence about what they changed and why. Explaining your choices is part of presenting your work."
+     },
+     {
+      "kind": "On your own",
+      "text": "We record them for your process log and the evidence file."
+     }
+    ],
+    "criteria": [
+     "I can present my arrangement.",
+     "I can explain one decision in it."
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "Room kit"
+     },
+     {
+      "n": "R2",
+      "text": "Recording device"
+     },
+     {
+      "n": "R3",
+      "text": "Attribution notes"
      }
     ]
    }

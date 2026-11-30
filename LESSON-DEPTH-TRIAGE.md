@@ -3,6 +3,14 @@
 Built 17 August 2026, before any of it is written, following the Year 10 precedent.
 **Nothing on this list is written until the teacher has signed off on the list itself.**
 
+**Renumbered 30 November 2026 for the AT4 move.** AT4 is now issued in Term 3 Week 9 and
+due in Term 4 Week 4, so the first five Level Up lessons moved to the end of Term 3 (now
+T3 #25 to #29) and the arranging block moved to Term 4 Weeks 7 and 8 (now T4 #19 to #24).
+Every number below is the new one, and each lesson kept its rating. "Rationale drafted and
+workshopped" was folded into T4 #10 and is gone; T4 #23, "Dress rehearsal and the running
+order", is new and was rehearsal, so it would have been rejected. One consequence: Term 3
+now holds two guides (#14 and #26) and Term 4 none.
+
 ## The test, unchanged from Year 10
 
 Two questions, asked of every one of the 123 inputs:
@@ -14,7 +22,7 @@ Two questions, asked of every one of the 123 inputs:
    Otherwise the `listen` block is enough.
 
 Test 2 is the expensive one and is meant to almost never fire. It fired twice in 28 on
-Year 10. It fires four times in 123 here, once per term.
+Year 10. It fires four times in 123 here, once per term as first built.
 
 Everything that is practice, rehearsal, performing, workshopping, feedback, reflection,
 logging, an assessment sitting or an issue-the-task lesson is left exactly as it is. Those
@@ -31,7 +39,7 @@ pattern, laid out to be read while playing. An explain holds the *why*: how the 
 works and what decision it lets you make. Where this list marks an explain beside a
 declared sheet, the two are split on that line and neither repeats the other. Four inputs
 were **rejected** on exactly this ground: T2 #12 walking bass, T2 #13 voicings,
-T4 #09 the motif bank, T4 #10 shares the timing sheet.
+T4 #02 the motif bank, T4 #03 shares the timing sheet.
 
 **No explain may name repertoire in the Term 3 Weeks 4 to 6 block.** T3 #11, #12 and #16
 carry explains, and all three are written about protocols and about the relationship
@@ -50,8 +58,8 @@ test 1 on content and is rejected on teaching grounds.
 | --- | --- | --- | --- | --- |
 | Term 1, Like a Version | 33 | 7 | 5 | 1 |
 | Term 2, Blues to Jazz | 30 | 7 | 3 | 1 |
-| Term 3, Sounds of Australia | 30 | 11 | 4 | 1 |
-| Term 4, Level Up | 30 | 9 | 1 | 1 |
+| Term 3, Sounds of Australia | 30 | 13 | 4 | 2 |
+| Term 4, Level Up | 30 | 7 | 1 | 0 |
 | **Total** | **123** | **34** | **13** | **4** |
 
 **A** means an absent student cannot do the input or the assessment without it, and the
@@ -78,7 +86,7 @@ most because Term 3 is the written and listening term, where book-work legitimat
 | 13 | 5 | What the studio did | B | Reverb, compression, doubling and tuning as four named things a listener can hear. |
 | 14 | 5 | A cover from outside the anglophone mainstream | B | Aesthetic judgement as cultural rather than ranked. Conceptually the hardest idea in the term. |
 | 16 | 6 | Rehearsal that fixes rather than describes | **A** | Isolate, slow, repeat, restore, with what each step is for. Exists only in the teacher's head and is the thing a student practising at home most needs. |
-| 19 | 7 | Arrangement choices | B | The decisions an arrangement is made of: key, tempo, instrumentation, cuts, repeats. Overlaps T3 #25 by design; T3 is arranging for new forces, this is interpretation. |
+| 19 | 7 | Arrangement choices | B | The decisions an arrangement is made of: key, tempo, instrumentation, cuts, repeats. Overlaps T4 #19 by design; T4 is arranging for new forces, this is interpretation. |
 | 20 | 7 | Sharing a recording | **A** | Copyright, permission, attribution, consent, and what a school account may publish. Legal content, needed correctly, cannot be inferred. |
 | 25 | 9 | Verse and chorus taken apart | **A** | How a song is built from sections, what actually changes at a chorus, and how a song signals that one is coming. Carries #28 and #31 as well. |
 | 30 | 10 | Notating melody over the progression | **A** | Rhythm values, rests, ties, and the usual errors named. A student cannot fix their own notation without this written down. |
@@ -118,8 +126,9 @@ its scales-of-effect idea is carried better at T3 #15, and #08 already holds the
 
 ## Term 3: Sounds of Australia
 
-The examination term, and the one where an absent student loses the most. Eleven A-grade
-explains, which is the highest of the four terms and is the right answer.
+The examination term, and the one where an absent student loses the most. Thirteen A-grade
+explains since the AT4 move, the highest of the four terms: ten in the examination work
+and three in the Level Up opening, Weeks 9 and 10.
 
 | # | Wk | Input | Block | What the explain has to carry |
 | --- | --- | --- | --- | --- |
@@ -136,15 +145,18 @@ explains, which is the highest of the four terms and is the right answer.
 | 19 | 7 | The first cold excerpt | **A** | The method for an unfamiliar work: what to listen for first, second and third, and what to write while it is still playing. Pure technique, entirely in the teacher's head. |
 | 20 | 7 | Writing the context sentence | **A** | What separates a defensible inference from a guess, in the exam's own terms. |
 | 21 | 7 | Examination technique | **A** | Reading the question, budgeting time, using the three playings for three different jobs, and how to recover when the first playing gives you nothing. |
-| 25 | 9 | Arranging an Australian work | B | Purpose, audience and forces as the three decisions, and what is lost when the forces change. |
-| 26 | 9 | Protocols when arranging | **A** | Studied against adapted, and how to tell which a piece of material is. Permission, attribution and intellectual property in a real case. |
+| 25 | 9 | Motif: the smallest usable idea | **A** | Repetition, sequence, inversion, augmentation and fragmentation, each defined and each shown on the same three notes. The compositional vocabulary of the whole of Level Up. |
+| 26 | 9 | Leitmotif: an idea attached to something | **A** | What makes an idea a leitmotif, and what must stay constant for it to survive transformation. |
+| 28 | 10 | Why game music loops and film music does not | **A** | The conceptual spine of Level Up: a fixed length somebody else set against a length nobody knows. |
+| 29 | 10 | Adaptive music, layered stems and the stinger | B | Layers, stems and stingers named, and why every combination has to work. Also carries T4 #16. |
 
-**Guide: #14.** A protest work where the whole difficulty is hearing the musical feature
+**Guides: #14 and #26.** #26 is the leitmotif guide, moved here from Term 4 with its
+lesson. #14 is a protest work where the whole difficulty is hearing the musical feature
 rather than reading the lyric. Cues point at the music. Deliberately chosen outside the
 Weeks 4 to 6 block, which can carry no guide at all until the consultation is done.
 
 Rejected: 01 (on teaching grounds, see above), 03, 06, 10, 13, 15, 16, 17, 22, 23, 24,
-27, 28, 29, 30. **#16, protocols in performance**, is the closest call on the whole list:
+27, 30. **#16, protocols in performance**, is the closest call on the whole list:
 its four questions are genuinely different from #11's, and if the teacher wants a 16th it
 is that one.
 
@@ -152,23 +164,22 @@ is that one.
 
 | # | Wk | Input | Block | What the explain has to carry |
 | --- | --- | --- | --- | --- |
-| 01 | 1 | Motif: the smallest usable idea | **A** | Repetition, sequence, inversion, augmentation and fragmentation, each defined and each shown on the same three notes. The compositional vocabulary of the whole term. |
-| 02 | 1 | Leitmotif: an idea attached to something | **A** | What makes an idea a leitmotif, and what must stay constant for it to survive transformation. |
-| 03 | 1 | Why game music loops and film music does not | **A** | The conceptual spine of the unit: a fixed length somebody else set against a length nobody knows. |
-| 05 | 2 | Adaptive music, layered stems and the stinger | B | Layers, stems and stingers named, and why every combination has to work. Also carries #18. |
-| 06 | 2 | Building a loop that bears repeating | **A** | Harmony that does not resolve too hard, variation inside the loop, and a seam that does not click. Three rules a student applies alone. |
-| 10 | 4 | Reading a timing sheet | **A** | The arithmetic of choosing a tempo so hit points land on useful beats, worked through. Currently done on the board and nowhere else. The sheet itself is the blueprint's job. |
-| 13 | 5 | Orchestration and register | **A** | What each family and each register does to meaning, given identical notes. |
-| 15 | 5 | Markings that tell a player what you meant | **A** | The marking vocabulary, plus what an orchestral part expects against what a rhythm section part expects. |
-| 19 | 7 | The 250-word rationale | **A** | What a rationale has to do, and the four-decisions-at-sixty-words plan. **Wants a worked model inside it.** |
-| 21 | 7 | Sound sources, samples and IP | **A** | Samples, libraries and licences, and which may appear in work handed in for marks. Distinct from T1 #20, which is about sharing a performance. |
+| 01 | 1 | Building a loop that bears repeating | **A** | Harmony that does not resolve too hard, variation inside the loop, and a seam that does not click. Three rules a student applies alone. |
+| 03 | 1 | Reading a timing sheet | **A** | The arithmetic of choosing a tempo so hit points land on useful beats, worked through. Currently done on the board and nowhere else. The sheet itself is the blueprint's job. |
+| 06 | 2 | Orchestration and register | **A** | What each family and each register does to meaning, given identical notes. |
+| 07 | 3 | Markings that tell a player what you meant | **A** | The marking vocabulary, plus what an orchestral part expects against what a rhythm section part expects. |
+| 10 | 4 | The 250-word rationale | **A** | What a rationale has to do, and the four-decisions-at-sixty-words plan. **Wants a worked model inside it.** |
+| 17 | 6 | Sound sources, samples and IP | **A** | Samples, libraries and licences, and which may appear in work handed in for marks. Distinct from T1 #20, which is about sharing a performance. |
+| 19 | 7 | Arranging an Australian work | B | Purpose, audience and forces as the three decisions, and what is lost when the forces change. |
+| 20 | 7 | Protocols when arranging | **A** | Studied against adapted, and how to tell which a piece of material is. Permission, attribution and intellectual property in a real case. |
 
-**Guide: #02, leitmotif.** Two screen works, one idea transformed across time. The cue
-table is the only way to show what was held constant and what moved.
+**No guide since the AT4 move.** The leitmotif guide went to Term 3 with its lesson (now
+T3 #26): two screen works, one idea transformed across time, where the cue table is the
+only way to show what was held constant and what moved.
 
-Rejected: 04, 07, 08, 09, 11, 12, 14, 16, 17, 18, 20, 22 to 30. **#07, #08 and #16** are
-rejected as duplicates of #03. **#14** duplicates #13, though it is the strongest guide
-candidate that did not get one.
+Rejected: 02, 04, 05, 08, 09, 11, 12, 13, 14, 15, 16, 18, 21, 22, 23 (new, rehearsal), 24
+to 30. **#13, #14 and #08** are rejected as duplicates of T3 #28. **#15** duplicates #06,
+though it is the strongest guide candidate that did not get one.
 
 ## What has to be built before a word is written
 
@@ -185,8 +196,8 @@ decides for us:
 
 **The guides need the embedding gap closed first.** A cue table whose times cannot seek a
 player is a list of numbers. The four guides sit on inputs T1 #04, T2 #02, T3 #14 and
-T4 #02, and every id for those is already verified in the register. So the order is:
-embed, then guide.
+T3 #26 (first planned as T4 #02), and every id for those is already verified in the
+register. So the order is: embed, then guide.
 
 ## Three questions for sign-off
 
@@ -194,11 +205,11 @@ embed, then guide.
    Recommendation: **A only first**, all four terms, then look at the B list against real
    pages rather than against this table.
 2. **Does Year 9 get a `worked` block as well?** **Ruled yes on 17 August 2026, and no to
-   `check`.** T1 #26, T3 #09 and T4 #19 take a `worked` block instead of a 250-word
+   `check`.** T1 #26, T3 #09 and T4 #10 take a `worked` block instead of a 250-word
    explain: a model answer with the reasoning shown, and a zero-mark answer that looks
    fine and is not. No `check`, since Year 9 has no gapfill for it to answer.
    **Designed, built and documented on 18 August 2026** as the two takes block; see
-   `DESIGN.md`. T3 #09 carries the exemplar, T1 #26 and T4 #19 are still to be written.
+   `DESIGN.md`. T3 #09 carries the exemplar, T1 #26 and T4 #10 are still to be written.
 3. **Confirm the four guides**, or cut to two. Recommendation: **keep four**, one per term,
    but build them after the embedding work rather than alongside it.
 
@@ -209,5 +220,5 @@ only with individual Bs promoted against the named gate, T3 #14 promoted before 
 and `worked` yes / `check` no.
 
 Written as at 18 August 2026: all four guides, 33 of the 35 explains, and all three worked
-blocks (T3 #09, T1 #26 and T4 #19). The explains on T3 #09 and T4 #19 were never owed,
+blocks (T3 #09, T1 #26 and T4 #10). The explains on T3 #09 and T4 #10 were never owed,
 because both take a worked block instead. Nothing from this list is outstanding.
