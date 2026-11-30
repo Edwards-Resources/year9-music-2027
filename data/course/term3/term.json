@@ -51,20 +51,20 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The question is opened rather than answered. Is a work Australian because of where it was made, who made it, what it is about, or how it sounds?"
+      "text": "What makes a piece of music Australian? Is it where it was made, who made it, what it's about or how it sounds? We won't settle it today."
      },
      {
       "kind": "In the room",
-      "text": "Three works, one for each of those answers. Listen for what each one tells you about the people who made it."
+      "text": "We listen to three works, one for each of those answers. Listen for what each one tells you about the people who made it."
      },
      {
       "kind": "On your own",
-      "text": "Write your provisional answer and keep it. You get it handed back in Week 10 to see what moved."
+      "text": "Write down your answer for now and keep it. I'll hand it back in Week 10 so you can see if you've changed your mind."
      }
     ],
     "criteria": [
      "I can explain what a work reflects about the people who made it.",
-     "I can give a reason for calling a work Australian, or for not."
+     "I can give a reason why a work is or isn't Australian."
     ],
     "listen": [
      {
@@ -127,15 +127,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The dot point has three parts and always the same three: the feature, what it sounds like and where in the excerpt, then why it is there."
+      "text": "A dot point has three parts. Name the feature, say what it sounds like and where it is in the excerpt, then say why it's there."
      },
      {
       "kind": "In the room",
-      "text": "Terminology and structure are taught together, because a precise word in the wrong structure still loses the mark."
+      "text": "We learn the terms and the structure together. If you use the right word in the wrong structure you still lose the mark."
      },
      {
       "kind": "On your own",
-      "text": "Three dot points on one short excerpt, marked live in front of you against the AT3 criteria."
+      "text": "You write three dot points on one short excerpt and I mark them in front of you against the AT3 criteria."
      }
     ],
     "criteria": [
@@ -157,23 +157,23 @@
      }
     ],
     "explain": {
-     "title": "The dot point, now against a marker's criteria",
+     "title": "The dot point against a marker's criteria",
      "body": [
       {
-       "p": "You already know the shape: a feature, what it sounds like and where, and why it is there. What's different in an examination response is that a real marker is checking each part against a criteria sheet, not just reading for sense."
+       "p": "You already know the shape. Name the feature, say what it sounds like and where, then say why it's there. In an exam a marker checks each part against a criteria sheet."
       },
       {
-       "h": "What a marker is actually checking"
+       "h": "What a marker checks"
       },
       {
        "ul": [
         "**The feature has to be named precisely.** “The rhythm” is not a feature. “Syncopation in the melody” is.",
-        "**The location has to be specific enough to check.** “Later in the piece” cannot be verified against the recording. A bar number, a timing, or a clearly identified section can.",
-        "**The reason has to connect to the feature you named**, not restate the general mood of the piece. If your reason would work unchanged for a different feature, it isn't doing its job."
+        "**The location has to be specific enough to check.** A marker can't check “later in the piece” against the recording. They can check a bar number, a timing or a section you've clearly named.",
+        "**The reason has to connect to the feature you named.** Don't just restate the mood of the piece. If your reason would still work for a different feature, it isn't a reason for this one."
        ]
       },
       {
-       "p": "A precise word in the wrong structure still loses the mark, and a correct structure with vague words loses it just as fast. Both have to be right at once, which is why this lesson marks live: seeing exactly where a real response gains or loses a mark is faster than being told the rule in the abstract."
+       "p": "You lose the mark for a precise word in the wrong structure. You also lose it for the right structure with vague words. That's why we mark live this lesson, so you can see where a real response gains or loses a mark."
       }
      ]
     }
@@ -213,15 +213,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The weekly aural routine moves into examination format today. Excerpt played three times, one element, written response, timed."
+      "text": "From today the weekly aural routine runs like the exam. You hear the excerpt three times, answer on one element and write to time."
      },
      {
       "kind": "In flat.io",
-      "text": "Your aural notebook lives here all term, so every response is in one place when you revise in Week 7."
+      "text": "Keep every response in your aural notebook this term. Then it's all in one place when you revise in Week 7."
      },
      {
       "kind": "In the room",
-      "text": "Responses are marked against the AT3 criteria and returned the same lesson. The real paper's timing starts now so it is ordinary by Week 8."
+      "text": "I mark your responses against the AT3 criteria and give them back the same lesson. We use the real paper's timing from now on so it feels normal by Week 8."
      }
     ],
     "criteria": [
@@ -277,15 +277,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Pitch and melody in Australian repertoire: range, contour, the intervals that give a tune its shape, and where the melody sits in the texture."
+      "text": "We look at pitch and melody in Australian music. That means range, contour, the intervals that shape a tune, and where the melody sits in the texture."
      },
      {
       "kind": "In the room",
-      "text": "The same excerpt three times with a different pitch question each time. Repeated listening only works if the target changes."
+      "text": "You hear the same excerpt three times and get a different pitch question each time. Listening again only helps if you're listening for something new."
      },
      {
       "kind": "On your own",
-      "text": "Fill the prompted pitch grid while you listen. Then two dot points on melody, written to time. Precision about one element beats vagueness about four."
+      "text": "Fill in the pitch grid while you listen. Then write two timed dot points on melody."
      }
     ],
     "criteria": [
@@ -314,18 +314,18 @@
      "title": "Melody: range, contour, shape",
      "body": [
       {
-       "p": "Pitch and melody are two different questions asked together. Pitch is where the notes sit; melody is what they do once you put them in order."
+       "p": "Pitch and melody are two questions asked together. Pitch is where the notes sit. Melody is what they do once you put them in order."
       },
       {
        "ul": [
-        "**Range** is the distance from the lowest note to the highest, described as wide or narrow rather than guessed at.",
-        "**Contour** is the overall shape as the melody moves: rising, falling, arch-shaped, or built from small repeated cells.",
-        "**Interval shape** is what actually gets you from one note to the next: stepwise movement sounds smooth, leaps sound more dramatic, and a melody that mixes both has decided where to spend each.",
-        "**Where the melody sits in the texture** matters as much as what it does: the same tune sung alone reads differently from the same tune buried under three other layers."
+        "**Range** is the distance from the lowest note to the highest. Describe it as wide or narrow.",
+        "**Contour** is the overall shape of the melody. It might rise, fall, arch, or be built from small repeated cells.",
+        "**Interval shape** is how the melody gets from one note to the next. Stepwise movement sounds smooth and leaps sound more dramatic. Most melodies use both, so notice where each one turns up.",
+        "**Where the melody sits in the texture** matters too. The same tune sounds different sung alone than it does under three other layers."
        ]
       },
       {
-       "p": "Precision beats coverage here. One dot point that nails the contour and says exactly what effect it creates is worth more than a dot point that mentions range, contour and interval all at once without landing on any of them. The lesson gives you the same excerpt three times because a different target each time forces exactly that kind of precision."
+       "p": "One dot point that pins down the contour and says exactly what it does is worth more than one that mentions range, contour and intervals and says nothing clear about any of them. That's why you hear the same excerpt three times with a different question each time."
       }
      ]
     }
@@ -364,15 +364,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "A work examined for whose experience it carries. The lyric is the easy answer; the question is how the music carries it."
+      "text": "We look at a work and ask whose experience it carries. The lyrics are the easy answer. The real question is how the music carries it."
      },
      {
       "kind": "In the room",
-      "text": "Identity and values discussed with care and with evidence. An opinion about a song is not yet a reading of it."
+      "text": "We talk about identity and values carefully and back up what we say. Having an opinion about a song isn't the same as reading it closely."
      },
      {
       "kind": "On your own",
-      "text": "One dot point on a musical feature that carries the meaning. The feature, not the words."
+      "text": "Write one dot point on a musical feature that carries the meaning. Leave the lyrics out of it."
      }
     ],
     "criteria": [
@@ -429,19 +429,19 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The class band plays Great Southern Land, interpreting it rather than reproducing it, with a part matched to what you can already play."
+      "text": "The class band plays Great Southern Land. You get a part that matches what you can already play, and we make the song our own instead of copying the record."
      },
      {
       "kind": "With the band",
-      "text": "Name the conventions while you are playing them. What has to be right for this to sound like what it is?"
+      "text": "Name the conventions of the style while you play them. What has to be right for this to sound like the real thing?"
      },
      {
       "kind": "On your own",
-      "text": "The performance is recorded and played back against the original. Listen for the gap and say where it is."
+      "text": "We record the performance and play it back next to the original. Listen for the difference and say where it is."
      }
     ],
     "criteria": [
-     "I can play in the style of the work rather than only the notes.",
+     "I can play in the style of the work as well as the notes.",
      "I can name a convention of the style I played."
     ],
     "listen": [
@@ -500,20 +500,20 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Texture and timbre in three Australian works: how many layers there are, what each one is doing, and what each sound source contributes."
+      "text": "We look at texture and timbre in three Australian works. How many layers are there, what is each one doing, and what does each sound source add?"
      },
      {
       "kind": "In the room",
-      "text": "Layer by layer, with the mix isolated wherever the recording allows it. Texture is countable, and counting it is where the analysis starts."
+      "text": "We go layer by layer and isolate parts of the mix where the recording lets us. Start your analysis by counting the layers."
      },
      {
       "kind": "On your own",
-      "text": "Fill the prompted grids for texture and for timbre while you listen. Then two dot points, written to time and marked against the criteria. One element each, as always."
+      "text": "Fill in the texture and timbre grids while you listen. Then write two timed dot points, one on each element, and we mark them against the criteria."
      }
     ],
     "criteria": [
      "I can describe the layers in an excerpt.",
-     "I can say what each sound source contributes."
+     "I can say what each sound source adds."
     ],
     "patched": [
      {
@@ -534,20 +534,20 @@
      }
     ],
     "explain": {
-     "title": "Texture is countable",
+     "title": "Counting the texture",
      "body": [
       {
-       "p": "Texture analysis starts with a number: how many layers are actually in the excerpt right now. Not felt, counted."
+       "p": "Start a texture answer by counting how many layers you can hear at that moment."
       },
       {
        "ul": [
-        "**Count the layers.** Melody, harmony, bass, percussion — isolate each one in turn if the recording allows it, and say how many are sounding at once.",
-        "**Say what each layer is doing.** A layer can carry the melody, fill harmony underneath, mark the pulse, or add colour without doing any of those three. Two layers doing the same job is a different texture from two layers each doing something different.",
-        "**Timbre is the quality, not the instrument.** A guitar and a piano can play the same note and sound completely different. Naming the instrument is the performing media half of the element. Timbre is the other half: what that sound is like, in its own words, such as bright, breathy, distorted or hollow."
+        "**Count the layers.** Listen for melody, harmony, bass and percussion. Pick out each one if the recording lets you, and say how many are playing at once.",
+        "**Say what each layer is doing.** A layer might carry the melody, fill in harmony, keep the pulse or just add colour. Two layers doing the same job make a different texture from two layers doing different jobs.",
+        "**Timbre is what the sound is like.** A guitar and a piano can play the same note and sound completely different. Naming the instrument is the performing media half of the element. Timbre is the other half, where you describe the sound itself with words like bright, breathy, distorted or hollow."
        ]
       },
       {
-       "p": "A texture answer that says “it builds up” has counted nothing. A texture answer that says “a solo voice at the opening becomes four layers by the second verse: melody, backing vocal, guitar and bass” has, and that second version is the one that scores."
+       "p": "“It builds up” doesn't count anything. “A solo voice at the opening becomes four layers by the second verse: melody, backing vocal, guitar and bass” does, and that's the answer that gets marks."
       }
      ]
     }
@@ -586,15 +586,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "One excerpt mapped for structure: the sections, the order they come in, and how much time each one gets."
+      "text": "Map the structure of one excerpt. What are the sections, what order do they come in, and how long is each one?"
      },
      {
       "kind": "In the room",
-      "text": "Then the same excerpt for duration: metre, tempo and how the piece uses time. Two questions about time are not the same question."
+      "text": "Then go back to the same excerpt for duration. Listen for metre, tempo and how the piece uses time. Structure and duration are both about time, but they're different questions."
      },
      {
       "kind": "On your own",
-      "text": "Fill the prompted grids for structure and duration while you listen. Then timed writing under examination conditions, one dot point on each of the two."
+      "text": "Fill in the structure and duration grids while you listen. Then write one timed dot point on each under exam conditions."
      }
     ],
     "criteria": [
@@ -630,18 +630,18 @@
      "title": "Structure and duration are two separate questions",
      "body": [
       {
-       "p": "Both are about time, which is exactly why they get confused. Structure asks what order the sections come in and how big each one is. Duration asks how the piece moves through time from moment to moment: its metre, its tempo, its use of longer and shorter note values."
+       "p": "Both are about time, and that's why people mix them up. Structure asks what order the sections come in and how long each one is. Duration asks how the piece moves through time from moment to moment. That means its metre, its tempo and its long and short note values."
       },
       {
        "ul": [
-        "**Structure** is the big shape: intro, verse, chorus, bridge, however many sections there are and in what order. Answering it means naming sections and their proportions, not just listing them.",
-        "**Metre** is how the beats are grouped, in twos, threes, fours, and whether it stays constant or changes.",
+        "**Structure** is the big shape. Intro, verse, chorus, bridge, however many sections there are and what order they're in. Name the sections and say how long they are compared to each other. Don't just list them.",
+        "**Metre** is how the beats are grouped (in twos, threes or fours) and whether that stays the same or changes.",
         "**Tempo** is the speed of the pulse, and whether it is steady or moves.",
-        "**Use of duration** is the pattern of long and short note values across the piece, and what that pattern does to the feel."
+        "**Use of duration** is the pattern of long and short notes across the piece and what it does to the feel."
        ]
       },
       {
-       "p": "The trap is answering a duration question with a structure answer, because both can sound like they're describing “what happens over time”. Ask which question was actually asked: does it want the shape of the piece, or the piece's relationship to the clock underneath it? They are graded separately, and a structure answer to a duration question earns nothing."
+       "p": "The trap is giving a structure answer to a duration question, because both seem to describe “what happens over time”. Check which question you were asked. Does it want the shape of the piece, or how the piece moves against the pulse underneath it? They're marked separately, and a structure answer to a duration question gets nothing."
       }
      ]
     }
@@ -679,15 +679,15 @@
     "clauses": [
      {
       "kind": "In pairs",
-      "text": "Real responses, anonymised, marked against the AT3 criteria. Award the mark, then justify it to the person next to you."
+      "text": "We mark real responses against the AT3 criteria, with names removed. Give each one a mark and then explain your mark to the person next to you."
      },
      {
       "kind": "In the room",
-      "text": "What a vague response costs, shown in marks rather than described. The marker's view made visible."
+      "text": "You'll see how many marks a vague response loses. This is what the marker sees."
      },
      {
       "kind": "On your own",
-      "text": "Remark your own Week 1 response. Understanding the criteria is faster than guessing what is wanted."
+      "text": "Remark the response you wrote in Week 1. Once you understand the criteria you don't have to guess what's wanted."
      }
     ],
     "criteria": [
@@ -711,21 +711,21 @@
     "worked": {
      "question": "Describe the timbre in the opening of the excerpt.",
      "marks": "2 marks",
-     "brief": "Both of these are the length students actually write, and one of them is worth nothing. The difference is not effort and it is not vocabulary. It is whether the sentence could have been written by someone who never heard the excerpt.",
+     "brief": "Both answers are the length students actually write, and one of them is worth nothing. The difference isn't effort or vocabulary. It's whether someone who never heard the excerpt could have written it.",
      "model": "Bright and thin timbre in the opening: one clean electric guitar with no distortion, high in its range, playing on its own for about eight bars before anything else comes in.",
      "rungs": [
       {
        "move": "Identify",
-       "text": "Name the quality, in words that belong to timbre. _Bright and thin._ This is the first mark and it is the one most often thrown away, because “a nice sound” names no quality at all and could sit under any excerpt in the paper."
+       "text": "Name the quality in words that belong to timbre. _Bright and thin._ This is the first mark and the one students lose most often. “A nice sound” doesn't name a quality, and it could go under any excerpt in the paper."
       },
       {
        "move": "Describe",
-       "text": "Add what is making that sound and where it is. _One clean electric guitar, high in its range, alone for about eight bars._ The test for the second mark is whether a marker could hear the opening from your words without playing the recording."
+       "text": "Add what's making the sound and where it is. _One clean electric guitar, high in its range, alone for about eight bars._ For the second mark, a marker should be able to hear the opening in their head from your words without playing the recording."
       }
      ],
      "zero": {
       "answer": "The timbre in the opening is very effective and creates a great atmosphere for the piece.",
-      "why": "It reads like an answer, it is a whole sentence, and it earns nothing. Nothing in it could only have been written by someone who heard this excerpt: put any other opening under it and the sentence still stands. **Effect without a named sound is the most common way a full page of writing earns no marks at all**, and it is the thing to check for first when you mark somebody else's response today."
+      "why": "It reads like an answer and it's a full sentence, but it gets nothing. Someone who never heard this excerpt could have written it. Put any other opening under it and it still works. **Describing an effect without naming the sound is the most common way a full page earns no marks.** Check for it first when you mark someone else's response today."
      }
     }
    }
@@ -761,15 +761,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "AT3 is issued today: an aural paper of about 30 minutes, sat in Week 8, and it names the elements it examines."
+      "text": "AT3 is handed out today. It's an aural paper of about 30 minutes that you sit in Week 8, and it lists the elements it tests."
      },
      {
       "kind": "In the room",
-      "text": "The shape of it. Objective identification items, short written answers, one partly unseen excerpt, and no extended response."
+      "text": "Here's how the paper is set out. There are identification questions, short written answers and one excerpt that's partly unseen. There's no extended response."
      },
      {
       "kind": "On your own",
-      "text": "Map the paper against the writing you have already done. Nothing on it is a surprise except the excerpt."
+      "text": "Match the paper against the writing you've already done. The only surprise on it is the excerpt."
      }
     ],
     "criteria": [
@@ -820,15 +820,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Before any listening: the protocols for studying the music of Aboriginal and Torres Strait Islander Peoples. They come first, not alongside."
+      "text": "Before we listen to anything, we go through the protocols for studying the music of Aboriginal and Torres Strait Islander Peoples. They come first."
      },
      {
       "kind": "In the room",
-      "text": "What this class may do with the material, what it may not, and why permission and attribution are not formalities."
+      "text": "We cover what this class may do with the material and what it may not. We also talk about why permission and attribution matter."
      },
      {
       "kind": "In the room",
-      "text": "The works for this block are chosen through the school's consultation. They are named in class once that is done, and not before."
+      "text": "The works for this block are chosen through the school's consultation. I'll name them in class once that's done."
      }
     ],
     "criteria": [
@@ -849,17 +849,17 @@
      "title": "Before any listening: the protocols",
      "body": [
       {
-       "p": "Before this block plays a single excerpt, the protocols that govern how this class studies music of Aboriginal and Torres Strait Islander Peoples are stated in full, because they apply to how the material is used, not just to what is said about it afterwards."
+       "p": "Before we play a single excerpt in this block, we go through the protocols for how this class studies music of Aboriginal and Torres Strait Islander Peoples. They apply to how we use the material as well as to what we say about it."
       },
       {
        "ul": [
-        "**Permission is not a formality.** Music connected to Country, ceremony or community can carry restrictions on who may hear it, perform it, or discuss it, and those restrictions are set by the community it belongs to, not by this classroom.",
-        "**Attribution names the community, not just an artist.** Where a work comes from, and whose knowledge and Country it carries, is part of what has to be said about it correctly, every time it is discussed.",
-        "**Consultation decides what this class studies.** The specific works for this block are selected through the school's own consultation process, and named in class only once that process is complete, not before, and not by guesswork in the meantime."
+        "**Permission matters.** Music connected to Country, ceremony or community can have rules about who may hear it, perform it or talk about it. The community it belongs to sets those rules. This classroom doesn't.",
+        "**Attribution names the community as well as the artist.** Every time we talk about a work, we say correctly where it comes from and whose knowledge and Country it carries.",
+        "**Consultation decides what this class studies.** The works for this block are chosen through the school's consultation process. I'll name them in class once it's finished, and we don't pick any by guessing in the meantime."
        ]
       },
       {
-       "p": "These protocols are not a preamble to the listening that comes after. They are the condition the listening happens under. Everything this block does with a work, in class or in writing, applies them, and that starts here, before anything has been heard."
+       "p": "The protocols aren't an introduction we get through before the listening starts. They apply the whole time. Everything we do with a work in this block, in class or in writing, follows them from today."
       }
      ]
     }
@@ -897,15 +897,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Repertoire selected through the consultation, heard with last lesson's protocols already in force rather than restated as a preamble."
+      "text": "We listen to music chosen through the consultation. Last lesson's protocols still apply, so we won't go over them again."
      },
      {
       "kind": "In the room",
-      "text": "The relationship between a work and the Country it belongs to, described in the terms the community itself uses."
+      "text": "We describe how a work relates to the Country it belongs to, using the community's own terms."
      },
      {
       "kind": "On your own",
-      "text": "A written response, with the protocols applied to how you write it as well as to how you listened."
+      "text": "Write a response. The protocols apply to how you write as well as how you listen."
      }
     ],
     "criteria": [
@@ -930,17 +930,17 @@
      "title": "A work and the Country it belongs to",
      "body": [
       {
-       "p": "Describing how Place, Country and Languages appear in a piece of music is not the same task as describing its key or its instrumentation. It asks how the music itself carries a relationship to a specific Country, and that relationship is described in the terms the community itself uses for it, not in borrowed general language."
+       "p": "Describing how Place, Country and Languages show up in a piece is a different job from describing its key or its instruments. You're explaining how the music carries a connection to a particular Country. Use the community's own words for that connection instead of general ones."
       },
       {
        "ul": [
-        "**Language in the music is not decoration.** Where a song is sung in a Language, that Language carries meaning and connection that a translation does not fully hold, and analysis needs to say so rather than treat the words as incidental to the music.",
-        "**Place and Country can be reflected in sound as well as in words** — in the instruments used, in melodic material connected to a specific Country, or in how a work marks a relationship to land that a listener from outside it would not recognise unprompted.",
-        "**Use the community's own terms.** Where a source describes a relationship in specific language — a place name, a Language name, a description of significance — that is the correct term to use, not a generic substitute that sounds equivalent but isn't."
+        "**A Language in a song matters.** When a song is sung in a Language, that Language carries meaning and connection that a translation can't fully hold. Your analysis needs to say so.",
+        "**Place and Country can show up in the sound as well as the words.** Listen to the instruments, to melodic material connected to a particular Country, and to how a work marks a connection to land that an outsider wouldn't pick up on their own.",
+        "**Use the community's own terms.** If a source uses a specific place name, Language name or description of significance, use that word. Don't swap in a general word that seems close enough."
        ]
       },
       {
-       "p": "This is analysis under the same protocols as the previous lesson, applied now to how you write rather than only to how you listen. Getting the terms right is part of getting the analysis right, not a separate courtesy on top of it."
+       "p": "This is analysis under the same protocols as last lesson. This time they apply to your writing too. Getting the terms right is part of getting the analysis right."
       }
      ]
     }
@@ -979,15 +979,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Extended listening from the consulted repertoire. The protocols govern how the class listens, how it discusses and how it writes."
+      "text": "We do some longer listening from the consulted repertoire. The protocols apply to how we listen, how we talk about it and how we write."
      },
      {
       "kind": "In the room",
-      "text": "Attribution practised until it is automatic: the artist, the community and the source, correctly, every time."
+      "text": "Every time you name a work, name the artist, the community and the source. We practise this until you do it without thinking."
      },
      {
       "kind": "On your own",
-      "text": "Timed writing on one element, on the blank grid. Write in what to listen for before the first playing. Correct attribution is part of the analysis, not an afterthought to it."
+      "text": "Write to time on one element using the blank grid. Fill in what to listen for before the first playing. Getting the attribution right is part of the analysis."
      }
     ],
     "criteria": [
@@ -1047,15 +1047,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "One Australian work examined for what changed because of it. Music does work in the world, and the working is audible."
+      "text": "We look at one Australian work and what changed because of it."
      },
      {
       "kind": "In the room",
-      "text": "The argument and the music that carries it are separated. A song can be right about something and still be badly made."
+      "text": "We pull apart what the song argues and how the music carries it. A song can be right about something and still be badly made."
      },
      {
       "kind": "On your own",
-      "text": "Two dot points: one on a musical feature, one on the effect that feature has."
+      "text": "Write two dot points. One is on a musical feature and the other is on the effect that feature has."
      }
     ],
     "criteria": [
@@ -1078,7 +1078,7 @@
      }
     ],
     "guide": {
-     "brief": "One work, three moments in its arrangement. Press the name to play it from the top, or a time to drop into that moment.",
+     "brief": "We listen to three moments in one song. Press the name to play it from the start, or press a time to jump to that moment.",
      "works": [
       {
        "title": "I Was Only 19",
@@ -1087,15 +1087,15 @@
        "cues": [
         {
          "at": 12,
-         "text": "The band swells here, then pulls back within a few bars. Listen for the arrangement holding itself in rather than letting the moment grow."
+         "text": "The band swells here and then pulls back within a few bars. Listen for how the arrangement holds back instead of letting the moment grow."
         },
         {
          "at": 213,
-         "text": "The fullest and most sustained the arrangement ever gets, and the only point in the song where it stays this way for this long."
+         "text": "This is the fullest the arrangement gets. It's also the only place in the song where it stays this full for this long."
         },
         {
          "at": 255,
-         "text": "It fades rather than finishing on a chord. A work like this does not get a triumphant last note."
+         "text": "The song fades out instead of ending on a chord. A song like this doesn't get a big finish."
         }
        ]
       }
@@ -1105,17 +1105,17 @@
      "title": "Separating the argument from the music that carries it",
      "body": [
       {
-       "p": "A song can be right about something and still be badly made, and a song can be brilliantly made in service of an argument you disagree with. Judging the two together blurs both judgements, so this lesson asks for them apart."
+       "p": "A song can be right about something and still be badly made. It can also be brilliantly made and argue something you disagree with. If you judge both at once you blur them, so this lesson asks for them separately."
       },
       {
        "ul": [
-        "**What did the work argue?** State the argument itself, in your own words, the way you'd summarise any position, not the song's mood, its subject matter, or how it made you feel.",
-        "**What musical feature carried it?** Name a specific feature — a lyric delivered over a bare texture, a melody that stays plain rather than building, a specific instrumental choice — and say what that feature does to how the argument lands.",
-        "**Connect the two, in that order.** The feature only matters because of the effect it has on the argument's force. Naming a feature without saying what it does to the argument is description; saying what the argument was without naming how the music carries it is a lyric summary, not music analysis."
+        "**What did the work argue?** Put the argument in your own words, the way you'd sum up anyone's point of view. Don't describe the song's mood, its subject or how it made you feel.",
+        "**What musical feature carried it?** Name one musical feature and say what it does to the argument. For example, the lyric might be sung over a bare texture, or the melody might stay plain and never build.",
+        "**Connect the two in that order.** The feature only matters because of what it does to the argument. If you name a feature and don't say what it does, that's description. If you state the argument and don't say how the music carries it, that's a lyric summary."
        ]
       },
       {
-       "p": "Music doing work in the world is not a metaphor: a listener's response to an argument really can change because of how it was set to music rather than only what was said. That working is what this pair of dot points is asking you to make audible."
+       "p": "The way a song is set to music can change how people react to what it says. Your two dot points need to show that happening."
       }
      ]
     }
@@ -1154,15 +1154,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "A second work, the same question, twenty years later. The point being made is about music rather than about one song."
+      "text": "We look at a second work from twenty years later and ask the same question. This shows the point is about music in general and not just one song."
      },
      {
       "kind": "In the room",
-      "text": "Local, national and international are three different sizes of effect, and a work can manage one of them without the others."
+      "text": "A work can have an effect locally, nationally or internationally. It can manage one of those without the others."
      },
      {
       "kind": "On your own",
-      "text": "Timed writing under examination conditions. Separate a local effect from a national one and give the evidence for both."
+      "text": "Write to time under exam conditions. Separate a local effect from a national one and give evidence for both."
      }
     ],
     "criteria": [
@@ -1231,20 +1231,20 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Repertoire selected through the school's consultation, with the protocols applied to the performance itself and not only to the study of it."
+      "text": "We work on music chosen through the school's consultation. This time the protocols apply to performing it as well as studying it."
      },
      {
       "kind": "In the room",
-      "text": "What may be performed, by whom, in what setting, and what has to be asked first. Four questions, answered before anyone plays."
+      "text": "Before anyone plays, we answer four questions. What may be performed, who may perform it, where, and what do we need to ask first?"
      },
      {
       "kind": "With the band",
-      "text": "Attribution is rehearsed as part of the performance, in the same run as the music rather than tacked on at the end."
+      "text": "We rehearse the attribution as part of the performance, in the same run as the music."
      }
     ],
     "criteria": [
      "I can say what I must check before performing this work.",
-     "I can do the checking rather than assume it has been done."
+     "I can do the checking myself instead of assuming someone else has."
     ],
     "patched": [
      {
@@ -1296,15 +1296,15 @@
     "clauses": [
      {
       "kind": "With the band",
-      "text": "The performance refined, with attention to what the music is for. What it is for changes how it should be played."
+      "text": "We polish the performance and think about what the music is for. That changes how it should be played."
      },
      {
       "kind": "In the room",
-      "text": "Restrictions and permissions treated as musical facts rather than administrative ones. They are part of the piece."
+      "text": "The rules about who may perform this music and where are part of the music."
      },
      {
       "kind": "In the room",
-      "text": "Recorded, and what the recording may be used for is agreed before the record button rather than afterwards."
+      "text": "We record it. Before we press record we agree on what the recording can be used for."
      }
     ],
     "criteria": [
@@ -1359,15 +1359,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The notated concert tradition, written here by Australian composers working in it and against it. Kakadu runs about fifteen minutes, so we take an excerpt."
+      "text": "This is the notated concert tradition, written by Australian composers who work within it and push against it. It's one kind of Australian music among several. Kakadu is about fifteen minutes long, so we listen to an excerpt."
      },
      {
       "kind": "In the room",
-      "text": "One work across two elements, with the terminology of the concert tradition taught as we go rather than assumed."
+      "text": "We look at one work through two elements. I'll teach the concert music terms as we go."
      },
      {
       "kind": "On your own",
-      "text": "Timed writing on the blank grids for the two elements, marked against the criteria. The concert tradition is one Australian music among several."
+      "text": "Write to time on the blank grids for the two elements, and we mark it against the criteria."
      }
     ],
     "criteria": [
@@ -1432,15 +1432,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The first genuinely unseen excerpt. It is checked against the register beforehand, so it is unseen in fact and not only in intention."
+      "text": "This is your first truly unseen excerpt. I've checked this one against the register, so none of you have heard it."
      },
      {
       "kind": "In the room",
-      "text": "A method for an unfamiliar work: what to listen for first, second and third, and what to write down while it is still playing."
+      "text": "We learn a method for music you don't know. What do you listen for first, second and third, and what do you write down while it's still playing?"
      },
      {
       "kind": "On your own",
-      "text": "Full timed response on a blank grid, marked and returned this lesson. Nothing is gained by holding it over to next week."
+      "text": "Write a full timed response on a blank grid. I'll mark it and give it back this lesson."
      }
     ],
     "criteria": [
@@ -1469,17 +1469,17 @@
      "title": "A method for something you've never heard",
      "body": [
       {
-       "p": "An unfamiliar excerpt is not a blank page. It's a task with an order, and the order matters more than how much you already know about the style."
+       "p": "Music you've never heard isn't a blank page. You work through it in an order, and the order matters more than how much you know about the style."
       },
       {
        "ul": [
-        "**First playing: get oriented.** Tempo, mood, obvious instrumentation, the genre if it's recognisable. Write almost nothing down; just build a mental frame to hang detail on.",
-        "**Second playing: hunt for detail.** Go section by section if you can, and write down specific, nameable features as you hear them, not afterwards from memory.",
-        "**Third playing: check and fill gaps.** Confirm what you wrote against what you actually hear this time, and fill in whatever you know is still missing rather than starting again from scratch."
+        "**First playing: get your bearings.** Notice the tempo, the mood, the obvious instruments and the genre if you can tell. Write almost nothing. You're just getting a picture in your head to hang the detail on.",
+        "**Second playing: listen for detail.** Go section by section if you can. Write down specific features you can name as you hear them, not afterwards from memory.",
+        "**Third playing: check and fill gaps.** Check what you wrote against what you hear this time, and fill in anything still missing. Don't start again."
        ]
       },
       {
-       "p": "Writing down everything on the first playing is the most common way to waste it: you end up chasing your own pen instead of listening, and you lose the overview that only comes from listening with nothing to write yet. Three playings, three different jobs, done in order, produces a fuller response than three identical attempts at the same job."
+       "p": "The most common way to waste the first playing is trying to write everything down. You end up chasing your pen and miss the overall picture, which only comes from listening without writing. Doing a different job on each playing gets you a fuller answer than doing the same thing three times."
       }
      ]
     }
@@ -1517,15 +1517,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Context in examination form: what the excerpt suggests about style, culture, history or society, in correct terminology and without invention."
+      "text": "We write about context the way the exam wants it. What does the excerpt suggest about style, culture, history or society? Use the correct terms and don't make anything up."
      },
      {
       "kind": "In the room",
-      "text": "A defensible inference and a guess look much the same on the page. Marked examples show what actually separates them."
+      "text": "A reasonable inference and a guess look much the same on the page. We look at marked examples to see the difference."
      },
      {
       "kind": "On your own",
-      "text": "Timed writing on context only. A context claim has to be supported by the sound, not by a hunch."
+      "text": "Write to time on context only. Every context claim has to come from something you can hear."
      }
     ],
     "criteria": [
@@ -1547,20 +1547,20 @@
      }
     ],
     "explain": {
-     "title": "A defensible inference, not a guess",
+     "title": "Inference or guess?",
      "body": [
       {
-       "p": "A context sentence and a guess can look identical on the page. The difference isn't confidence, it's whether the claim is actually supported by something in the sound."
+       "p": "A context sentence and a guess can look the same on the page. The difference is whether something in the sound backs up the claim. How confident it sounds doesn't matter."
       },
       {
        "ul": [
-        "**Start from a specific feature**, not a general impression. “This sounds old” is a guess; “the recording quality and the acoustic instrumentation suggest an early recording” is a claim built on something you can point to.",
-        "**Name the kind of context**, so the marker knows what you're claiming: style, culture, history or era, or the social or geographic setting the music suggests.",
-        "**Stop where the evidence stops.** A context sentence that goes further than what you actually heard, naming a specific date, a specific artist, a specific place, without evidence for that specificity, turns a defensible inference back into a guess, just a more detailed-sounding one."
+        "**Start from a specific feature.** “This sounds old” is a guess. “The recording quality and the acoustic instruments suggest an early recording” is a claim you can point to.",
+        "**Say what kind of context you mean** so the marker knows what you're claiming. It might be style, culture, history or era, or the social or geographic setting the music suggests.",
+        "**Stop where the evidence stops.** If you name a date, an artist or a place that you can't back up from what you heard, your inference turns back into a guess. It just sounds more detailed."
        ]
       },
       {
-       "p": "The test is simple: could you point to the exact sound that led you to the claim? If yes, it's an inference. If the honest answer is “it just sounds like it”, it's a guess wearing an inference's sentence structure, and a marker can tell the difference even when you can't."
+       "p": "Ask yourself whether you could point to the exact sound that led you to the claim. If you can, it's an inference. If the honest answer is “it just sounds like it”, it's a guess. Markers can tell, even when you can't."
       }
      ]
     }
@@ -1598,15 +1598,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Reading the question, budgeting the time, and using the playings for different jobs rather than doing the same thing three times."
+      "text": "We practise reading the question, planning your time and using each playing for a different job."
      },
      {
       "kind": "In the room",
-      "text": "What to do when the first playing produces nothing, and how to recover on the second. It happens to everybody."
+      "text": "We also cover what to do when you get nothing from the first playing, and how to catch up on the second. It happens to everyone."
      },
      {
       "kind": "On your own",
-      "text": "The full practice paper begun under timing. Technique is worth marks that knowledge alone does not collect."
+      "text": "We start the full practice paper under exam timing."
      }
     ],
     "criteria": [
@@ -1628,20 +1628,20 @@
      }
     ],
     "explain": {
-     "title": "Three playings, three jobs",
+     "title": "A different job for each playing",
      "body": [
       {
-       "p": "The paper gives you the same excerpt three times, and using all three playings for the same task is the single biggest way marks get left behind, because it means two of the three genuinely earned nothing."
+       "p": "The paper plays each excerpt three times. If you do the same thing all three times, two of those playings are wasted. That's where students lose the most marks."
       },
       {
        "ul": [
-        "**Read the question before the first playing.** You cannot listen efficiently for something you don't yet know you're being asked.",
-        "**Budget the time before you start writing**, against how many marks the question is worth, not against how much you feel like you have to say.",
-        "**Give each playing a different job**, orient, then detail, then check, the same order as an unfamiliar excerpt, because in the exam every excerpt is functionally unfamiliar."
+        "**Read the question before the first playing.** You can't listen properly for something until you know what you're being asked.",
+        "**Plan your time before you start writing.** Base it on how many marks the question is worth, not on how much you feel you have to say.",
+        "**Give each playing a different job.** Get your bearings, then listen for detail, then check. It's the same order as for an unseen excerpt, because in the exam every excerpt is new to you."
        ]
       },
       {
-       "p": "The first playing produces nothing useful sometimes. That happens to everybody, and the recovery is the same either way: use the second playing to do what the first should have done, rather than panicking and hoping the third saves you. Technique like this is worth real marks on its own, separate from what you actually know about the music, which is exactly why it gets practised under real timing rather than talked about in the abstract."
+       "p": "Sometimes you get nothing useful from the first playing. That happens to everyone. Use the second playing to do the first one's job, and don't panic and hope the third one saves you. This technique earns marks on its own, whatever you know about the music, so we practise it under real timing."
       }
      ]
     }
@@ -1678,15 +1678,15 @@
     "clauses": [
      {
       "kind": "On your own",
-      "text": "The final practice paper, sat under full conditions. Treat it as the paper, because that is the only way it is worth anything."
+      "text": "Sit the final practice paper under full exam conditions. Treat it like the real paper or it won't tell you much."
      },
      {
       "kind": "In pairs",
-      "text": "Marked in class against the guideline. The two questions that cost the class the most marks are retaught on the spot."
+      "text": "We mark it in class against the guideline. I'll reteach the two questions that cost the class the most marks straight away."
      },
      {
       "kind": "On your own",
-      "text": "One line on what you will do differently on the day. The last rehearsal is for finding the gap, not for confirming the strengths."
+      "text": "Write one line on what you'll do differently on the day. This last practice is for finding what you still need to fix."
      }
     ],
     "criteria": [
@@ -1737,15 +1737,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "AT3 is sat today. About 30 minutes plus five minutes reading time, examination seating, closed book, no notes and no devices."
+      "text": "You sit AT3 today. It's about 30 minutes plus five minutes reading time, in exam seating. It's closed book, with no notes and no devices."
      },
      {
       "kind": "On your own",
-      "text": "Each excerpt is played more than once with writing time between playings. You may annotate the paper while it plays."
+      "text": "Each excerpt is played more than once with writing time in between. You can write on the paper while it plays."
      },
      {
       "kind": "Assessed",
-      "text": "Marked against the criteria you were issued in Week 4. Answer every question; an empty line cannot earn anything."
+      "text": "It's marked against the criteria you got in Week 4. Answer every question. A blank line can't get any marks."
      }
     ],
     "criteria": [
@@ -1799,15 +1799,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Debrief while the paper is still in your head. Which excerpt was hardest, and what would you have wanted to practise more?"
+      "text": "We talk about the paper while it's still fresh. Which excerpt was hardest, and what do you wish you'd practised more?"
      },
      {
       "kind": "In the room",
-      "text": "The unseen excerpt replayed and analysed properly, with no marks attached to it this time."
+      "text": "We replay the unseen excerpt and analyse it properly. There are no marks on it this time."
      },
      {
       "kind": "On your own",
-      "text": "Your notes feed the planning for Term 4 and for Year 10. A debrief this week is worth more than the mark."
+      "text": "Your notes help me plan Term 4 and Year 10."
      }
     ],
     "criteria": [
@@ -1859,15 +1859,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "An Australian work from the term's repertoire, arranged for the people and the instruments actually in this room."
+      "text": "Take an Australian work from this term and arrange it for the people and instruments in this room."
      },
      {
       "kind": "In the room",
-      "text": "What changes when the forces change: register, texture, who carries the melody, and what gets lost on the way."
+      "text": "What changes when the instruments change? Think about register, texture, who carries the melody and what gets lost along the way."
      },
      {
       "kind": "On your own",
-      "text": "Draft the arrangement plan and log it. Arranging is a decision about purpose, audience and forces."
+      "text": "Draft your arrangement plan and log it. The plan should say who it's for, what it's for and which instruments play it."
      }
     ],
     "criteria": [
@@ -1930,15 +1930,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Significance and protocols applied to arranging. Some material may be studied and not adapted, and knowing the difference is the skill."
+      "text": "We apply significance and the protocols to arranging. You can study some music without being allowed to adapt it, and you need to know which is which."
      },
      {
       "kind": "In the room",
-      "text": "Permission, attribution and intellectual property in a real case rather than in the abstract."
+      "text": "We look at permission, attribution and intellectual property in a real case."
      },
      {
       "kind": "On your own",
-      "text": "Your plan is checked against the protocols before any more work goes into it."
+      "text": "I check your plan against the protocols before you put any more work into it."
      }
     ],
     "criteria": [
@@ -1960,20 +1960,20 @@
      }
     ],
     "explain": {
-     "title": "Studied against adapted: knowing which one you're allowed to do",
+     "title": "Can you study it, or adapt it too?",
      "body": [
       {
-       "p": "Some music may be studied and discussed but not adapted or performed differently from how it was created, and knowing which situation you're in is the actual skill here, not a rule to recite, a judgement to make correctly every time."
+       "p": "Some music can be studied and talked about but not adapted or performed differently from how it was made. You have to work out which situation you're in each time. It isn't a rule you can learn off by heart."
       },
       {
        "ul": [
-        "**Permission covers use, not just access.** Being able to hear a work, or even having studied it under the protocols already covered, does not automatically mean you have permission to arrange it. Those are two separate permissions.",
-        "**Attribution in an arrangement has to survive the changes you make.** Crediting the original creator and the tradition or community a work comes from doesn't stop being required just because you've changed the instrumentation or the style.",
-        "**Intellectual property here is not the same as ordinary copyright.** Some material carries community ownership and cultural protocols that continue to apply regardless of who holds a copyright, and a plan that only checks copyright has checked the wrong thing."
+        "**Permission covers what you do with a work.** Being able to hear a work, or having studied it under the protocols, doesn't mean you're allowed to arrange it. Those are two separate permissions.",
+        "**Your arrangement still needs attribution after you change it.** You still credit the original creator and the tradition or community it comes from, even if you change the instruments or the style.",
+        "**Intellectual property here isn't just copyright.** Some music is owned by a community and has cultural protocols that apply whoever holds the copyright. If your plan only checks copyright, it has checked the wrong thing."
        ]
       },
       {
-       "p": "This is why the check happens before the work goes into the arrangement, not after: a plan is easy to redirect, and a finished arrangement of something that should not have been adapted is not."
+       "p": "That's why we check before you put work into the arrangement. A plan is easy to change. A finished arrangement of something that shouldn't have been adapted isn't."
       }
      ]
     }
@@ -2012,15 +2012,15 @@
     "clauses": [
      {
       "kind": "With the band",
-      "text": "First draft played in the room, badly, and fixed in front of everybody. An arrangement is a hypothesis until somebody plays it."
+      "text": "We play the first drafts in the room. They'll sound rough and we fix them in front of everyone. You don't know if an arrangement works until somebody plays it."
      },
      {
       "kind": "In the room",
-      "text": "The gap between the plan and the sound is found by ear, not by reading the parts again."
+      "text": "Find the gap between your plan and the sound by listening. Reading the parts again won't show you."
      },
      {
       "kind": "On your own",
-      "text": "Log what changed the moment you first heard it. That is the entry worth having."
+      "text": "In your log, write what you changed as soon as you heard the draft played."
      }
     ],
     "criteria": [
@@ -2076,15 +2076,15 @@
     "clauses": [
      {
       "kind": "With the band",
-      "text": "Second draft rehearsed with the fixes from draft one applied. Balance, entries and endings, the same three as Term 1."
+      "text": "Rehearse the second draft with the fixes from draft one. Focus on balance, entries and endings, like in Term 1."
      },
      {
       "kind": "In the room",
-      "text": "Final parts printed and the running order set. The second draft is where an arrangement becomes playable."
+      "text": "Print your final parts and we'll set the running order."
      },
      {
       "kind": "On your own",
-      "text": "Mark the roadmap on your own part, so that nobody is counting bars in the performance."
+      "text": "Mark the roadmap on your own part so nobody has to count bars in the performance."
      }
     ],
     "criteria": [
@@ -2141,15 +2141,15 @@
     "clauses": [
      {
       "kind": "With the band",
-      "text": "Arrangements performed to the class, unmarked, with the attribution stated out loud before each one."
+      "text": "Each arrangement is played to the class. It isn't marked. Say the attribution out loud before you start."
      },
      {
       "kind": "In the room",
-      "text": "One sentence from each arranger on what you changed and why. Presenting the reasoning is part of presenting the work."
+      "text": "Each arranger says one sentence about what they changed and why. Explaining your choices is part of presenting your work."
      },
      {
       "kind": "On your own",
-      "text": "Recorded for your process log and for the evidence file."
+      "text": "We record them for your process log and the evidence file."
      }
     ],
     "criteria": [
@@ -2204,7 +2204,7 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Marked papers back with written feedback. Read it against the criteria rather than against the mark."
+      "text": "You get your marked papers back with written feedback. Read the feedback against the criteria and don't just look at the mark."
      },
      {
       "kind": "On your own",
@@ -2212,7 +2212,7 @@
      },
      {
       "kind": "In the room",
-      "text": "The term closes by reading back the answer you wrote in Week 1, and by naming what Term 4 needs: the writing turns into a rationale."
+      "text": "To finish the term, read back the answer you wrote in Week 1. Then we talk about Term 4, where your writing turns into a rationale."
      }
     ],
     "criteria": [

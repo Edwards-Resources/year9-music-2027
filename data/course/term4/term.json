@@ -53,15 +53,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "A motif is short, distinctive, and built to survive being changed. Four of them are played and the class decides which one would still be interesting after twenty bars."
+      "text": "A motif is a short, distinctive idea that can survive being changed. I'll play four of them and you decide which one would still be interesting after twenty bars."
      },
      {
       "kind": "In the room",
-      "text": "The devices that get material out of a motif: repetition, sequence, inversion, augmentation and fragmentation, each one demonstrated on the same three notes."
+      "text": "We look at the devices that get more music out of a motif. They are repetition, sequence, inversion, augmentation and fragmentation, and I'll show each one on the same three notes."
      },
      {
       "kind": "In flat.io",
-      "text": "Write four motifs of your own and develop each one twice. Keep the two that survived it."
+      "text": "Write four motifs of your own and develop each one twice. Keep the two that held up best."
      }
     ],
     "criteria": [
@@ -86,19 +86,19 @@
      "title": "Five ways to develop a motif",
      "body": [
       {
-       "p": "A motif is a short idea, a few notes, distinctive enough to recognise and simple enough to survive being changed twenty times over. The five devices below are how you get the twenty changes out of it without writing new material from scratch."
+       "p": "A motif is a short idea of a few notes. It's distinctive enough to recognise and simple enough to be changed twenty times over. The five devices below let you get those twenty changes out of it without writing new material."
       },
       {
        "ul": [
-        "**Repetition.** The motif returns unchanged. Sounds like the easy option, and it is: use it to establish the idea before anything else happens to it.",
-        "**Sequence.** The motif repeats at a different pitch, its shape intact. This is repetition that moves.",
-        "**Inversion.** Every interval flips direction: a rise becomes a fall of the same size. The motif's rhythm survives; its shape turns upside down.",
-        "**Augmentation.** Every note value stretches, usually doubled. The same tune, slower and heavier.",
-        "**Fragmentation.** Only part of the motif survives, usually its most distinctive part, isolated and repeated on its own."
+        "**Repetition.** The motif comes back unchanged. It's the easy option, so use it to set up the idea before you do anything else to it.",
+        "**Sequence.** The motif repeats at a different pitch and keeps its shape.",
+        "**Inversion.** Every interval flips direction, so a rise becomes a fall of the same size. The rhythm stays the same and the shape turns upside down.",
+        "**Augmentation.** Every note value gets longer, usually twice as long. It's the same tune, but slower and heavier.",
+        "**Fragmentation.** You keep only part of the motif, usually the most distinctive part, and repeat it on its own."
        ]
       },
       {
-       "p": "A motif built to survive these five is short, has a clear rhythmic profile, and doesn't rely on one specific register to make sense. Test a new motif by mentally running it through all five before you decide it's worth developing: if none of them do anything interesting to it, the motif itself is probably the problem, not the device."
+       "p": "A motif that works with all five is short, has a clear rhythm and doesn't depend on one register to make sense. Before you decide a new motif is worth developing, run it through all five in your head. If none of them do anything interesting to it, the motif is probably the problem."
       }
      ]
     }
@@ -136,15 +136,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "A leitmotif is a motif attached to a character, a place or an idea, and changed as that thing changes. The attachment is what makes it mean something."
+      "text": "A leitmotif is a motif attached to a character, a place or an idea. It changes as that thing changes, and being attached to something is what gives it meaning."
      },
      {
       "kind": "In the room",
-      "text": "Two screen works are examined for how the same idea is transformed: what is held constant so it stays recognisable, and what is allowed to move. Interstellar first, then Howl's Moving Castle."
+      "text": "We look at how two screen works transform the same idea, starting with Interstellar and then Howl's Moving Castle. What stays the same so you can still recognise it, and what changes?"
      },
      {
       "kind": "In flat.io",
-      "text": "Attach one of your motifs to a character and write two transformations of it. The character has to still be recognisable in both."
+      "text": "Attach one of your motifs to a character and write two transformations of it. We should still be able to recognise the character in both."
      }
     ],
     "criteria": [
@@ -163,7 +163,7 @@
      }
     ],
     "guide": {
-     "brief": "Two screen works, the same idea heard as it grows. Press a name to play it from the top, or a time to drop into that moment.",
+     "brief": "In each of these screen works, listen to one idea as it grows. Press a name to play it from the start, or press a time to jump to that moment.",
      "works": [
       {
        "title": "Cornfield Chase",
@@ -172,19 +172,19 @@
        "cues": [
         {
          "at": 2,
-         "text": "The idea stated on its own, almost nothing else in the texture. This is what has to stay recognisable."
+         "text": "Here's the idea on its own, with almost nothing else in the texture. This is what has to stay recognisable."
         },
         {
          "at": 43,
-         "text": "The first big step: the texture roughly triples in level here. The idea has not changed, only what is built around it."
+         "text": "This is the first big step up. The texture roughly triples in level here. The idea hasn't changed, only what's built around it."
         },
         {
          "at": 85,
-         "text": "A second step up, louder again, more of the orchestra now carrying it."
+         "text": "This is the second step up. It's louder again and more of the orchestra is carrying it."
         },
         {
          "at": 115,
-         "text": "The loudest the piece gets, seconds before it stops rather than resolves."
+         "text": "This is the loudest the piece gets. A few seconds later it stops without resolving."
         }
        ]
       },
@@ -195,39 +195,39 @@
        "cues": [
         {
          "at": 2,
-         "text": "The theme on its own, quiet and plain. Everything after this is the same tune carrying more weight."
+         "text": "Here's the theme on its own, quiet and plain. Everything after this is the same tune with more weight on it."
         },
         {
          "at": 69,
-         "text": "A clear step up in level: the tune is still the tune, but the ensemble around it has grown."
+         "text": "There's a clear step up in level here. The tune hasn't changed, but the ensemble around it has grown."
         },
         {
          "at": 118,
-         "text": "Louder again, and this level holds rather than dropping straight back."
+         "text": "It gets louder again, and this time it stays at that level instead of dropping straight back."
         },
         {
          "at": 150,
-         "text": "The fullest the piece gets. Same theme as the opening, unrecognisable in weight and completely recognisable in shape."
+         "text": "This is the fullest the piece gets. It's the same theme as the opening. It sounds far heavier, but you can still recognise the shape."
         }
        ]
       }
      ]
     },
     "explain": {
-     "title": "What has to survive for a leitmotif to still mean the same thing",
+     "title": "What has to stay the same in a leitmotif?",
      "body": [
       {
-       "p": "A motif becomes a leitmotif the moment it gets attached to something specific — a character, a place, an idea — and is changed as that thing changes. The attachment is what makes it mean something, rather than just being a tune that keeps coming back."
+       "p": "A motif becomes a leitmotif when it's attached to something specific, like a character, a place or an idea, and changes as that thing changes. That link is what makes it mean something. Without it, it's just a tune that keeps coming back."
       },
       {
        "ul": [
-        "**Something has to stay constant.** A rhythm, an interval shape, a contour, whichever feature you choose, it has to survive every transformation, or the audience loses the thread and the leitmotif stops working.",
-        "**Everything else is free to move.** Tempo, orchestration, harmony, dynamics, even the key, can all change around the constant feature without breaking the attachment.",
-        "**The transformation has to mean something.** A leitmotif slowed and darkened when its character is in danger is doing a job. The same change for no dramatic reason is just variation with no attachment behind it."
+        "**Something has to stay constant.** Pick a feature, such as a rhythm, an interval shape or a contour. It has to stay the same through every transformation, or the audience loses track of it and the leitmotif stops working.",
+        "**Everything else can change.** Tempo, orchestration, harmony, dynamics and even the key can all change around that feature without breaking the link.",
+        "**The transformation has to mean something.** If a leitmotif is slowed down and darkened when its character is in danger, it's doing a job. If you make the same change for no dramatic reason, it's just variation."
        ]
       },
       {
-       "p": "The test of a leitmotif is whether a listener who doesn't know the plot could still guess that this is the same idea, changed, rather than a new idea that happens to share a few notes. Keep the constant feature simple enough to survive four or five transformations, and specific enough that it couldn't be mistaken for something else."
+       "p": "Ask whether a listener who doesn't know the plot could still tell this is the same idea, changed. If they'd hear it as a new idea that happens to share a few notes, it isn't working. Keep the constant feature simple enough to last through four or five transformations and specific enough that nobody could mistake it for something else."
       }
      ]
     }
@@ -266,15 +266,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "A film cue is written once, to a length somebody else fixed. A game loop is written for a length nobody knows, because it ends when the player leaves."
+      "text": "A film cue is written once to a length someone else has set. Nobody knows how long a game loop will play for, because it ends when the player leaves."
      },
      {
       "kind": "In the room",
-      "text": "Two excerpts are compared for how each one solves its own problem, and the solutions are named as musical decisions rather than as technical limits."
+      "text": "We compare how two excerpts each solve their own problem, and we name each solution as a musical decision."
      },
      {
       "kind": "On your own",
-      "text": "Write two dot points: one on what the music is for, and one on a musical feature that serves it."
+      "text": "Write two dot points. One is on what the music is for and the other is on a musical feature that serves it."
      }
     ],
     "criteria": [
@@ -310,20 +310,20 @@
      }
     ],
     "explain": {
-     "title": "Written to a length, or written for no fixed length at all",
+     "title": "Fixed length or no fixed length",
      "body": [
       {
-       "p": "A film composer knows exactly how long a cue has to be before they write a note, because the picture is locked. A game composer writing a loop does not, because the player decides how long that moment lasts, and the music has to survive however long that turns out to be."
+       "p": "A film composer knows exactly how long a cue has to be before they write a note, because the picture is locked. A game composer writing a loop doesn't. The player decides how long that moment lasts, and the music has to keep working for however long that is."
       },
       {
        "ul": [
-        "**Film music is written once, for a fixed length.** Every gesture can be placed to land at an exact second, because that second is not going to move.",
-        "**Game music is written to repeat indefinitely**, so it can never build to an ending, or the ending arrives while the player is still exploring. It has to feel complete at every possible moment it might stop.",
-        "**The seam has to disappear.** A loop's last bar has to lead back into its first bar without a listener noticing the join, which is a compositional problem film music never has to solve at all."
+        "**Film music is written once for a fixed length.** You can place every gesture to land on an exact second, because that second isn't going to move.",
+        "**Game music is written to repeat indefinitely.** It can't build to an ending, or the ending arrives while the player is still exploring. It has to feel complete at any moment it might stop.",
+        "**The seam has to disappear.** A loop's last bar has to lead back into its first bar without a listener noticing the join. Film music never has to solve that problem."
        ]
       },
       {
-       "p": "Neither approach is harder than the other; they are solving different problems. A film composer's skill is precision against a fixed clock. A game composer's skill is writing something that has no natural ending and making that feel like a strength rather than a limitation."
+       "p": "Neither one is harder. They're solving different problems. A film composer has to be precise against a fixed clock. A game composer has to write something with no natural ending and make that feel like a strength."
       }
      ]
     }
@@ -363,15 +363,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Assessment Task 4 is issued: a cue composed in flat.io, a process log and a 250-word rationale, due Week 8."
+      "text": "Assessment Task 4 is handed out today. You compose a cue in flat.io and write a process log and a 250-word rationale. It's due in Week 8."
      },
      {
       "kind": "In the room",
-      "text": "What comes with it. The timing sheet with the hit points already marked, the flat.io template and the motif bank. The harmonic frame is not supplied, and that is deliberate."
+      "text": "You get the timing sheet with the hit points already marked, the flat.io template and the motif bank. I've left out the harmonic frame on purpose."
      },
      {
       "kind": "On your own",
-      "text": "Read the criteria and mark the line you are least sure about. That is the question you ask this week rather than in Week 7."
+      "text": "Read the criteria and mark the line you're least sure about. Ask me about it this week. Don't leave it until Week 7."
      }
     ],
     "criteria": [
@@ -431,11 +431,11 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Game music changes while you play. Layers are added and taken away as the situation changes, and a stinger fires on a single event."
+      "text": "Game music changes while you play. Layers come in and drop out as the situation changes, and a stinger is triggered by a single event."
      },
      {
       "kind": "In the room",
-      "text": "One score is taken apart layer by layer, to show that every layer was written so that any combination of them still works."
+      "text": "We take one score apart layer by layer. Every layer was written so that any combination of them still works."
      },
      {
       "kind": "In flat.io",
@@ -499,11 +499,11 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "What makes a loop survive its twentieth play: harmony that does not resolve too hard, variation inside the loop, and a seam at the join that does not click."
+      "text": "What keeps a loop working on its twentieth play? We look at harmony that doesn't resolve too hard, variation inside the loop, and a seam that doesn't click at the join."
      },
      {
       "kind": "In the room",
-      "text": "Styles put together on purpose. An orchestral gesture over an electronic pulse, and what that combination tells a player about where they are."
+      "text": "We look at styles put together on purpose, like an orchestral gesture over an electronic pulse. What does that combination tell a player about where they are?"
      },
      {
       "kind": "In flat.io",
@@ -525,20 +525,20 @@
      }
     ],
     "explain": {
-     "title": "What makes a loop survive its twentieth play",
+     "title": "What keeps a loop working on its twentieth play?",
      "body": [
       {
-       "p": "A loop that sounds great once and grating by the fifth repeat has not failed technically. It has failed at the one job a loop actually has, which is different from the job a normal piece of music has."
+       "p": "If a loop sounds great once and grating by the fifth repeat, it has failed at its job, even if nothing is technically wrong with it. A loop has a different job from a normal piece of music."
       },
       {
        "ul": [
-        "**Harmony that doesn't resolve too hard.** A loop that lands on a full, final-sounding cadence announces an ending every single time it comes back around, which fights against the fact that it's about to keep going.",
-        "**Variation inside the loop.** Even small internal changes, a different accent, a filled-in gap, stop the ear from fully predicting every repeat before it happens.",
-        "**A seam that doesn't click.** The last beat has to lead into the first beat as if no join happened at all: matching dynamics, matching articulation, and nothing held or cut off right at the join."
+        "**Harmony that doesn't resolve too hard.** If a loop lands on a full, final-sounding cadence, it sounds like it's ending every time it comes around, and then it keeps going.",
+        "**Variation inside the loop.** Even small changes inside it, like a different accent or a filled-in gap, stop the ear predicting every repeat before it happens.",
+        "**A seam that doesn't click.** The last beat has to lead into the first as if there's no join. Match the dynamics and articulation, and don't hold or cut off anything right at the join."
        ]
       },
       {
-       "p": "The only real test is the one the lesson uses: set it looping and leave it running twenty times. Whatever makes you want to reach over and stop it is the actual problem, and it is very rarely the part you'd have guessed while you were still writing it."
+       "p": "The test is the one we use this lesson. Set it looping and leave it running twenty times. Whatever makes you want to reach over and stop it is the problem. It's rarely the part you'd have guessed while you were writing."
       }
      ]
     }
@@ -577,11 +577,11 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The game that scores like a film, and the film that scores like a game. Both borrow, and both gain something specific by borrowing."
+      "text": "We look at a game that's scored like a film and a film that's scored like a game. Each one borrows from the other and gets something specific out of it."
      },
      {
       "kind": "In the room",
-      "text": "Two works are compared for the conventions they mix, and each convention is named rather than described as a feel."
+      "text": "We compare which conventions the two works mix, and you name each one."
      },
      {
       "kind": "On your own",
@@ -651,15 +651,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Three cues written for three different jobs are heard in turn, and the job of each one is stated before the music is discussed."
+      "text": "We hear three cues written for three different jobs. Before we talk about the music, we say what each one's job is."
      },
      {
       "kind": "In the room",
-      "text": "What the audience is being made to feel, and which element is doing it. One element per cue, argued for out loud."
+      "text": "What is the audience being made to feel, and which element is doing it? Pick one element per cue and argue for it out loud."
      },
      {
       "kind": "On your own",
-      "text": "Timed writing. Two dot points: one on what the cue is for, and one on the element that achieves it."
+      "text": "Write two timed dot points. One is on what the cue is for and the other is on the element that achieves it."
      }
     ],
     "criteria": [
@@ -734,7 +734,7 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The motif bank is opened and taken apart. What each motif is built from, and what it will and will not do once you start changing it."
+      "text": "We open the motif bank and take it apart. What is each motif built from, and what will it do or not do once you start changing it?"
      },
      {
       "kind": "In flat.io",
@@ -794,11 +794,11 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The timing sheet is read line by line: the events, the times they happen, and which of them the music actually has to land on."
+      "text": "We read the timing sheet line by line. What are the events, when do they happen, and which ones does the music have to land on?"
      },
      {
       "kind": "In the room",
-      "text": "Choosing a tempo so the hit points fall on useful beats. This is arithmetic rather than luck, and the arithmetic is done on the board."
+      "text": "We choose a tempo so the hit points fall on useful beats. It takes a bit of arithmetic, and we do it on the board."
      },
      {
       "kind": "In flat.io",
@@ -827,10 +827,10 @@
      "title": "Choosing a tempo so the hits land on a beat",
      "body": [
       {
-       "p": "A timing sheet lists events and the exact times they happen. The composer's job is to choose a tempo that puts as many of those times as possible on a beat you can actually write music to, rather than in the gap between two beats."
+       "p": "A timing sheet lists events and the exact times they happen. Your job is to choose a tempo that puts as many of those times as possible on a beat you can write music to."
       },
       {
-       "p": "Say a hit point falls at 4.2 seconds. At 100 beats per minute, each beat is 0.6 seconds long, and 4.2 seconds is seven beats in exactly, so the hit lands right on a beat with no adjustment needed. At 96 beats per minute, each beat is 0.625 seconds, and 4.2 seconds is 6.72 beats in, most of the way through a beat rather than on one, a hit point you'd have to fudge or ignore."
+       "p": "Say a hit point falls at 4.2 seconds. At 100 beats per minute each beat is 0.6 seconds long, so 4.2 seconds is exactly seven beats in. The hit lands right on a beat. At 96 beats per minute each beat is 0.625 seconds, so 4.2 seconds is 6.72 beats in. That's most of the way through a beat, so you'd have to fudge that hit point or ignore it."
       },
       {
        "h": "The arithmetic"
@@ -839,11 +839,11 @@
        "ul": [
         "**Convert the hit time to beats** by dividing it by the length of one beat in seconds (60 divided by the tempo).",
         "**Look at the result.** A whole number, or something very close to it, means the hit lands cleanly. A number in the middle means it doesn't.",
-        "**Adjust the tempo, not the picture,** and recheck every other hit point against the new tempo — moving it to fix one hit can break another."
+        "**Adjust the tempo, not the picture.** Then recheck every other hit point against the new tempo, because fixing one hit can break another."
        ]
       },
       {
-       "p": "This is arithmetic you do before you write a single bar, because a tempo chosen after the fact almost never lines every hit point up by luck."
+       "p": "Do this before you write a single bar. If you pick the tempo afterwards, it almost never lines up every hit point by luck."
       }
      ]
     }
@@ -882,15 +882,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The brief is restated before anybody writes: the style, the audience, and what the scene is doing while your music plays under it."
+      "text": "Before anyone writes, we go over the brief again. What's the style, who's the audience, and what's happening in the scene while your music plays under it?"
      },
      {
       "kind": "In flat.io",
-      "text": "Write the opening of your cue against the picture. The entry, the first hit point, and the first change of mood."
+      "text": "Write the opening of your cue against the picture. That means the entry, the first hit point and the first change of mood."
      },
      {
       "kind": "In the room",
-      "text": "Drafts are played against the scene, and the only question asked is whether the music and the picture are describing the same thing."
+      "text": "We play the drafts against the scene. The only question is whether the music and the picture are describing the same thing."
      }
     ],
     "criteria": [
@@ -945,7 +945,7 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The first logged checkpoint. An unmarked part is handed to a classmate and played exactly as written, which is the quickest way to see what was missing from it."
+      "text": "This is the first logged checkpoint. Hand a part with no markings to a classmate and have them play it exactly as written. That's the quickest way to see what's missing from it."
      },
      {
       "kind": "In flat.io",
@@ -953,7 +953,7 @@
      },
      {
       "kind": "On your own",
-      "text": "Record in the log what you changed at this checkpoint. The feedback here is on process and it is not a preview of your mark."
+      "text": "Record in the log what you changed at this checkpoint. My feedback here is about your process. It doesn't tell you what your mark will be."
      }
     ],
     "criteria": [
@@ -1009,15 +1009,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The same eight bars are heard in four orchestrations. Not one note changes, and the meaning changes every time."
+      "text": "We hear the same eight bars in four orchestrations. The notes stay exactly the same, but the meaning changes every time."
      },
      {
       "kind": "In the room",
-      "text": "Register as a decision. The same line an octave lower is not the same statement, and the class names the difference before it is explained."
+      "text": "Register is a decision too. The same line an octave lower says something different. You name the difference before I explain it."
      },
      {
       "kind": "In flat.io",
-      "text": "Re-orchestrate your own opening two ways, listen to both, and choose. Write down what the one you rejected was doing wrong."
+      "text": "Re-orchestrate your own opening two ways, listen to both and pick one. Write down what was wrong with the one you didn't pick."
      }
     ],
     "criteria": [
@@ -1035,20 +1035,20 @@
      }
     ],
     "explain": {
-     "title": "Same notes, different meaning",
+     "title": "How orchestration changes meaning",
      "body": [
       {
-       "p": "Orchestration is not decoration added after the notes are decided. It is part of what the notes mean. The same eight bars, unchanged, will sound urgent in one instrumentation and gentle in another, without a single pitch or rhythm being touched."
+       "p": "Orchestration is part of what the notes mean. The same eight bars can sound urgent with one set of instruments and gentle with another, without changing a single pitch or rhythm."
       },
       {
        "ul": [
-        "**Register is a decision, not a default.** The same line an octave lower reads as darker, heavier, or more ominous, even though it is, note for note, the identical melody.",
-        "**Instrument choice carries its own associations before it plays a single expressive note.** A solo violin and a solo trumpet, playing the same phrase, arrive already meaning something different to a listener.",
-        "**Doubling and thinning change weight, not just volume.** The same line played by one instrument versus doubled across three changes how substantial the idea feels, independent of how loud it is."
+        "**Register is a decision.** The same line an octave lower sounds darker, heavier or more ominous, even though it's the same melody note for note.",
+        "**Instruments come with their own associations.** If a solo violin and a solo trumpet play the same phrase, they already mean something different to a listener.",
+        "**Doubling and thinning change the weight.** A line played by one instrument feels different from the same line doubled across three, even at the same volume."
        ]
       },
       {
-       "p": "Because the notes themselves don't change, orchestration is one of the few decisions in composition you can test directly against itself: play the same material two ways, back to back, and the difference is the orchestration and nothing else. That is exactly the comparison this lesson asks you to run on your own opening."
+       "p": "Because the notes don't change, you can test orchestration directly. Play the same material two ways back to back, and the only difference you hear is the orchestration. That's what you do with your own opening this lesson."
       }
      ]
     }
@@ -1087,15 +1087,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "One professional cue is heard in two versions, the spare solo-guitar titles and a fuller cue from later in the same game."
+      "text": "We hear one professional cue in two versions. One is the spare solo-guitar titles and the other is a fuller cue from later in the same game."
      },
      {
       "kind": "In the room",
-      "text": "What the change of forces does to the meaning, given that the tune is identical. Interpretation is affected by orchestration rather than added on top of it."
+      "text": "The tune is identical, so what does the change of forces do to the meaning? Orchestration changes how we interpret the music."
      },
      {
       "kind": "On your own",
-      "text": "One dot point on an orchestration decision in the pair, and one on its effect."
+      "text": "Write one dot point on an orchestration decision in the pair and one on its effect."
      }
     ],
     "criteria": [
@@ -1154,11 +1154,11 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Markings applied across the whole draft rather than across the first eight bars, and applied appropriately to the style you are writing in."
+      "text": "Mark the whole draft and not just the first eight bars. Use markings that suit the style you're writing in."
      },
      {
       "kind": "In the room",
-      "text": "What an orchestral part expects and what a rhythm section part expects are not the same thing, and the two sets of conventions are put side by side."
+      "text": "An orchestral part and a rhythm section part expect different things. We put the two sets of conventions side by side."
      },
      {
       "kind": "In pairs",
@@ -1180,20 +1180,20 @@
      }
     ],
     "explain": {
-     "title": "A marking is an instruction, not decoration",
+     "title": "Markings are instructions",
      "body": [
       {
-       "p": "A dynamic, an articulation, a tempo marking: each one is an instruction to a player who has never heard the piece in your head, and it only works if it says exactly what you meant rather than what looked complete on the page."
+       "p": "Every dynamic, articulation and tempo marking is an instruction to a player who has never heard the piece in your head. It only works if it says exactly what you meant."
       },
       {
        "ul": [
-        "**Mark the whole draft, not the opening.** A piece with detailed markings for eight bars and nothing after them is asking a player to guess for everything that follows, and they will guess differently from what you intended.",
-        "**Match the convention to the style.** An orchestral part expects dynamics, articulation and bowing or breath marks placed a specific way; a rhythm section chart expects chord symbols and rhythmic notation with far fewer written dynamics, because those players are reading a different kind of instruction. Marking a rhythm chart like an orchestral part gives a player far more than they need, and sometimes less of what actually matters to them.",
-        "**Test it on someone who hasn't seen it.** If a player sight-reading your part does something you didn't intend, the marking failed, whatever it says on the page — a marking is only correct if it does its job on somebody who cannot ask you what you meant."
+        "**Mark the whole draft.** If you mark the first eight bars in detail and leave the rest blank, the player has to guess the rest. They won't guess what you intended.",
+        "**Match the convention to the style.** An orchestral part expects dynamics, articulation and bowing or breath marks placed a certain way. A rhythm section chart expects chord symbols and rhythmic notation with far fewer written dynamics, because those players read a different kind of instruction. If you mark a rhythm chart like an orchestral part, you give the player far more than they need and sometimes leave out what matters to them.",
+        "**Test it on someone who hasn't seen it.** If a player sight-reading your part does something you didn't intend, the marking didn't work, whatever it says on the page. It has to work for someone who can't ask you what you meant."
        ]
       },
       {
-       "p": "The gap between what you meant and what a stranger's sight-reading actually produces is the same gap the melody-notation check in Term 1 was after. You find it by testing the part on someone else, not by rereading your own writing."
+       "p": "The melody-notation check in Term 1 looked for the same gap between what you meant and what someone sight-reading actually plays. You find it by testing the part on someone else. Rereading your own writing won't show you."
       }
      ]
     }
@@ -1232,15 +1232,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The purpose and the audience are restated out loud before anybody opens a file, because the middle of a cue is where both get quietly forgotten."
+      "text": "Before anyone opens a file, we say the purpose and the audience out loud again. The middle of a cue is where people forget both."
      },
      {
       "kind": "In flat.io",
-      "text": "Write the middle of your cue, checking each decision against the style you named and the job the music is doing."
+      "text": "Write the middle of your cue. Check each decision against the style you named and the job the music is doing."
      },
      {
       "kind": "In the room",
-      "text": "The draft is played against picture and adjusted on the spot."
+      "text": "We play the draft against the picture and adjust it on the spot."
      }
     ],
     "criteria": [
@@ -1296,15 +1296,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The second logged checkpoint, and this one covers the whole cue: markings, playability, and whether the hit points still land where the timing sheet says they do."
+      "text": "This is the second logged checkpoint, and it covers the whole cue. We check the markings, whether it's playable and whether the hit points still land where the timing sheet says they do."
      },
      {
       "kind": "On your own",
-      "text": "Write in the log what changed between checkpoint one and checkpoint two. Not what you did, what changed."
+      "text": "Write in the log what changed between checkpoint one and checkpoint two. A list of what you did isn't enough."
      },
      {
       "kind": "In the room",
-      "text": "The rationale starts next week and it is written from this log, so the log is read now with that in view."
+      "text": "You start the rationale next week and you'll write it from this log, so read the log now with that in mind."
      }
     ],
     "criteria": [
@@ -1360,20 +1360,20 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "For the game brief, layers that can be switched on and off. For the film brief, a texture that thins and thickens with the scene. The same skill in two shapes."
+      "text": "If you're doing the game brief, you build layers that can be switched on and off. If you're doing the film brief, you build a texture that thins and thickens with the scene. It's the same skill either way."
      },
      {
       "kind": "In flat.io",
-      "text": "Build your layers so that taking one away leaves music behind rather than a hole."
+      "text": "Build your layers so that if you take one away, what's left still works as music."
      },
      {
       "kind": "On your own",
-      "text": "Export your stems and play them in every combination. The combination that fails is the one to go back and fix."
+      "text": "Export your stems and play them in every combination. Go back and fix any combination that doesn't work."
      }
     ],
     "criteria": [
      "I can build layers that still work when one is removed.",
-     "I can test the combinations rather than assume them."
+     "I can test the combinations instead of assuming they work."
     ],
     "patched": [
      {
@@ -1419,15 +1419,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "What the rationale has to do: name the decisions, use the terminology properly, and connect every decision to the brief."
+      "text": "The rationale has to name your decisions, use the terminology properly and connect every decision to the brief."
      },
      {
       "kind": "In the room",
-      "text": "A strong model is read and marked against the criteria, then a weak one, so the difference is something you have seen rather than been told."
+      "text": "We read a strong model and mark it against the criteria, then do the same with a weak one, so you see the difference for yourself."
      },
      {
       "kind": "On your own",
-      "text": "250 words is deliberately half of what Year 10 will ask for. Plan yours as four decisions at about sixty words each."
+      "text": "The rationale is 250 words, which is half of what Year 10 will ask for. Plan yours as four decisions of about sixty words each."
      }
     ],
     "criteria": [
@@ -1446,25 +1446,25 @@
     ],
     "worked": {
      "question": "Write one paragraph of your rationale, about sixty words: name a decision, say what it does, and connect it to the brief.",
-     "brief": "250 words is too long to print twice, so this is one decision at the length the plan already asks for. Both of these are about sixty words and both sound like a rationale. Only one of them names anything a marker could check against the piece.",
+     "brief": "250 words is too long to print twice, so here's one decision at the length your plan asks for. Both of these are about sixty words and both sound like a rationale. Only one of them names anything a marker could check against the piece.",
      "model": "I built the boss theme from the tutorial level's four-note motif, inverted and moved from solo flute to low brass at half the speed. The register change makes the same idea sound heavier rather than curious, which is what a boss needs. The brief asks for a musical idea that returns changed, not a new one, and this is that idea returning.",
      "rungs": [
       {
        "move": "Name the decision",
-       "text": "Say what was actually done, specific enough to check against the recording. _Inverted the motif and moved it to low brass._ “Made the boss music scarier” is not a decision, it is a mood."
+       "text": "Say what you did, clearly enough that someone could check it against the recording. _Inverted the motif and moved it to low brass._ “Made the boss music scarier” describes a mood and names no decision."
       },
       {
        "move": "Say what it does",
-       "text": "Say what the decision changes about the sound — register, rhythm, instrumentation — not how it makes the writer feel. _Heavier rather than curious_ names an effect a listener can hear."
+       "text": "Say what the decision changes about the sound, such as the register, rhythm or instrumentation. Leave out how it makes you feel. _Heavier rather than curious_ names an effect a listener can hear."
       },
       {
        "move": "Connect it to the brief",
-       "text": "Point at the actual line the decision is answering, not the brief in general. _An idea that returns changed, not a new one_ is a requirement someone can look up; “fits the boss fight” is not."
+       "text": "Point to the line in the brief that the decision answers. _An idea that returns changed, not a new one_ is a requirement someone can look up. Nobody can look up “fits the boss fight”."
       }
      ],
      "zero": {
       "answer": "For the boss level I wanted the music to feel really intense and scary, because bosses are supposed to be the hardest part of the game. I used a lot of low, dark sounds to build tension, and I think it fits the fight really well and makes the moment feel important and powerful.",
-      "why": "It is the right length and it sounds like a rationale, but no decision is named. “A lot of low, dark sounds” could describe any boss cue in any game, and “fits the fight really well” gestures at the brief without pointing at anything in it. A rationale that only describes a feeling could have been written before the piece existed — one that names a decision could only be written after it."
+      "why": "It's the right length and it sounds like a rationale, but it doesn't name a decision. “A lot of low, dark sounds” could describe any boss cue in any game. “Fits the fight really well” waves at the brief without pointing to anything in it. If a rationale only describes a feeling, you could have written it before the piece existed. One that names a decision could only be written after."
      }
     }
    }
@@ -1501,11 +1501,11 @@
     "clauses": [
      {
       "kind": "On your own",
-      "text": "Write the first draft from your log rather than from memory. The log has the dates and the reasons, and memory has neither."
+      "text": "Write the first draft from your log, because it has the dates and the reasons that you won't remember."
      },
      {
       "kind": "In pairs",
-      "text": "Swap drafts. For every claim your partner makes, find the moment in their cue that proves it, or mark the claim."
+      "text": "Swap drafts. For every claim your partner makes, find the moment in their cue that proves it. If you can't find one, mark the claim."
      },
      {
       "kind": "On your own",
@@ -1559,15 +1559,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Where sounds come from: samples, libraries and licences, and which of them may appear in work you hand in for marks."
+      "text": "We look at where sounds come from, including samples, libraries and licences, and which ones you can use in work you hand in for marks."
      },
      {
       "kind": "In the room",
-      "text": "Protocols for information, identity and intellectual property, applied first to composing and then to sharing, which are two different questions."
+      "text": "We apply the protocols for information, identity and intellectual property to composing first and then to sharing. Those are two different questions."
      },
      {
       "kind": "On your own",
-      "text": "Audit your own project. Every sound in it, where it came from, and whether it needs attribution."
+      "text": "Audit your own project. List every sound in it, where it came from and whether it needs attribution."
      }
     ],
     "criteria": [
@@ -1588,17 +1588,17 @@
      "title": "Where every sound in your project came from",
      "body": [
       {
-       "p": "A sound library, a sample pack, and a recording you made yourself carry three different sets of rules about what you're allowed to do with them, and knowing which one applies to each sound in your project is a compositional responsibility, not paperwork bolted on at the end."
+       "p": "A sound library, a sample pack and a recording you made yourself each come with different rules about what you're allowed to do with them. Knowing which rules apply to each sound in your project is part of composing it."
       },
       {
        "ul": [
-        "**Licensed libraries and sample packs** usually permit use in coursework, but the licence terms still apply, and a “free” sound is not automatically a sound with no conditions attached.",
-        "**A sample of someone else's recorded work** is a different case again: using an identifiable excerpt of another artist's recording is closer to using their composition than it is to using a licensed sound effect, and the protocols from Term 1's sharing lesson apply here too, before the piece is even finished.",
-        "**Something you recorded or performed yourself** is the one category where the rights are straightforwardly yours, which is part of why so much of this course is built around composing and playing your own material rather than assembling other people's."
+        "**Licensed libraries and sample packs** usually let you use them in coursework, but the licence terms still apply. A “free” sound can still have conditions attached.",
+        "**A sample of someone else's recorded work** is a different case. Using a recognisable excerpt of another artist's recording is closer to using their composition than using a licensed sound effect. The protocols from Term 1's sharing lesson apply here too, even before the piece is finished.",
+        "**Something you recorded or performed yourself** is the only category where the rights are clearly yours. That's part of why so much of this course has you composing and playing your own material."
        ]
       },
       {
-       "p": "Auditing your own project means being able to answer, for every single sound in it, where it came from and whether you're allowed to hand it in under that source. If you can't answer both for a sound, that is the sound to replace, not the sound to hope nobody asks about."
+       "p": "To audit your project, answer two questions for every sound in it. Where did it come from, and are you allowed to hand it in from that source? If you can't answer both for a sound, replace it."
       }
      ]
     }
@@ -1637,7 +1637,7 @@
     "clauses": [
      {
       "kind": "In flat.io",
-      "text": "Revise the cue so that what the rationale claims is actually true of the music."
+      "text": "Revise the cue so that everything the rationale claims is true of the music."
      },
      {
       "kind": "On your own",
@@ -1645,7 +1645,7 @@
      },
      {
       "kind": "In the room",
-      "text": "Final playback against picture, with the brief read out before the music starts."
+      "text": "We do the final playback against the picture and read the brief out before the music starts."
      }
     ],
     "criteria": [
@@ -1700,15 +1700,15 @@
     "clauses": [
      {
       "kind": "In flat.io",
-      "text": "Submit all three parts: the cue, the process log and the 250-word rationale. Two out of three is not a submission."
+      "text": "Submit all three parts: the cue, the process log and the 250-word rationale. If one is missing, you haven't submitted the task."
      },
      {
       "kind": "In the room",
-      "text": "Submission protocols. Attribution, file naming, and what is included, worked through against the checklist rather than read out."
+      "text": "We go through the submission protocols against the checklist. That covers attribution, file naming and what to include."
      },
      {
       "kind": "Assessed",
-      "text": "AT4 is marked against the criteria you were issued in Week 2. Nothing in them has changed since."
+      "text": "AT4 is marked against the criteria you got in Week 2. They haven't changed."
      }
     ],
     "criteria": [
@@ -1762,11 +1762,11 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "What may and may not be shared publicly out of this project, and why the answer is different from the answer for a live cover."
+      "text": "What can and can't you share publicly from this project? We look at why the answer is different from a live cover."
      },
      {
       "kind": "In the room",
-      "text": "Identity and information online, applied to a portfolio you might actually build rather than to a hypothetical one."
+      "text": "We look at identity and information online, using the kind of portfolio you might build yourself."
      },
      {
       "kind": "On your own",
@@ -1821,15 +1821,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Cues are played against their scenes. The composer introduces the brief in one sentence, then says nothing until it has finished."
+      "text": "We play each cue against its scene. The composer introduces the brief in one sentence and then says nothing until the cue has finished."
      },
      {
       "kind": "In the room",
-      "text": "The elements are analysed as they are heard, with the composer answering questions rather than defending the piece."
+      "text": "We analyse the elements as we hear them. The composer answers questions without defending the piece."
      },
      {
       "kind": "On your own",
-      "text": "The showcase is recorded for the evidence file, so what you say about your own work is part of the record."
+      "text": "We record the showcase for the evidence file, so what you say about your own work goes on the record."
      }
     ],
     "criteria": [
@@ -1881,15 +1881,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Three cues are analysed in depth by the class, one film and two game, with the composers sitting in the room."
+      "text": "As a class we analyse three cues in depth, one film and two game, with the composers in the room."
      },
      {
       "kind": "On your own",
-      "text": "Write the same analysis of your own work, at the same depth, using the term's vocabulary precisely."
+      "text": "Write the same analysis of your own work in the same depth. Use this term's vocabulary precisely."
      },
      {
       "kind": "In the room",
-      "text": "Vocabulary is corrected wherever it is loose. A word used nearly right is the thing that costs marks next year."
+      "text": "I'll correct any vocabulary that's loose. A word that's nearly right is what costs you marks next year."
      }
     ],
     "criteria": [
@@ -1943,15 +1943,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "A work nobody has prepared for is played in full. It is not from this unit's repertoire, and you are not told what it is first."
+      "text": "We listen to a whole work that nobody has prepared for. It isn't from this unit, and I won't tell you what it is first."
      },
      {
       "kind": "On your own",
-      "text": "Evaluate how it communicates its ideas, in the AT3 format and in the time given. This one is not marked."
+      "text": "Evaluate how it communicates its ideas, using the AT3 format and the time given. This one isn't marked."
      },
      {
       "kind": "In the room",
-      "text": "Responses are read out and compared. Listening skill only counts if it works on music nobody chose for you."
+      "text": "We read responses out and compare them. Your listening has to work on music nobody chose for you."
      }
     ],
     "criteria": [
@@ -2001,15 +2001,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Year 10's first task previewed: a minute of programme music in flat.io with a 500-word rationale. AT4 was the rung below it, deliberately."
+      "text": "Here's a preview of Year 10's first task. You'll write a minute of programme music in flat.io with a 500-word rationale. AT4 was set up as the step before it."
      },
      {
       "kind": "In the room",
-      "text": "The Year 10 units named, with what each one will assume you already have."
+      "text": "We go through the Year 10 units and what each one assumes you can already do."
      },
      {
       "kind": "On your own",
-      "text": "Evaluate one of your own works against the Year 10 criteria, and mark the gap rather than give yourself a score."
+      "text": "Evaluate one of your own works against the Year 10 criteria. Mark where the gaps are instead of giving yourself a score."
      }
     ],
     "criteria": [
@@ -2065,7 +2065,7 @@
      },
      {
       "kind": "On your own",
-      "text": "Compare what you just played against your Term 1 recording, and name what is better in words that are about technique."
+      "text": "Compare what you just played with your Term 1 recording. Use technique words to name what's better."
      },
      {
       "kind": "On your own",
@@ -2123,15 +2123,15 @@
     "clauses": [
      {
       "kind": "On your own",
-      "text": "Read the log end to end, from the Term 1 songwriting block through to the AT4 rationale. It was kept all year so it could be read all at once."
+      "text": "Read your log from start to finish, from the Term 1 songwriting block to the AT4 rationale. You've kept it all year so you could read it all in one go."
      },
      {
       "kind": "On your own",
-      "text": "Write one page on what changed in your musicianship this year, with evidence out of the log rather than out of memory."
+      "text": "Write one page on what changed in your musicianship this year. Take your evidence from the log."
      },
      {
       "kind": "In the room",
-      "text": "Reports are written in this window, so the evidence gathered here still counts toward the on-balance judgement."
+      "text": "Reports get written around now, so the evidence you gather here still counts toward the on-balance judgement."
      }
     ],
     "criteria": [

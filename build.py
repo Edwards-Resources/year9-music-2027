@@ -278,8 +278,8 @@ def home_page(site, course, terms, current_term, current_no):
         # Honest rather than empty: name the position, admit there is no page.
         where = f"lesson {current_no:02d}" if current_no else "the start of the unit"
         up = S.upto(current_term["name"], base=base, href=None, kicker=f'Term {current_term["n"]}',
-                    lead=f"The class is on {where}. That lesson has no page on the site yet, "
-                         "so the unit's lesson list is the way in.", links=[hub])
+                    lead=f"The class is on {where}. That lesson isn't on the site yet, "
+                         "so start from the unit's lesson list.", links=[hub])
 
     cards = []
     for t in terms:

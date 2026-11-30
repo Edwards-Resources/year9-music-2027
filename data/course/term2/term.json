@@ -23,45 +23,45 @@
    "title": "12-bar progression",
    "slug": "12-bar-progression",
    "built": true,
-   "deck": "The frame every blues in this unit is built on, in numbers rather than letters, so it moves to whatever key you compose in.",
+   "deck": "Every blues in this unit is built on this frame. It's written in numbers, so it moves to whatever key you compose in.",
    "rules": [
-    "Twelve bars, three systems of four: bar 1 is home (I), bar 5 moves away (IV), bar 9 pulls back (V).",
-    "The numbers do not change when the key does. Lesson 4 already asked you to prove that in three keys.",
-    "F is the class's shared key, written in small type under each numeral. Your own piece can sit in any key that suits the players in your band."
+    "There are twelve bars in three systems of four. Bar 1 is home (I), bar 5 moves away (IV) and bar 9 pulls back (V).",
+    "The numbers stay the same when the key changes. You checked that in three keys in Lesson 4.",
+    "F is the key we all share, and it's written in small type under each numeral. Your own piece can be in any key that suits the players in your band."
    ]
   },
   {
    "title": "Piano voicings",
    "slug": "piano-voicings",
    "built": true,
-   "deck": "Four-note dominant 7th shapes for the chords the progression names: root, third, fifth and flattened seventh, stacked in that order.",
+   "deck": "These are four-note dominant 7th shapes for the chords in the progression. Each one stacks the root, third, fifth and flattened seventh in that order.",
    "rules": [
-    "Play the shape as a block on beat 1 of the bar it belongs to, then leave space. Comping is not strumming through the whole bar.",
-    "The same four numbers build the chord in any key: 1, 3, 5, ♭7. F7, B♭7 and C7 are written out because they are this progression's three chords.",
-    "Guitar plays the same four notes on its own strings. Nobody in the rhythm section is exempt from knowing the shape."
+    "Play the shape as a block on beat 1 of its bar, then leave space. When you comp, don't strum through the whole bar.",
+    "The same four numbers (1, 3, 5, ♭7) build the chord in any key. F7, B♭7 and C7 are written out because they're the three chords in this progression.",
+    "Guitar plays the same four notes on its own strings. Everyone in the rhythm section needs to know the shape."
    ]
   },
   {
    "title": "Drum pattern",
    "slug": "drum-pattern",
    "built": true,
-   "deck": "One bar of swing feel: the ride pattern that carries the time, the hi-hat closing on beats 2 and 4, and the snare backbeat sitting with it.",
+   "deck": "This is one bar of swing feel. The ride pattern carries the time, the hi-hat closes on beats 2 and 4, and the snare backbeat sits with it.",
    "rules": [
-    "The ride is not four even quarter notes. It swings: long-short, long-short, twice a bar.",
-    "Hi-hat and snare land together, on beats 2 and 4. That is the backbeat, and it does not move.",
-    "Play the pattern from the notation once, then close the book and play it from memory. Lesson 15 is where that habit starts."
+    "The ride swings, so play it long-short, long-short, twice a bar. Don't play four even quarter notes.",
+    "Hi-hat and snare land together on beats 2 and 4. That's the backbeat. It always stays on 2 and 4.",
+    "Play the pattern from the notation once, then close the book and play it from memory. We start doing this in Lesson 15."
    ]
   },
   {
    "title": "Walking bass rules",
    "slug": "walking-bass-rules",
    "built": true,
-   "deck": "Two rules, applied at every chord change: land on the root, and approach the next root by step or by semitone.",
+   "deck": "There are two rules for every chord change. Land on the root, and approach the next root by step or by semitone.",
    "rules": [
-    "Root on the change. The first note after a chord changes is always that chord's root, in reach of the hand that is about to play it.",
-    "Approach by step or by semitone. The note right before a change leads into the next root from a note or a semitone away, never a leap.",
-    "Everything between the root and the approach note is your choice: a scale step, a chord tone, a passing note. The two rules bound it; they do not fill it in for you.",
-    "Everybody in the band can play a walking line, at pitch or in octaves. Lesson 12 is not only for whoever plays bass."
+    "Root on the change. The first note after a chord changes is always that chord's root. Play it where your hand can already reach it.",
+    "Approach by step or by semitone. The note right before a change leads into the next root from a step or a semitone away. Don't leap to it.",
+    "Everything between the root and the approach note is up to you. It could be a scale step, a chord tone or a passing note.",
+    "Everybody in the band can play a walking line, at pitch or in octaves. Everyone does Lesson 12, whatever they play."
    ]
   }
  ],
@@ -98,15 +98,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "AT2 is issued today, both parts at once. Part A is the blues you write. Part B is that same piece, played by the band with you in it. They are one task, not two."
+      "text": "I'm handing out AT2 today, with both parts together. Part A is the blues you write. Part B is the band playing that same piece with you in it. It's all one task."
      },
      {
       "kind": "In the room",
-      "text": "The blueprint is handed over with the notification: the progression, the piano voicings, the drum pattern and the walking bass rules. All of it is yours to use."
+      "text": "You get the blueprint with the notification. It has the progression, the piano voicings, the drum pattern and the walking bass rules, and you can use all of it."
      },
      {
       "kind": "On your own",
-      "text": "Start the process log for this task with one line on what you want your piece to sound like. Checkpoints fall in Weeks 3, 6 and 8."
+      "text": "Start your process log for this task with one line on what you want your piece to sound like. The checkpoints are in Weeks 3, 6 and 8."
      }
     ],
     "criteria": [
@@ -162,15 +162,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The 12-bar form heard in three recordings from the listening set, counted aloud together, then diagrammed on the board bar by bar."
+      "text": "We hear the 12-bar form in three recordings from the listening set. We count it aloud together, then map it out on the board bar by bar."
      },
      {
       "kind": "In the room",
-      "text": "How the genre is characterised: what makes a listener say “this is a blues” within two bars. Name the features rather than the feeling."
+      "text": "We look at what makes the genre a blues. What makes a listener say “this is a blues” within two bars? Name the musical features you can hear."
      },
      {
       "kind": "On your own",
-      "text": "Count a full chorus without the teacher, and mark where the changes to chord IV and chord V fall."
+      "text": "Count a full chorus without me, and mark where the chords change to IV and V."
      }
     ],
     "criteria": [
@@ -200,7 +200,7 @@
      }
     ],
     "guide": {
-     "brief": "Two of the three songs, one measured chorus each. Press a name to play it from the top, or a time to drop into that moment.",
+     "brief": "Here are two of the three songs, with one chorus of each marked with times. Press a name to play it from the top, or press a time to jump to that moment.",
      "works": [
       {
        "title": "Sweet Home Chicago",
@@ -209,19 +209,19 @@
        "cues": [
         {
          "at": 24,
-         "text": "Bar one of a chorus. Chord **I** (F), and it holds for four bars before anything moves. Start counting here."
+         "text": "Bar one of a chorus. Chord **I** (F) holds for four bars before anything moves. Start counting here."
         },
         {
          "at": 34,
-         "text": "Bar five: the first move, up to chord **IV** (B♭), two bars before the form comes home again."
+         "text": "Bar five. The first move is up to chord **IV** (B♭), for two bars before the form comes home again."
         },
         {
          "at": 43,
-         "text": "Bar nine: chord **V** (C) for a single bar, the sharpest pull in the whole form, then IV once more on the way back to I."
+         "text": "Bar nine. Chord **V** (C) lasts one bar and has the sharpest pull in the whole form. Then IV comes back once more on the way home to I."
         },
         {
          "at": 52,
-         "text": "Bar one again, one full twelve-bar chorus later. Same three chords, same order, every time through."
+         "text": "Bar one again, one full twelve-bar chorus later. It's the same three chords in the same order every time."
         }
        ]
       },
@@ -232,7 +232,7 @@
        "cues": [
         {
          "at": 35,
-         "text": "Bar one, chord **I**, and this recording sits in E♭ rather than the E you might guess."
+         "text": "Bar one, chord **I**. You might guess E, but this recording is in E♭."
         },
         {
          "at": 43,
@@ -240,35 +240,35 @@
         },
         {
          "at": 50,
-         "text": "Bar nine, chord **V**, then back to IV before I lands again, same as the first song."
+         "text": "Bar nine, chord **V**, then back to IV before I lands again. That's the same as the first song."
         },
         {
          "at": 58,
-         "text": "Bar one again. Faster than Sweet Home Chicago, so this chorus is over in under 23 seconds."
+         "text": "Bar one again. This one's faster than Sweet Home Chicago, so the chorus takes under 23 seconds."
         }
        ]
       }
      ]
     },
     "explain": {
-     "title": "Hearing a blues before you can see the chart",
+     "title": "Hearing a blues without the chart",
      "body": [
       {
-       "p": "The twelve-bar blues is built from just three chords, I, IV and V, moved through in a fixed order every time. Once you know the order, counting a chorus stops being guesswork: it becomes counting to twelve, in fours, four times."
+       "p": "The twelve-bar blues uses just three chords, I, IV and V, in the same order every time. Once you know the order, you don't have to guess when you count a chorus. You just count to twelve in groups of four."
       },
       {
        "h": "What tells you it's a blues in the first two bars"
       },
       {
        "ul": [
-        "**The chord itself, not just the note.** Chord I is usually a dominant seventh, not a plain major triad — there's a flattened seventh built into home itself, which is already a blues sound before anything else happens.",
-        "**Blue notes.** A flattened third or fifth leaning against the major chord underneath, played as an inflection rather than a clash.",
-        "**The shuffle.** Quavers played unevenly, long-short rather than even, so the groove has the same lean as the blue notes.",
-        "**The turnaround.** The last two bars almost always do something recognisable to point back to bar one, even before you've heard where bar one was."
+        "**The chord itself.** Chord I is usually a dominant seventh instead of a plain major triad. There's a flattened seventh built into the home chord, and that's already a blues sound before anything else happens.",
+        "**Blue notes.** A flattened third or fifth leans against the major chord underneath. It's played as an inflection, so it doesn't sound like a clash.",
+        "**The shuffle.** The quavers are played unevenly, long-short, so the groove leans the same way the blue notes do.",
+        "**The turnaround.** The last two bars almost always do something you'll recognise that points back to bar one, even if you haven't heard where bar one was."
        ]
       },
       {
-       "p": "None of this needs the chord chart in front of you. They are things a listener can hear inside two bars without it, which is exactly the skill this lesson asks for: recognise the genre by its features, then count the form underneath it."
+       "p": "You don't need the chord chart for any of this. A listener can hear all of it within two bars. That's the skill for this lesson. Recognise the genre by its features, then count the form underneath."
       }
      ]
     }
@@ -308,11 +308,11 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The whole room plays the form: chords, bass, drums and a riff, with a part matched to what you can already play."
+      "text": "The whole class plays the form, with chords, bass, drums and a riff. You get a part that matches what you can already play."
      },
      {
       "kind": "With the band",
-      "text": "The conventions of the style go on while you play, not afterwards. Swing feel, backbeat, and dynamics that build across a chorus."
+      "text": "Put the conventions of the style in from the start, while you play. That means swing feel, backbeat, and dynamics that build across a chorus."
      },
      {
       "kind": "On your own",
@@ -371,15 +371,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Roman numerals go onto chords you already play, then onto the blues form. I is home, IV is the move away, V is the one that pulls back."
+      "text": "We put Roman numerals on chords you already play, then on the blues form. I is home, IV moves away and V pulls back."
      },
      {
       "kind": "In the room",
-      "text": "Why numerals and not letters: the same form is transposed into two more keys inside one lesson, and the numbers do not change."
+      "text": "Why use numerals instead of letters? We move the same form into two more keys this lesson, and the numbers stay the same."
      },
      {
       "kind": "On your own",
-      "text": "Label the chords in three supplied progressions, then play one of them in a key you choose yourself."
+      "text": "Label the chords in the three progressions I give you, then play one of them in a key you choose."
      }
     ],
     "criteria": [
@@ -401,23 +401,23 @@
      }
     ],
     "explain": {
-     "title": "Same numbers, any key",
+     "title": "Why the numbers work in any key",
      "body": [
       {
-       "p": "You already know that a roman numeral names what a chord is doing rather than what it's called — chord I is home, wherever home happens to be. The blues uses three of those numbers: I, IV and V."
+       "p": "You already know that a Roman numeral names what a chord does in the key. Chord I is home, whatever key you're in. The blues uses three of those numbers, I, IV and V."
       },
       {
        "ul": [
-        "**I is home.** Chord one, built on the key note. Where the form starts and where it always lands.",
-        "**IV moves away**, but gently — built a fourth above home, close enough that it never feels like it has left for good.",
-        "**V pulls.** Built a fifth above home, it is the chord with the strongest urge to resolve back to I, which is exactly why the form uses it right before the turnaround."
+        "**I is home.** It's chord one, built on the key note. The form starts there and always comes back to it.",
+        "**IV moves away**, but gently. It's built a fourth above home, so it never feels like it's left for good.",
+        "**V pulls.** It's built a fifth above home and it wants to resolve back to I more than any other chord. That's why the form uses it right before the turnaround."
        ]
       },
       {
-       "p": "Change key and every letter name changes — I in C is C, I in G is G — but the numbers do not, because they describe a relationship, not a pitch. That is the whole reason a band can call “blues in Bb” and every player instantly knows the form without it being written out again: the numbers, not the letters, are what everyone already has memorised."
+       "p": "When you change key, every letter name changes (I in C is C, I in G is G), but the numbers stay the same. They describe how the chords relate to the key. That's why a band can call “blues in Bb” and every player knows the form straight away without it being written out. Everyone has the numbers memorised."
       },
       {
-       "p": "Labelling a progression is just naming each chord's number instead of its letter, and playing the same progression in a new key is the proof you actually understand the relationship, rather than just the shape under your fingers in one key alone."
+       "p": "Labelling a progression means writing each chord's number instead of its letter. Playing the same progression in a new key shows you understand how the chords relate, and haven't just learnt the shape under your fingers in one key."
       }
      ]
     }
@@ -456,15 +456,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The scale is learned by playing it, in one key, on whatever instrument you are on today."
+      "text": "You learn the scale by playing it in one key on whatever instrument you're on today."
      },
      {
       "kind": "In the room",
-      "text": "The blue notes are found and then leaned on or bent, so you hear the sound before anybody defines it."
+      "text": "Find the blue notes and then lean on them or bend them. You'll hear the sound before anyone explains it."
      },
      {
       "kind": "With the band",
-      "text": "Call and response using the scale and nothing else. The teacher plays, you answer, and the backing does not stop."
+      "text": "We do call and response using only the scale. I play, you answer, and the backing keeps going."
      }
     ],
     "criteria": [
@@ -485,20 +485,20 @@
      "title": "The blues scale, by degree",
      "body": [
       {
-       "p": "The blues scale is the minor pentatonic with one extra note added: **1, b3, 4, #4, 5, b7**. Six notes, and every one of them is available over all three chords of the form without needing to change scale when the harmony moves to IV or V — which is part of why the blues works the way it does."
+       "p": "The blues scale is the minor pentatonic with one extra note added. Its six degrees are **1, b3, 4, #4, 5, b7**. You can use all six over all three chords of the form, so you don't need to change scale when the harmony moves to IV or V."
       },
       {
        "h": "What makes a note 'blue'"
       },
       {
        "ul": [
-        "**b3 and b7** clash gently against the major chord underneath, which is a dominant seventh chord built on a major third. That friction, not a mistake, is the blues sound.",
-        "**#4, the blue note proper,** sits right between IV and V. It is almost never held still — it is bent into or slid through on the way to a neighbouring note, which is why it barely counts as a fixed pitch at all.",
-        "**Leaning, not landing.** A blue note played dead in tune and held still stops sounding blue. The pitch is meant to move."
+        "**b3 and b7** clash gently against the major chord underneath, which is a dominant seventh chord built on a major third. That friction is the blues sound. It isn't a mistake.",
+        "**#4, the blue note proper,** sits right between IV and V. It's hardly ever held still. Players bend into it or slide through it on the way to a neighbouring note, so it barely counts as a fixed pitch.",
+        "**Let the pitch move.** If you play a blue note dead in tune and hold it still, it stops sounding blue."
        ]
       },
       {
-       "p": "Write the six degrees onto whatever key you're playing in today, and the shape under your fingers stays the same the next time the class changes key — because you learned the relationships, not one fixed set of notes."
+       "p": "Write the six degrees onto whatever key you're playing in today. Next time the class changes key, the shape under your fingers stays the same, because you learnt the degrees and they work in any key."
       }
      ]
     }
@@ -536,15 +536,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Straight quavers against swung ones. Count 1-trip-let, 2-trip-let under the music. If the second quaver of each pair lands on “let”, it swings. If it lands between “trip” and “let”, it's straight. Then play the blues scale both ways and hear the difference."
+      "text": "We compare straight quavers with swung ones. Count 1-trip-let, 2-trip-let under the music. If the second quaver of each pair lands on “let”, it swings. If it lands between “trip” and “let”, it's straight. Then play the blues scale both ways and hear the difference."
      },
      {
       "kind": "In the room",
-      "text": "Test for syncopation: clap on beats 1 and 3 while the melody plays, and count how many melody notes start with your clap. If most do, the melody sits on the beat. If very few do, it's syncopated. Then find the backbeat by clapping 2 and 4 with the snare, and clap each excerpt back."
+      "text": "To test for syncopation, clap on beats 1 and 3 while the melody plays and count how many melody notes start with your clap. If most do, the melody sits on the beat. If very few do, it's syncopated. Then find the backbeat by clapping 2 and 4 with the snare, and clap each excerpt back."
      },
      {
       "kind": "In flat.io",
-      "text": "Write each excerpt into your aural notebook with the test you used and what it showed. Name what you heard rather than what it felt like."
+      "text": "Write each excerpt into your aural notebook, with the test you used and what you heard."
      }
     ],
     "criteria": [
@@ -563,20 +563,20 @@
      }
     ],
     "explain": {
-     "title": "Swing, syncopation, backbeat: three separate things",
+     "title": "How swing, syncopation and backbeat differ",
      "body": [
       {
-       "p": "These three get lumped together because they usually turn up in the same music, but they are three separate features, and a paper can ask about any one of them alone."
+       "p": "People lump these three together because they usually turn up in the same music. They're separate features, and a paper can ask about any one of them on its own."
       },
       {
        "ul": [
-        "**Swing** is a rhythmic feel: quavers played unevenly, the first of each pair held slightly longer than the second, instead of split evenly. It changes how the beat feels without changing which notes are played.",
-        "**Syncopation** is an accent landing where you don't expect it: off the beat, or on a normally weak part of the bar. The rhythm pulls against the pulse rather than sitting on it.",
-        "**The backbeat** is a specific accent on beats 2 and 4 of a 4/4 bar, almost always carried by the snare drum. It is what makes you nod on the “off” beats rather than the strong ones."
+        "**Swing** is a rhythmic feel. The quavers are played unevenly, with the first of each pair held a little longer than the second. It changes how the beat feels without changing which notes are played.",
+        "**Syncopation** is an accent where you don't expect it, off the beat or on a part of the bar that's normally weak. The rhythm pulls against the pulse.",
+        "**The backbeat** is an accent on beats 2 and 4 of a 4/4 bar, and the snare drum almost always plays it. It's what makes you nod on the “off” beats instead of the strong ones."
        ]
       },
       {
-       "p": "A piece can swing without being syncopated, and can be heavily syncopated while played perfectly straight. Telling them apart by ear means asking three separate questions of what you're hearing, rather than settling for one general impression of “groovy”. Is the quaver pair even? Is an accent in an unexpected place? Are beats 2 and 4 marked?"
+       "p": "A piece can swing without being syncopated, and it can be heavily syncopated and played completely straight. To tell them apart by ear, don't settle for “groovy”. Ask three separate questions. Is the quaver pair even? Is there an accent in an unexpected place? Are beats 2 and 4 marked?"
       }
      ]
     }
@@ -609,17 +609,17 @@
    ],
    "enduring": "Transcription is listening made permanent.",
    "body": {
-    "lead": "We are learning to write down what we hear, in the notation the style actually uses.",
+    "lead": "We are learning to write down what we hear in the notation the style uses.",
     "repertoire": "Jazz",
     "bring": "Headphones",
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Short riffs and bass lines go straight from the recording into flat.io, in the notation these players would really use."
+      "text": "We take short riffs and bass lines straight from the recording into flat.io, written the way these players would write them."
      },
      {
       "kind": "In the room",
-      "text": "The method, in this order every time: find the first note, find the shape, then fix the rhythm."
+      "text": "Do it in the same order every time. Find the first note, find the shape, then fix the rhythm."
      },
      {
       "kind": "In flat.io",
@@ -682,15 +682,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Call and response, blue notes, and the line that runs from the work song and the spiritual into the blues. You hear both today: a work song Alan Lomax recorded in a Mississippi prison camp, and a spiritual sung by the Fisk Jubilee Singers."
+      "text": "We look at call and response, blue notes, and how the work song and the spiritual led into the blues. Today you hear a work song Alan Lomax recorded in a Mississippi prison camp, and a spiritual sung by the Fisk Jubilee Singers."
      },
      {
       "kind": "In the room",
-      "text": "West African musical practice studied for what it is, not only as a source for something that came later."
+      "text": "We study West African musical practice in its own right, as well as a source for what came later."
      },
      {
       "kind": "On your own",
-      "text": "Choose two features of the blues and trace each one back. One sentence each: name the feature, then say where it came from."
+      "text": "Choose two features of the blues and trace each one back. Write one sentence for each that names the feature and says where it came from."
      }
     ],
     "criteria": [
@@ -722,20 +722,20 @@
      }
     ],
     "explain": {
-     "title": "Call and response, before it had a name",
+     "title": "Where the blues came from",
      "body": [
       {
-       "p": "The blues did not begin from nothing in the early twentieth century. It carries specific practices forward from West African musical traditions, transmitted through work songs and spirituals sung by enslaved and later free Black communities in the American South."
+       "p": "The blues didn't come from nothing in the early twentieth century. It carries practices from West African musical traditions, passed down through work songs and spirituals sung by enslaved and later free Black communities in the American South."
       },
       {
        "ul": [
-        "**Call and response.** A leader sings or plays a phrase, a group answers it. It is a structural principle in many West African musical traditions, and it survives directly into the blues' leader-and-band phrasing, and into the way a blues vocal line is often answered by an instrumental fill.",
-        "**Blue notes.** The bent, leaned-on pitches that don't sit on a piano's fixed notes reflect vocal and instrumental inflections common in West African singing and playing, carried into instruments that were never built to make them.",
-        "**Work songs and spirituals.** Songs sung to coordinate labour, and songs of worship and endurance, carried rhythm, call and response and these vocal inflections together, and both are direct ancestors of the blues' own form and feel."
+        "**Call and response.** A leader sings or plays a phrase and a group answers it. Many West African musical traditions are built on it. It carries straight into the blues, where a leader and band trade phrases and an instrumental fill often answers the vocal line.",
+        "**Blue notes.** These are the bent, leaned-on pitches that don't sit on a piano's fixed notes. They reflect inflections common in West African singing and playing, carried over to instruments that were never built to make them.",
+        "**Work songs and spirituals.** Work songs were sung to coordinate labour, and spirituals were songs of worship and endurance. Both carried rhythm, call and response and these vocal inflections, and both led directly to the form and feel of the blues."
        ]
       },
       {
-       "p": "None of this is a footnote to the blues — it is the blues' actual history, carried forward by people who kept the practice alive under conditions designed to erase it. Naming where a feature came from is not optional colour on an analysis; for this style, it is part of getting the analysis right."
+       "p": "This is the history of the blues. People kept these practices alive under conditions designed to wipe them out. When you analyse this style, saying where a feature came from is part of getting the analysis right."
       }
      ]
     }
@@ -774,15 +774,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "How this music travelled a long way past where it started, and what it did locally, nationally and internationally."
+      "text": "We look at how this music travelled a long way from where it started, and what it did locally, nationally and internationally."
      },
      {
       "kind": "In the room",
-      "text": "One recording examined closely: what it was for, who it was for, and what changed because of it. Knowing who was singing the work song, and where, changes what you hear in it."
+      "text": "We look closely at one recording. What was it for, who was it for, and what changed because of it? Knowing who was singing the work song, and where, changes what you hear in it."
      },
      {
       "kind": "On your own",
-      "text": "Two dot points on context. Each one names the work, says what it did, and gives the evidence for saying so."
+      "text": "Write two dot points on context. Each one names the work, says what it did and gives your evidence."
      }
     ],
     "criteria": [
@@ -852,15 +852,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Everybody improvises. One chorus each over the backing, using the blues scale and nothing else."
+      "text": "Everybody improvises one chorus over the backing, using only the blues scale."
      },
      {
       "kind": "In the room",
-      "text": "The rule comes first: play fewer notes and leave space. The form is already doing half the work for you."
+      "text": "First, the rule. Play fewer notes and leave space. The form is already doing half the work for you."
      },
      {
       "kind": "With the band",
-      "text": "Your chorus is recorded, so you hear your first attempt rather than try to remember it."
+      "text": "I record your chorus so you can listen back to your first attempt instead of trying to remember it."
      }
     ],
     "criteria": [
@@ -906,22 +906,22 @@
    ],
    "enduring": "A solo is shaped, not simply filled.",
    "body": {
-    "lead": "We are learning to shape a solo rather than fill it.",
+    "lead": "We are learning to give a solo a shape.",
     "repertoire": "Jazz",
     "bring": "Your instrument",
     "plot": "band",
     "clauses": [
      {
       "kind": "In the room",
-      "text": "How a jazz performance is built: head, solos, head, and who signals each change."
+      "text": "A jazz performance goes head, solos, head. We look at how that's built and who signals each change."
      },
      {
       "kind": "With the band",
-      "text": "The whole structure played with three soloists, then swapped, so everybody takes a turn at both jobs."
+      "text": "We play the whole structure with three soloists, then swap so everybody has a turn at both jobs."
      },
      {
       "kind": "On your own",
-      "text": "Choose one element to change in your solo before you play it, dynamics or register, and name it afterwards."
+      "text": "Before you play, choose one element to change in your solo (dynamics or register). Name it afterwards."
      }
     ],
     "criteria": [
@@ -977,15 +977,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The walking bass rules are supplied, then applied: land on the root at every change, and approach the next chord by step or by semitone."
+      "text": "I give you the walking bass rules and we put them to use. Land on the root at every change, and approach the next chord by step or by semitone."
      },
      {
       "kind": "With the band",
-      "text": "Everybody plays a walking line, on their own instrument, at pitch or in octaves. It is not only the bass player's job to understand it."
+      "text": "Everybody plays a walking line on their own instrument, at pitch or in octaves. Everyone needs to understand it, whatever they play."
      },
      {
       "kind": "On your own",
-      "text": "Write the rules into your process log. You need them again in Part A, and the log is where you will look."
+      "text": "Write the rules into your process log. You'll need them again in Part A, and that's where you'll look for them."
      }
     ],
     "criteria": [
@@ -1035,22 +1035,22 @@
    ],
    "enduring": "Accompaniment is a set of decisions made in real time.",
    "body": {
-    "lead": "We are learning to accompany a soloist rather than play underneath them.",
+    "lead": "We are learning to accompany a soloist and leave them room.",
     "repertoire": "Jazz",
     "bring": "Your instrument",
     "plot": "band",
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The supplied piano and guitar voicings are taught and played, with the rhythmic placement that makes them comping rather than strumming."
+      "text": "We learn and play the supplied piano and guitar voicings, placed in the bar so they sound like comping instead of strumming."
      },
      {
       "kind": "With the band",
-      "text": "Comping behind a soloist: listen for the gaps, and stay out of the register the melody is in."
+      "text": "When you comp behind a soloist, listen for the gaps and stay out of the register the melody is in."
      },
      {
       "kind": "On your own",
-      "text": "Change one thing on purpose while you accompany: dynamics, texture, or how much you are playing."
+      "text": "Change one thing on purpose while you accompany. It could be dynamics, texture or how much you're playing."
      }
     ],
     "criteria": [
@@ -1100,22 +1100,22 @@
    ],
    "enduring": "Improvisation is a conversation when the players are listening.",
    "body": {
-    "lead": "We are learning to improvise in response to somebody, not just in turn.",
+    "lead": "We are learning to improvise in response to another player.",
     "repertoire": "Jazz",
     "bring": "Your instrument",
     "plot": "band",
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Four-bar phrases traded between players, then between a player and the drums."
+      "text": "Players trade four-bar phrases with each other, then with the drums."
      },
      {
       "kind": "With the band",
-      "text": "Listening is the condition of the exercise. Your four bars have to answer the four bars in front of them."
+      "text": "You have to listen for this to work. Your four bars have to answer the four bars before them."
      },
      {
       "kind": "On your own",
-      "text": "Listen to the playback and write two dot points: what you were asked, and what you answered with."
+      "text": "Listen to the playback and write two dot points. One says what you were asked and the other says what you answered with."
      }
     ],
     "criteria": [
@@ -1171,15 +1171,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Drum notation, formalised out of the beat grids you used in Year 8: the ride pattern, the backbeat, and the hi-hat on two and four."
+      "text": "We turn the beat grids you used in Year 8 into proper drum notation. We write the ride pattern, the backbeat and the hi-hat on two and four."
      },
      {
       "kind": "In the room",
-      "text": "The supplied pattern is read off the notation and played, then written out again from memory."
+      "text": "Read the supplied pattern off the notation and play it, then write it out again from memory."
      },
      {
       "kind": "In flat.io",
-      "text": "Enter the pattern on a drum staff. A grid and a staff say the same thing, and the staff is the one that travels."
+      "text": "Enter the pattern on a drum staff. A grid and a staff say the same thing, but the staff is the one other musicians can read."
      }
     ],
     "criteria": [
@@ -1235,15 +1235,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "What happens when a player leaves the scale, and how they get back. Both halves of that matter."
+      "text": "We look at what happens when a player leaves the scale, and how they get back."
      },
      {
       "kind": "With the band",
-      "text": "Take one deliberate risk in your chorus. The room then says what it did to them as listeners."
+      "text": "Take one deliberate risk in your chorus. Then the class says how it sounded to them as listeners."
      },
      {
       "kind": "In the room",
-      "text": "A wrong note held with confidence and a wrong note flinched at are two different events. That is the whole discussion."
+      "text": "A wrong note you hold with confidence sounds different from one you flinch at. That's what we'll talk about."
      }
     ],
     "criteria": [
@@ -1294,11 +1294,11 @@
     "clauses": [
      {
       "kind": "In flat.io",
-      "text": "Two supplied heads recreated note for note. No original writing today, on purpose."
+      "text": "Recreate the two supplied heads note for note. We're not writing anything original today."
      },
      {
       "kind": "In the room",
-      "text": "What each head does with the elements: its range, its rhythm, what it repeats, and where it leaves space for the answer."
+      "text": "Look at what each head does with the elements. Check its range, its rhythm, what it repeats and where it leaves space for the answer."
      },
      {
       "kind": "On your own",
@@ -1370,7 +1370,7 @@
     "clauses": [
      {
       "kind": "With the band",
-      "text": "One standard, end to end, with solos. The class band plays it as a band rather than as a set of parts."
+      "text": "The class band plays one standard from start to finish, with solos. Play it together as a band instead of as a set of separate parts."
      },
      {
       "kind": "In the room",
@@ -1378,7 +1378,7 @@
      },
      {
       "kind": "On your own",
-      "text": "Checkpoint 2 of the process log: what the band did well, and what your own part still needs."
+      "text": "Checkpoint 2 of the process log. Write what the band did well and what your own part still needs."
      }
     ],
     "criteria": [
@@ -1444,20 +1444,20 @@
     "clauses": [
      {
       "kind": "In flat.io",
-      "text": "Part A starts today. The progression is already in your template, so the melody is what you write, and it goes on first."
+      "text": "Part A starts today. The progression is already in your template, so you write the melody, and you write it first."
      },
      {
       "kind": "In the room",
-      "text": "Four decisions to make on purpose: register, rhythm, what repeats, and where the phrase stops."
+      "text": "Make four decisions on purpose. Choose the register, the rhythm, what repeats and where the phrase stops."
      },
      {
       "kind": "On your own",
-      "text": "Use playback to test what you wrote, not to decorate it. If it only works with the sound library, it is not written yet."
+      "text": "Use playback to test what you've written. If it only works because of the sound library, you haven't finished writing it."
      }
     ],
     "criteria": [
      "I can write a 16-bar melody that fits the progression.",
-     "I can give it a shape rather than a line of notes."
+     "I can give my melody a clear shape."
     ],
     "patched": [
      {
@@ -1474,21 +1474,21 @@
      }
     ],
     "explain": {
-     "title": "Four decisions, made on purpose",
+     "title": "Four decisions for a melody",
      "body": [
       {
-       "p": "A melody is not just notes chosen one after another. It is answers to four decisions, made deliberately rather than landed on by accident."
+       "p": "A melody comes from four decisions, and you should make each one on purpose."
       },
       {
        "ul": [
-        "**Register.** Where the melody sits in pitch. Too high for all 16 bars and it's exhausting to sing or hard to hit cleanly; too low and it disappears under the band. Most melodies live within a register and only push to its edges for effect.",
-        "**Rhythm.** Whether the melody moves in long notes, short notes, or a mix, and whether it sits on the beat or pushes against it. This is often the first thing a listener notices, before the actual pitches.",
-        "**What repeats.** A melody with nothing repeated is hard to remember, and a melody that only repeats never goes anywhere. A phrase, or the shape of one, usually returns at least once, often changed slightly the second time.",
-        "**Where the phrase stops.** Phrases need somewhere to land — a long note, a rest, a return to a home pitch — so the listener can hear where one idea ends and the next begins."
+        "**Register.** This is where the melody sits in pitch. If it's too high for all 16 bars it's tiring to sing or hard to hit cleanly. If it's too low it disappears under the band. Most melodies stay in one register and only push to the edges for effect.",
+        "**Rhythm.** Does the melody move in long notes, short notes or a mix? Does it sit on the beat or push against it? Listeners often notice the rhythm before the pitches.",
+        "**What repeats.** A melody with no repetition is hard to remember, and a melody that only repeats never goes anywhere. Usually a phrase or its shape comes back at least once, and it's often changed a little the second time.",
+        "**Where the phrase stops.** A phrase needs somewhere to land, like a long note, a rest or a return to a home pitch. That's how the listener hears where one idea ends and the next begins."
        ]
       },
       {
-       "p": "Write with these four in mind and you can explain every choice in your own melody. Write without them and you can still end up with something that sounds fine, but you won't be able to say why it works, which is exactly what the rationale later in the term is going to ask you to do."
+       "p": "If you keep these four in mind, you can explain every choice in your melody. Without them you might still write something that sounds fine, but you won't be able to say why it works. The rationale later in the term asks you to explain that."
       }
      ]
     }
@@ -1521,20 +1521,20 @@
    ],
    "enduring": "A composer writes for the performer, not for the page.",
    "body": {
-    "lead": "We are learning to write parts that the people in this room can actually play.",
+    "lead": "We are learning to write parts that the people in this room can play.",
     "bring": "Headphones",
     "clauses": [
      {
       "kind": "In flat.io",
-      "text": "Walking bass written with the supplied rules. The drum part entered from the supplied pattern, then varied."
+      "text": "Write the walking bass with the supplied rules. Enter the drum part from the supplied pattern, then vary it."
      },
      {
       "kind": "In the room",
-      "text": "Write for the player in front of you: their range, their hand position, and what is possible at your tempo."
+      "text": "Write for the player in front of you. Think about their range, their hand position and what they can manage at your tempo."
      },
      {
       "kind": "In pairs",
-      "text": "Ask the classmate who will play each part. They are the reference, not the range chart."
+      "text": "Ask the classmate who will play each part. What they say counts for more than the range chart."
      }
     ],
     "criteria": [
@@ -1556,20 +1556,20 @@
      }
     ],
     "explain": {
-     "title": "Writing for the hands that will actually play it",
+     "title": "Writing for the person playing it",
      "body": [
       {
-       "p": "A walking bass line or a drum part is not finished when it looks right on the page. It's finished when the specific person playing it, on the instrument they actually have, can play it at tempo without needing three days to learn one bar."
+       "p": "A walking bass line or drum part is finished when the person playing it, on the instrument they have, can play it at tempo without three days of practice on one bar."
       },
       {
        "ul": [
-        "**Range.** A bass guitar's lowest open string is E, and a line that keeps dropping below it, or climbs so high it runs out of usable string, is not written for the instrument in the room. Check the bottom and the top against what the player can actually reach.",
-        "**Hand position.** A line that jumps around the neck constantly is harder to play in tempo than one that mostly stays in one position and moves out of it on purpose. Walking bass, especially, wants mostly stepwise or small-interval movement for exactly this reason.",
-        "**Tempo.** A pattern that is playable slowly can become impossible at the tempo the piece is actually meant to go. Test every part at full tempo, not just at the speed you wrote it in."
+        "**Range.** A bass guitar's lowest open string is E. If your line keeps dropping below it, or climbs so high it runs out of usable string, it won't work on the instrument in the room. Check the lowest and highest notes against what the player can reach.",
+        "**Hand position.** A line that keeps jumping around the neck is harder to play at tempo than one that mostly stays in one position and moves out of it on purpose. That's why walking bass mostly moves by step or small intervals.",
+        "**Tempo.** A pattern you can play slowly might be impossible at the piece's real tempo. Test every part at full tempo."
        ]
       },
       {
-       "p": "The check that actually matters is not whether the pattern looks correct against the rules you were given — it's whether the classmate who has to play it can. They are the reference, not the range chart, because a chart cannot tell you whether a particular stretch is comfortable in their hands."
+       "p": "Following the rules you were given isn't enough. What matters is whether the classmate who has to play it can. Trust them over the range chart, because a chart can't tell you if a stretch is comfortable in their hands."
       }
      ]
     }
@@ -1611,11 +1611,11 @@
      },
      {
       "kind": "On your own",
-      "text": "The process log goes in with it. The log is read alongside the score, so your decisions are marked as evidence rather than as notes."
+      "text": "Your process log goes in with it. I read the log alongside the score, so your decisions count as evidence when I mark."
      },
      {
       "kind": "On your own",
-      "text": "Write one line on the thing you already expect to have to change."
+      "text": "Write one line on what you already think you'll have to change."
      }
     ],
     "criteria": [
@@ -1670,15 +1670,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Marked Part A comes back this week, a fortnight before Part B, so a piece that cannot be played can still be fixed."
+      "text": "You get your marked Part A back this week. That's a fortnight before Part B, so there's still time to fix a piece that can't be played."
      },
      {
       "kind": "In the room",
-      "text": "The feedback is about playability: range, tempo, page turns, and whether the drum part is humanly possible."
+      "text": "The feedback is about whether your piece can be played. That means range, tempo, page turns and whether the drum part is humanly possible."
      },
      {
       "kind": "On your own",
-      "text": "Log the feedback and the plan beside it. Name what you will change, and when you will change it."
+      "text": "Write the feedback in your log with your plan next to it. Say what you'll change and when."
      }
     ],
     "criteria": [
@@ -1733,15 +1733,15 @@
     "clauses": [
      {
       "kind": "In pairs",
-      "text": "Revision workshop. The player reads your part aloud on their instrument while you sit and listen to it."
+      "text": "Today is a revision workshop. The player plays through your part on their instrument while you listen."
      },
      {
       "kind": "In the room",
-      "text": "The protocol: a player may say what is hard and what would be easier. What the piece is trying to do stays the composer's call."
+      "text": "Here's the protocol. A player can say what's hard and what would be easier. What the piece is trying to do is still up to the composer."
      },
      {
       "kind": "In flat.io",
-      "text": "Save the revision as a new version, so the change is visible in your log rather than only in the file."
+      "text": "Save the revision as a new version so the change shows up in your log as well as the file."
      }
     ],
     "criteria": [
@@ -1797,15 +1797,15 @@
     "clauses": [
      {
       "kind": "With the band",
-      "text": "Two or three pieces a lesson from here on. The band rehearses your piece with you in it."
+      "text": "From now on we rehearse two or three pieces a lesson. The band rehearses your piece with you in it."
      },
      {
       "kind": "In the room",
-      "text": "You count it in. The tempo and the feel are the composer's responsibility, not the drummer's."
+      "text": "You count it in. The composer sets the tempo and the feel, so don't leave it to the drummer."
      },
      {
       "kind": "On your own",
-      "text": "Checkpoint 3 of the process log: what changed once you heard the piece played by people."
+      "text": "Checkpoint 3 of the process log. Write what changed once you heard real people play your piece."
      }
     ],
     "criteria": [
@@ -1863,15 +1863,15 @@
     "clauses": [
      {
       "kind": "With the band",
-      "text": "Part B begins. Your blues, played by the class band, with one improvised chorus from you."
+      "text": "Part B starts. The class band plays your blues and you take one improvised chorus."
      },
      {
       "kind": "Assessed",
-      "text": "Marked against the criteria you were given in Week 1. Nothing in them has changed since."
+      "text": "It's marked against the criteria you got in Week 1. They haven't changed."
      },
      {
       "kind": "In the room",
-      "text": "Audience protocol holds for every performance, and every performance is recorded."
+      "text": "The audience protocol applies to every performance, and I record every one."
      }
     ],
     "criteria": [
@@ -1931,15 +1931,15 @@
     "clauses": [
      {
       "kind": "With the band",
-      "text": "Performances continue, in the running order."
+      "text": "Performances keep going in the running order."
      },
      {
       "kind": "On your own",
-      "text": "One sentence of introduction before you play: what the piece is for, and what to listen for."
+      "text": "Before you play, introduce your piece in one sentence. Say what it's for and what to listen for."
      },
      {
       "kind": "Assessed",
-      "text": "Marking notes are taken live against the criteria, while you play."
+      "text": "I take marking notes against the criteria while you play."
      }
     ],
     "criteria": [
@@ -1991,15 +1991,15 @@
     "clauses": [
      {
       "kind": "On your own",
-      "text": "Listen back to your own recording. Two dot points: one on the composition, one on the performance."
+      "text": "Listen back to your own recording. Write two dot points, one on the composition and one on the performance."
      },
      {
       "kind": "In the room",
-      "text": "Keep the two apart. A good piece played badly and a weak piece played well do not sound the same."
+      "text": "Keep the two apart. A good piece played badly doesn't sound the same as a weak piece played well."
      },
      {
       "kind": "On your own",
-      "text": "File both dot points in the process log, against the criteria."
+      "text": "Put both dot points in your process log and check them against the criteria."
      }
     ],
     "criteria": [
@@ -2059,19 +2059,19 @@
     "clauses": [
      {
       "kind": "With the band",
-      "text": "Final performances, including anything deferred or rescheduled."
+      "text": "This is the last round of performances, including any that were deferred or rescheduled."
      },
      {
       "kind": "With the band",
-      "text": "Two of the term's strongest pieces are played again for the room, because they are worth hearing twice."
+      "text": "We play two of the strongest pieces from this term again for the class."
      },
      {
       "kind": "In the room",
-      "text": "The recordings are archived, for your log and for Year 10."
+      "text": "I keep the recordings for your log and for Year 10."
      }
     ],
     "criteria": [
-     "I can perform my piece as a finished item rather than a draft."
+     "I can perform my piece as a finished item."
     ],
     "patched": [
      {
@@ -2117,7 +2117,7 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Three pieces analysed by the class, with the composer sitting there answering questions about them."
+      "text": "As a class we analyse three pieces, and each composer answers questions about theirs."
      },
      {
       "kind": "On your own",
@@ -2125,7 +2125,7 @@
      },
      {
       "kind": "In the room",
-      "text": "The term's vocabulary is used precisely, and corrected on the spot where it is not."
+      "text": "Use this term's vocabulary precisely. If you don't, I'll correct it on the spot."
      }
     ],
     "criteria": [
@@ -2175,20 +2175,20 @@
    ],
    "enduring": "Feedback that does not produce a change has not been used.",
    "body": {
-    "lead": "We are learning to use feedback rather than only receive it.",
+    "lead": "We are learning to use the feedback we get.",
     "bring": "Process log",
     "clauses": [
      {
       "kind": "On your own",
-      "text": "Final log entry for AT2: what the feedback said, what you changed because of it, and what you would change in the next piece."
+      "text": "Write your final log entry for AT2. Say what the feedback said, what you changed because of it, and what you'd change in the next piece."
      },
      {
       "kind": "In the room",
-      "text": "Success is measured against what you said you were aiming at in Week 1, in your own words."
+      "text": "Judge how you went against the aim you wrote in your own words in Week 1."
      },
      {
       "kind": "In the room",
-      "text": "What Term 3 asks of you: the writing, and the aural routine that gets you ready for a written paper."
+      "text": "We look ahead to Term 3. There's more writing, and an aural routine to get you ready for a written paper."
      }
     ],
     "criteria": [

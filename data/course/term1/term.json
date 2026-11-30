@@ -178,11 +178,11 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Everybody is placed on a part today, and the four roles in the room are named while you are sitting behind them: melody, harmony, bass and groove."
+      "text": "Everybody gets a part today. While you're sitting behind it we name the four roles in the room: melody, harmony, bass and groove."
      },
      {
       "kind": "With the band",
-      "text": "The whole room plays one four-chord loop together. It will not sound good the first time. It is then fixed one role at a time, so you hear what each role was doing wrong."
+      "text": "The whole room plays one four-chord loop together. It won't sound good the first time. Then we fix it one role at a time, so you can hear what each role was doing wrong."
      },
      {
       "kind": "On your own",
@@ -238,15 +238,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The warm-up for voice and for hands is taught once, as a routine. From today it runs at the start of every lesson and nobody is reminded to do it."
+      "text": "I'll teach you the warm-up for voice and hands once, as a routine. From today you do it at the start of every lesson without being reminded."
      },
      {
       "kind": "In the room",
-      "text": "Posture, volume and hearing. How to handle cables, amps and stands, and the order the room gets packed down in."
+      "text": "We cover posture, volume and hearing, then how to handle cables, amps and stands and the order we pack the room down in."
      },
      {
       "kind": "On your own",
-      "text": "Learn the protocols for other people's instruments: hygiene, asking first, and reporting damage straight away rather than hoping nobody noticed."
+      "text": "Learn the protocols for other people's instruments. That means hygiene, asking first, and reporting any damage straight away."
      }
     ],
     "criteria": [
@@ -300,15 +300,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "flat.io opens today and the class notebook is set up. Nothing is composed in it yet: this is where your bookwork lives for the rest of the year."
+      "text": "We open flat.io today and set up the class notebook. You won't compose anything in it yet. It's where your bookwork lives for the rest of the year."
      },
      {
       "kind": "In the room",
-      "text": "The weekly aural routine starts now and does not stop. Ten minutes on metre, beat and pulse, heard first and named second."
+      "text": "The weekly aural routine starts today and keeps going from here. We spend ten minutes on metre, beat and pulse. You hear it first and name it second."
      },
      {
       "kind": "In flat.io",
-      "text": "Take the note entry drill: pitches placed on the stave from dictation, then checked against the answer."
+      "text": "Do the note entry drill. Put the pitches on the stave from dictation, then check them against the answer."
      }
     ],
     "criteria": [
@@ -361,11 +361,11 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The four-chord loop is heard across a set of songs before it is named. You work out that they share something, then you are told what it is: I, V, vi, IV."
+      "text": "We hear the four-chord loop in a set of songs before we name it. You work out that they share something, then I tell you what it is. It's I, V, vi, IV."
      },
      {
       "kind": "With the band",
-      "text": "The loop is sung first and then played, in two keys, so that it stays a shape in your hands rather than a set of letters on a page."
+      "text": "We sing the loop first, then play it in two keys. That way you learn it as a shape in your hands."
      },
      {
       "kind": "On your own",
@@ -399,7 +399,7 @@
      }
     ],
     "guide": {
-     "brief": "Two of the three songs, walked through. Press a name to play it from the top, or press a time to drop straight into that moment.",
+     "brief": "We walk through two of the three songs. Press a name to play it from the start, or press a time to jump to that moment.",
      "works": [
       {
        "title": "With or Without You",
@@ -408,19 +408,19 @@
        "cues": [
         {
          "at": 8,
-         "text": "The bass arrives playing the whole loop on its own: **D, A, Bm, G**, one bar each. This is the clearest the four chords ever get, so start your counting here."
+         "text": "The bass comes in playing the whole loop on its own: **D, A, Bm, G**, one bar each. The four chords are never clearer than this, so start counting here."
         },
         {
          "at": 26,
-         "text": "Bar one again. The loop comes round every eight and a half seconds, so it restarts again at 0:35, at 0:44 and at 0:52."
+         "text": "Bar one again. The loop comes round every eight and a half seconds, so it starts again at 0:35, 0:44 and 0:52."
         },
         {
          "at": 52,
-         "text": "Well into the song now, and the chords have not moved once. Everything that has changed has been layered over the top of them."
+         "text": "We're well into the song now and the chords haven't moved once. Everything that's changed has been layered over the top of them."
         },
         {
          "at": 104,
-         "text": "The biggest the arrangement gets. Same four chords, same eight and a half seconds. Nothing underneath has changed at all."
+         "text": "This is the biggest the arrangement gets, but it's still the same four chords every eight and a half seconds. Nothing underneath has changed."
         }
        ]
       },
@@ -431,49 +431,49 @@
        "cues": [
         {
          "at": 0,
-         "text": "The piano has the loop before anything else happens: **A, E, F#m, D**. Faster than the U2, so the loop comes round every seven seconds."
+         "text": "The piano plays the loop before anything else comes in: **A, E, F#m, D**. This song is faster than the U2, so the loop comes round every seven seconds."
         },
         {
          "at": 14,
-         "text": "Bar one, and the singing starts on the same beat. This is the only time in the song they line up, which is exactly why you cannot use the voice to find the loop."
+         "text": "Bar one, and the singing starts on the same beat. It's the only time in the song they line up, which is why you can't use the voice to find the loop."
         },
         {
          "at": 35,
-         "text": "Bar one. Listen for the second chord: the bass note walks down instead of jumping, and the chord is still V."
+         "text": "Bar one. Listen to the second chord. The bass note walks down instead of jumping, but it's still chord V."
         },
         {
          "at": 63,
-         "text": "Still the same four chords. This song gets bigger by adding to the loop, never by changing it."
+         "text": "Still the same four chords. The song gets bigger by adding things on top of the loop. The loop itself never changes."
         }
        ]
       }
      ]
     },
     "explain": {
-     "title": "I, V, vi and IV: what the numbers are doing",
+     "title": "What do I, V, vi and IV mean?",
      "body": [
       {
-       "p": "Every major key has seven chords built on its seven notes, and they are numbered from the bottom up in roman numerals. In C major, chord I is C, chord V is G, chord vi is A minor and chord IV is F. Change key and every letter changes, but the numbers do not: in G major those same four chords are G, D, E minor and C. That is the whole reason for numbering them. **A letter tells you what a chord is called. A number tells you what it is doing in the key.**"
+       "p": "Every major key has seven chords built on its seven notes, and we number them from the bottom up in roman numerals. In C major, chord I is C, chord V is G, chord vi is A minor and chord IV is F. Change key and every letter changes, but the numbers stay the same. In G major those four chords are G, D, E minor and C. That's why we number them. **A letter tells you what a chord is called. A number tells you what it is doing in the key.**"
       },
       {
        "p": "Each of the four has a job you can hear."
       },
       {
        "ul": [
-        "**I is home.** It is where the loop feels settled, and where a song most often stops.",
-        "**V pulls.** It is the most restless of the four, and it wants to fall back to I.",
-        "**IV moves away**, but without much tension, which is why it can sit under a chorus for a long time without becoming uncomfortable.",
-        "**vi is the minor one.** It is I with the light off: it shares two of its three notes, so it sounds like home and feels nothing like it."
+        "**I is home.** It's where the loop feels settled and where a song most often stops.",
+        "**V pulls.** It's the most restless of the four and it wants to fall back to I.",
+        "**IV moves away** without much tension. That's why it can sit under a chorus for a long time and still feel comfortable.",
+        "**vi is the minor one.** It shares two of its three notes with I, so it sounds like home but feels nothing like it."
        ]
       },
       {
-       "p": "Put them in that order, I, V, vi, IV, and the loop leaves home, pulls, darkens and drifts, then starts again. It never quite closes. That is why it can run under a whole song without wearing out, and it is why you have heard it under so many songs already without noticing that it was the same four chords."
+       "p": "In the order I, V, vi, IV, the loop leaves home, pulls, gets darker and drifts, then starts again. It never quite finishes. That's why it can run under a whole song without wearing out, and why you've already heard it under lots of songs without noticing it was the same four chords."
       },
       {
        "h": "Hearing where it starts again"
       },
       {
-       "p": "Do not try to count the chords. Count four, steadily, and listen for the moment the harmony brightens and settles. That is I, and that is bar one of the loop. The hard part is that a singer will often come in partway through, so the start of the singing and the start of the loop are rarely the same moment. Follow the chords, not the voice."
+       "p": "Don't try to count the chords. Count a steady four and listen for the moment the harmony brightens and settles. That's chord I, and it's bar one of the loop. The tricky part is that singers often come in partway through, so the singing and the loop hardly ever start at the same moment. Follow the chords and ignore the voice."
       }
      ]
     }
@@ -512,11 +512,11 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The difference between a chord chart and a lead sheet is taught by playing from both of them, not by looking at them side by side."
+      "text": "You learn the difference between a chord chart and a lead sheet by playing from both of them."
      },
      {
       "kind": "In the room",
-      "text": "Repeat signs, first and second time bars, and the road map of a song. This is how you know where to go next without anyone calling it out."
+      "text": "We learn repeat signs, first and second time bars, and the road map of a song. That's how you know where to go next without anyone calling it out."
      },
      {
       "kind": "On your own",
@@ -538,26 +538,26 @@
      }
     ],
     "explain": {
-     "title": "Chord chart and lead sheet: two different maps",
+     "title": "Chord charts and lead sheets",
      "body": [
       {
-       "p": "A chord chart carries only the harmony: bar lines and chord symbols, sometimes with rhythm slashes to show the feel. It is written for whoever is filling in the rhythm section, and it assumes you already know the tune. A lead sheet adds a stave above the chords with the melody and the lyric written out, so a singer or a melody instrument has something to read as well. Same song, two different jobs, and a band usually needs both in the room at once."
+       "p": "A chord chart only has the harmony. You get bar lines and chord symbols, sometimes with rhythm slashes to show the feel. It's written for whoever is playing in the rhythm section, and it assumes you already know the tune. A lead sheet adds a stave above the chords with the melody and lyrics written out, so a singer or a melody instrument has something to read too. A band usually needs both in the room at once."
       },
       {
-       "h": "The signs that keep you on the road"
+       "h": "Signs that tell you where to go"
       },
       {
        "ul": [
         "**A repeat sign** (two dots against a thick barline) sends you back to the last repeat sign you passed, or to the start if there wasn't one.",
-        "**A first-time bar**, bracketed and labelled 1, is only played on the way through before the repeat.",
-        "**A second-time bar**, labelled 2, replaces it once you come back around."
+        "**A first-time bar** has a bracket labelled 1. You only play it the first time through, before the repeat.",
+        "**A second-time bar** is labelled 2. You play it in place of the first-time bar when you come back around."
        ]
       },
       {
-       "p": "None of this is guessable from listening. It is a set of instructions for what to do next, and it only works if you read a bar or two ahead of where you are playing, not the one you are on."
+       "p": "You can't work any of this out by listening. The signs tell you what to do next, so they only work if you read a bar or two ahead of where you're playing."
       },
       {
-       "p": "Losing your place usually happens in exactly the same spot each time, which is useful: it means the fix is not to concentrate harder everywhere, it is to look one bar earlier at the exact turn you keep missing."
+       "p": "You usually lose your place in the same spot each time. So the fix is to look one bar earlier at the turn you keep missing."
       }
      ]
     }
@@ -596,15 +596,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "AT1 is issued today: a cover, solo or in a group, performed in Week 8. The notification and the criteria are read together, and their words are the words we use from here on."
+      "text": "AT1 is issued today. You perform a cover in Week 8, on your own or in a group. We read the notification and the criteria together, and from now on we use the words in them."
      },
      {
       "kind": "In the room",
-      "text": "The performance cycle opens. Everybody plays or sings something short to the room today. It is not marked, and it is not optional."
+      "text": "The performance cycle starts today. Everybody plays or sings something short to the class. It's not marked, and everyone has to do it."
      },
      {
       "kind": "With the band",
-      "text": "Whole-class singing with the band behind it, listening for whether you are in tune with the harmony rather than only with yourself."
+      "text": "The whole class sings with the band behind it. Listen for whether you're in tune with the harmony as well as with yourself."
      }
     ],
     "criteria": [
@@ -656,7 +656,7 @@
     "clauses": [
      {
       "kind": "With the band",
-      "text": "The class piece is played three times: once too loud, once with the melody buried, once balanced. You name the difference rather than being told it."
+      "text": "We play the class piece three times, once too loud, once with the melody buried and once balanced. You name the difference yourself."
      },
      {
       "kind": "With the band",
@@ -664,7 +664,7 @@
      },
      {
       "kind": "In the room",
-      "text": "Amp and PA levels are then set as a decision. Where the knob was left last time is not a reason."
+      "text": "Then we set the amp and PA levels on purpose. Don't just leave the knob where it was last time."
      },
      {
       "kind": "On your own",
@@ -721,11 +721,11 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The whole class sings the melody with the harmony underneath it, listening for the places where the harmony pulls the tune somewhere you did not expect."
+      "text": "The whole class sings the melody with the harmony underneath. Listen for the places where the harmony pulls the tune somewhere you didn't expect."
      },
      {
       "kind": "In pairs",
-      "text": "Take a short section in two parts. Harmonic awareness is not something you can be told about; it is what happens when the other line is in your ear."
+      "text": "We take a short section in two parts. Hearing the other line against yours is how you learn to hear harmony."
      },
      {
       "kind": "On your own",
@@ -780,7 +780,7 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Week 3 of the routine: finding where the chord changes fall against the beat. Not which chord yet, just which beat."
+      "text": "This is week 3 of the aural routine. We find which beat each chord change falls on, but we don't name the chords yet."
      },
      {
       "kind": "In flat.io",
@@ -788,7 +788,7 @@
      },
      {
       "kind": "On your own",
-      "text": "Sing back a four-note pattern and then play it. Singing it first is the part that makes the playing work."
+      "text": "Sing back a four-note pattern, then play it. Singing it first makes it easier to play."
      }
     ],
     "criteria": [
@@ -839,15 +839,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "A cover and its original are played side by side. The class names every difference it can hear, then throws out all but the one that matters."
+      "text": "We play a cover and its original side by side. Name every difference you can hear, then cross out all of them except the one that matters."
      },
      {
       "kind": "In the room",
-      "text": "It is done again on a pair whose changed element is a different one, so what you take away is the method and not the answer."
+      "text": "Then we do it again with a pair where a different element has changed. That way what you learn is the method."
      },
      {
       "kind": "On your own",
-      "text": "Fill in the class comparison table for both pairs, and write the changed element as a sentence rather than a word."
+      "text": "Fill in the class comparison table for both pairs. Write the changed element as a full sentence."
      }
     ],
     "criteria": [
@@ -903,11 +903,11 @@
      },
      {
       "kind": "In the room",
-      "text": "The well-formed dot point is modelled and then built in three parts: the feature, what it sounds like and where, and why it is there."
+      "text": "I model a well-formed dot point, then we build one in three parts. Name the feature, say what it sounds like and where, then say why it's there."
      },
      {
       "kind": "In pairs",
-      "text": "Write three dot points on one comparison, swap, and mark each other's against the model rather than against what you thought of the song."
+      "text": "Write three dot points on one comparison. Then swap and mark each other's against the model."
      }
     ],
     "criteria": [
@@ -929,26 +929,26 @@
      }
     ],
     "explain": {
-     "title": "The three-part dot point: feature, evidence, reason",
+     "title": "The three parts of a dot point",
      "body": [
       {
-       "p": "A dot point that only names a feature is a list, not analysis. ALARM moves you from _describe_ to _explain_, and a well-formed dot point does that in three parts every time: the feature, what it sounds like and where, and why it is there."
+       "p": "A dot point that only names a feature is just a list. ALARM moves you from _describe_ to _explain_, and a well-formed dot point does that in three parts. Name the feature, say what it sounds like and where, then say why it's there."
       },
       {
        "h": "The three parts"
       },
       {
        "ul": [
-        "**The feature.** Name it in the vocabulary of the elements of music: dynamics, timbre, texture, and so on. Not “the music”, a specific feature of it.",
-        "**What it sounds like and where.** Point to the moment. “Loud” is not evidence; “the dynamics build from bar 9 to a forte at the chorus” is.",
-        "**Why it is there.** The effect the choice is going for, or the meaning it carries. This is the part a description leaves out, and it is the part that turns a dot point into analysis."
+        "**The feature.** Name it using the elements of music, like dynamics, timbre or texture. Pick a specific feature of the music, and don't just say “the music”.",
+        "**What it sounds like and where.** Point to the moment. “Loud” isn't evidence. “The dynamics build from bar 9 to a forte at the chorus” is.",
+        "**Why it is there.** Say what effect the choice is going for, or what meaning it carries. A description leaves this part out, and it's the part that turns a dot point into analysis."
        ]
       },
       {
-       "p": "Leave any one part out and the dot point can still read like writing, which is exactly why it is easy to hand in half-built. A feature with no location could be about any song. A location with no reason stops at description. All three, every time, is the standard from here on."
+       "p": "If you leave one part out, the dot point still looks finished, so it's easy to hand it in half-built. A feature with no location could be about any song. A location with no reason is only a description. From now on I expect all three parts every time."
       },
       {
-       "p": "Practise it on a song you already know well before you use it on something you are hearing for the first time. The three parts are the same either way; only the pressure changes."
+       "p": "Practise on a song you already know well before you try it on something you're hearing for the first time. The three parts are the same either way. It's just harder when the song is new."
       }
      ]
     }
@@ -986,15 +986,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "AT1 repertoire is locked today. You state the song, which version of it, and who is playing what. After today it does not change."
+      "text": "Your AT1 repertoire is locked in today. Tell me the song, which version, and who's playing what. After today it doesn't change."
      },
      {
       "kind": "In the room",
-      "text": "One song is discussed from three positions: what the writer put down, what the performer decided, and what the audience actually receives."
+      "text": "We talk about one song from three points of view. What did the writer put down, what did the performer decide, and what does the audience hear?"
      },
      {
       "kind": "On your own",
-      "text": "Write why you chose this song and what you want the room to hear in it. You will be held to that in Week 8."
+      "text": "Write why you chose this song and what you want the room to hear in it. I'll hold you to that in Week 8."
      }
     ],
     "criteria": [
@@ -1045,11 +1045,11 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Reverb, compression, doubling and tuning, heard one at a time. Each of them changes what you believe about the room the singer was standing in."
+      "text": "We listen to reverb, compression, doubling and tuning one at a time. Each one changes how you picture the room the singer was standing in."
      },
      {
       "kind": "In the room",
-      "text": "The same song adapted for a different audience or purpose, and what is lost and gained each time it moves."
+      "text": "Then we hear the same song adapted for a different audience or purpose. What does it lose and gain each time?"
      },
      {
       "kind": "On your own",
@@ -1103,15 +1103,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "One cover from outside the anglophone mainstream: Angélique Kidjo's reading of Once in a Lifetime, a song the Talking Heads recorded first. This is where the global music culture area starts for the year."
+      "text": "We listen to one cover from outside the English-speaking mainstream. It's Angélique Kidjo's version of Once in a Lifetime, a song the Talking Heads recorded first. This starts the global music culture area for the year."
      },
      {
       "kind": "In the room",
-      "text": "What this style values, and how that differs from what you assumed music of this kind was for. Name the difference rather than ranking the two."
+      "text": "What does this style value, and how is that different from what you thought this kind of music was for? Name the difference without ranking them."
      },
      {
       "kind": "On your own",
-      "text": "Write one dot point comparing the two aesthetics. Which one you prefer is not the question and is not the answer."
+      "text": "Write one dot point comparing the two aesthetics. Leave out which one you prefer."
      }
     ],
     "criteria": [
@@ -1167,11 +1167,11 @@
     "clauses": [
      {
       "kind": "With the band",
-      "text": "One section is played twice, changing a single element each time. You are analysing it from the inside, as the player making the change."
+      "text": "Play one section twice and change a single element each time. You're analysing it from the inside, as the player making the change."
      },
      {
       "kind": "In the room",
-      "text": "Which of those changes would you keep? What you keep says something about the song, and saying it out loud is the analysis."
+      "text": "Which of those changes would you keep? What you keep says something about the song, and when you say that out loud you're analysing it."
      },
      {
       "kind": "On your own",
@@ -1227,15 +1227,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Rehearsal technique is taught out loud: isolate, slow, repeat, restore. It is modelled on a real problem in this room, not on a hypothetical one."
+      "text": "I teach rehearsal technique out loud in four steps: isolate, slow, repeat, restore. We model it on a real problem from this room."
      },
      {
       "kind": "In the room",
-      "text": "The vocabulary of rehearsal is the vocabulary of what to do next. Saying that it went badly is not a rehearsal step."
+      "text": "When we rehearse, we talk about what to do next. Saying it went badly isn't a rehearsal step."
      },
      {
       "kind": "With the band",
-      "text": "Run one full cycle on your own AT1 piece and log what you fixed, in those terms."
+      "text": "Run one full cycle on your own AT1 piece, and use those four words when you log what you fixed."
      }
     ],
     "criteria": [
@@ -1256,21 +1256,21 @@
      "title": "Isolate, slow, repeat, restore",
      "body": [
       {
-       "p": "Saying a run-through “went badly” does not fix anything, because it does not say what to do differently next time. A rehearsal step names the problem in musical terms and then does something about it, in a fixed order."
+       "p": "Saying a run-through “went badly” doesn't fix anything, because it doesn't tell you what to do differently next time. A rehearsal step names the problem in musical terms and then works on it in a set order."
       },
       {
        "h": "The four steps"
       },
       {
        "ul": [
-        "**Isolate.** Find the smallest passage that actually breaks down, not the whole verse around it. Two bars, sometimes less.",
+        "**Isolate.** Find the smallest passage that breaks down, which might be two bars or less. Don't practise the whole verse around it.",
         "**Slow.** Play that passage well under tempo, slow enough that nobody has to guess a note or a rhythm.",
-        "**Repeat.** Play it again at that slow tempo until it is correct more than once in a row, not just once by luck.",
-        "**Restore.** Bring the tempo back up in steps, not in one jump, and stop the moment it breaks down again — that is your next isolate."
+        "**Repeat.** Keep playing it at that slow tempo until you get it right a few times in a row, so you know it wasn't luck.",
+        "**Restore.** Bring the tempo back up a bit at a time. Stop as soon as it breaks down again, because that's the next spot to isolate."
        ]
       },
       {
-       "p": "The order matters. Slowing down before you have isolated the actual problem just makes the whole passage take longer to get wrong in. Restoring tempo too fast undoes the fix, because the hands relearn the mistake at speed faster than they learn the correction underneath it."
+       "p": "Do the steps in order. If you slow down before you've found the actual problem, you just spend longer playing the whole passage wrong. If you bring the tempo up too fast, your hands go back to the mistake at speed and the fix is lost."
       }
      ]
     }
@@ -1309,15 +1309,15 @@
     "clauses": [
      {
       "kind": "With the band",
-      "text": "The rehearsal is recorded on the room's interface or an iPad, then played straight back for balance, tuning and timing."
+      "text": "We record the rehearsal on the room's interface or an iPad, then play it straight back to check balance, tuning and timing."
      },
      {
       "kind": "In the room",
-      "text": "The mixing decisions that matter at this stage: level, pan, and why the vocal has to be given room to sit in."
+      "text": "At this stage the mixing decisions that matter are level, pan and giving the vocal room to sit in."
      },
      {
       "kind": "On your own",
-      "text": "Write two dot points on your own recording. Not on how it felt to play, on what is actually on the recording."
+      "text": "Write two dot points about what you can hear on your own recording. Leave out how it felt to play."
      }
     ],
     "criteria": [
@@ -1370,15 +1370,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The first recorded feedback round. You perform to the class and take feedback against the AT1 criteria, on video, so that you can watch it back."
+      "text": "This is the first recorded feedback round. You perform to the class and get feedback against the AT1 criteria. It's filmed so you can watch it back."
      },
      {
       "kind": "In the room",
-      "text": "Feedback is given in the criteria's own words: one strength and one next step. Nothing else gets said."
+      "text": "Feedback uses the words from the criteria. You give one strength and one next step only."
      },
      {
       "kind": "On your own",
-      "text": "Watch yourself back and write one technical target for the fortnight. One, and specific enough to check."
+      "text": "Watch yourself back and write one technical target for the fortnight. Make it specific enough to check."
      }
     ],
     "criteria": [
@@ -1435,11 +1435,11 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The arrangement broken into the decisions it is made of: key, tempo, instrumentation, what gets cut and what gets repeated."
+      "text": "We look at the decisions behind the arrangement. They include key, tempo, instrumentation and what gets cut or repeated."
      },
      {
       "kind": "In the room",
-      "text": "Two players take the same phrase and the room names the difference between them. That difference is personal style, and it is arrived at by trying things."
+      "text": "Two players play the same phrase and the class names the difference. That difference is personal style, and you find yours by trying things."
      },
      {
       "kind": "On your own",
@@ -1497,11 +1497,11 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The moment somebody wants to post the rehearsal video. Copyright, permission, attribution, and what a school account may and may not publish."
+      "text": "What happens when somebody wants to post the rehearsal video? We look at copyright, permission, attribution, and what a school account can and can't publish."
      },
      {
       "kind": "In the room",
-      "text": "Identity and information online, including who else is in the recording and whether they agreed to be in it."
+      "text": "We also look at identity and information online, including who else is in the recording and whether they agreed to be in it."
      },
      {
       "kind": "On your own",
@@ -1526,18 +1526,18 @@
      "title": "Before a recording of your group goes anywhere",
      "body": [
       {
-       "p": "A rehearsal recording feels private right up until someone wants to post it, and then four separate questions apply, all before anyone presses share."
+       "p": "A rehearsal recording feels private until someone wants to post it. Then there are four questions to check before anyone presses share."
       },
       {
        "ul": [
-        "**Copyright.** The song itself belongs to someone. Performing it in class is one thing; publishing a recording of it publicly is another, and it usually needs a permission you do not have.",
-        "**Permission.** Everyone visible or audible in the recording, not just the person posting it, has to agree to being shared. Silence is not agreement.",
-        "**Attribution.** If it is shared, the songwriter and original artist are credited properly, not just the band performing it.",
-        "**The school account.** A school platform has its own rules about what may be posted from it, separate from copyright and permission, and those rules apply whether or not everyone in the video is fine with it."
+        "**Copyright.** The song belongs to someone. You can perform it in class, but publishing a recording of it usually needs permission you don't have.",
+        "**Permission.** Everyone you can see or hear in the recording has to agree to it being shared. If someone says nothing, that isn't a yes.",
+        "**Attribution.** If it's shared, credit the songwriter and the original artist properly as well as the band performing it.",
+        "**The school account.** A school platform has its own rules about what can be posted on it. They're separate from copyright and permission, and they still apply even if everyone in the video is happy with it."
        ]
       },
       {
-       "p": "None of these checks is optional because the recording “is only going to a few people”. A private chat is still a place a recording can be copied out of, and once it is out, none of these four questions can be undone."
+       "p": "You still have to do these checks if the recording “is only going to a few people”. Anyone in a private chat can copy a recording out of it, and once it's out you can't undo any of this."
       }
      ]
     }
@@ -1576,11 +1576,11 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The second recorded round, against the target you set in Week 6. The video from round one is played beside it."
+      "text": "This is the second recorded round, against the target you set in Week 6. We play your round one video beside it."
      },
      {
       "kind": "With the band",
-      "text": "A full run-through in performance order, with entries, endings and changeovers rehearsed. Week 8 is not the day to work out who is going first."
+      "text": "We do a full run-through in performance order and rehearse entries, endings and changeovers. Work out who's going first now, before Week 8."
      },
      {
       "kind": "On your own",
@@ -1637,20 +1637,20 @@
     "clauses": [
      {
       "kind": "With the band",
-      "text": "AT1 performances begin. You go on in the running order and play the cover you locked in Week 4."
+      "text": "AT1 performances start today. You go on in the running order and play the cover you locked in during Week 4."
      },
      {
       "kind": "In the room",
-      "text": "Audience protocol applies and is enforced: how this class listens while one of its own is playing."
+      "text": "Audience protocol applies and I enforce it. It covers how we listen while someone from our own class is playing."
      },
      {
       "kind": "Assessed",
-      "text": "Technical and expressive control, marked against the criteria you were given in Week 2. Nothing in them has changed since."
+      "text": "You're marked on technical and expressive control against the criteria you got in Week 2. They haven't changed."
      }
     ],
     "criteria": [
      "I can perform my cover with control of tone and timing.",
-     "I can shape it expressively rather than only get through it."
+     "I can shape it expressively."
     ],
     "patched": [
      {
@@ -1701,15 +1701,15 @@
     "clauses": [
      {
       "kind": "With the band",
-      "text": "The remaining performances. Each one is staged rather than played from a seat: you walk on, set up, play, finish, and acknowledge the room."
+      "text": "The rest of the performances happen today. Each one is staged. You walk on, set up, play, finish and acknowledge the room."
      },
      {
       "kind": "In the room",
-      "text": "The room is reconfigured once during the lesson, so you hear what the same performance does from a different set-up."
+      "text": "We change the room's set-up once during the lesson, so you can hear what a different set-up does to the same performance."
      },
      {
       "kind": "Assessed",
-      "text": "Marked against the same criteria as day one, and marking notes are taken live, while you play."
+      "text": "It's marked against the same criteria as the first day, and I take marking notes live while you play."
      }
     ],
     "criteria": [
@@ -1760,15 +1760,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The written reflection happens now, while it is still fresh, and against the same criteria the task was marked on."
+      "text": "Write your reflection now while it's still fresh. Use the same criteria the task was marked on."
      },
      {
       "kind": "In pairs",
-      "text": "Watch each other's video once and point to the moment where the intention is audible, or to the place where it stops being audible."
+      "text": "Watch each other's video once. Point to the moment where you can hear what they intended, or where you stop being able to hear it."
      },
      {
       "kind": "On your own",
-      "text": "Judge whether your performance communicated what you intended, with evidence from the video. File it: the process log opens next week and this is its first entry."
+      "text": "Use evidence from the video to judge whether your performance communicated what you intended. File it, because it's the first entry in the process log that opens next week."
      }
     ],
     "criteria": [
@@ -1823,11 +1823,11 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Verse and chorus pulled apart in this term's own repertoire. What actually changes at the chorus, and how the song tells you it is coming."
+      "text": "We pull apart the verse and chorus in songs from this term. What changes at the chorus, and how does the song tell you it's coming?"
      },
      {
       "kind": "In the room",
-      "text": "Three songs mapped on the board and then compared, so that the shape reads as a decision somebody made rather than as the way songs go."
+      "text": "We map three songs on the board and compare them. You'll see that the shape of each one is a decision somebody made."
      },
      {
       "kind": "On your own",
@@ -1849,10 +1849,10 @@
      }
     ],
     "explain": {
-     "title": "What actually changes at the chorus",
+     "title": "What changes at the chorus?",
      "body": [
       {
-       "p": "Verse and chorus are easy to say and hard to define, because the honest answer is that several things change at once, and a song rarely signals all of them the same way twice."
+       "p": "Verse and chorus are easy to name and hard to define. Several things change at once, and a song rarely signals all of them the same way twice."
       },
       {
        "h": "What to listen for"
@@ -1860,13 +1860,13 @@
       {
        "ul": [
         "**Melody.** The chorus usually carries a different, more memorable tune, often higher or more repeated than the verse.",
-        "**Lyric.** The verse tells the story and moves it forward; the chorus usually repeats the same words each time, carrying the song's main idea rather than its plot.",
+        "**Lyric.** The verse tells the story and moves it forward. The chorus usually repeats the same words each time and carries the song's main idea.",
         "**Texture and dynamics.** A chorus is very often fuller and louder than the verse before it, with more instruments in and the dynamics stepped up.",
-        "**The approach.** Songs usually signal a chorus is coming: a fill, a held note, a drop to almost nothing right before the fullest moment lands."
+        "**The approach.** Songs usually signal that a chorus is coming. Listen for a fill, a held note, or a drop to almost nothing just before the fullest moment."
        ]
       },
       {
-       "p": "The structure of a song is a decision, not a rule a songwriter is following. Map three different songs and you will find three different combinations of these changes, which is the actual evidence that someone chose this shape rather than the shape being the only way a song can go."
+       "p": "A songwriter decides on the structure of a song. Map three different songs and you'll find three different mixes of these changes. That shows someone chose each shape."
       }
      ]
     }
@@ -1902,11 +1902,11 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The process log opens today and runs to the end of Year 9. A few sentences a draft: what you tried, what changed, what you kept."
+      "text": "The process log starts today and runs to the end of Year 9. Write a few sentences for each draft about what you tried, what changed and what you kept."
      },
      {
       "kind": "In the room",
-      "text": "One model entry is written together, then a weak one is improved, so you can see the difference between a record and a diary."
+      "text": "We write a model entry together, then improve a weak one, so you can see the difference between a record and a diary."
      },
      {
       "kind": "On your own",
@@ -1925,25 +1925,25 @@
     ],
     "worked": {
      "question": "Log what you tried in today's session, and why you kept what you kept.",
-     "brief": "Both of these are the length a real log entry runs to, and only one of them is a record. The difference is not detail for its own sake — it's whether a stranger reading the entry could tell what was tried and why it was kept, or only that the writer felt good about it.",
+     "brief": "Both of these are the length a real log entry runs to, but only one of them is a record. The question is whether a stranger reading it could tell what was tried and why it was kept, or only that the writer felt good about it.",
      "model": "Tried the intro on solo guitar, then moved the same four bars to piano an octave higher. The guitar strumming crowded the vocal entry at bar 5; the piano left space under it and the entry landed cleaner. Keeping the piano opening, and rewriting the guitar part to come in under the second verse instead, where there's already a gap.",
      "rungs": [
       {
        "move": "Name",
-       "text": "Say exactly what was tried, not just that something was. _Guitar, then piano an octave higher, same four bars._ A note that only says “tried a new intro” could be about anyone's song."
+       "text": "Say exactly what you tried. _Guitar, then piano an octave higher, same four bars._ A note that only says “tried a new intro” could be about anyone's song."
       },
       {
        "move": "Change",
-       "text": "Say what happened as a result, heard rather than felt. _The guitar crowded the vocal entry; the piano left space._ This is the line a diary skips, because it takes listening back rather than remembering how it felt."
+       "text": "Say what you heard happen as a result. _The guitar crowded the vocal entry; the piano left space._ A diary skips this line, because you have to listen back to write it."
       },
       {
        "move": "Reason",
-       "text": "Say why the decision was made, tied to what changed. _Keeping the piano version because it left room for the voice._ A log without a reason is a list of things that happened, not a record of a decision."
+       "text": "Say why you made the decision, based on what changed. _Keeping the piano version because it left room for the voice._ Without a reason, a log is just a list of things that happened."
       }
      ],
      "zero": {
       "answer": "Worked on my song today, it sounds better now. Tried a new intro and I liked it more, so I'm keeping it. Might work on the verse next lesson.",
-      "why": "It reads like an entry and it has the right length, but it records nothing. “Sounds better” names no sound, no instrument, no bar — swap it under any other change to any other song and the sentence still stands. A log says what was tried and what was heard; a diary says how it felt. **That's the whole distinction this block exists to draw**, and it's the first thing to fix when the class turns this entry into a strong one together."
+      "why": "It reads like an entry and it's the right length, but it records nothing. “Sounds better” doesn't name a sound, an instrument or a bar. Put it under any other change to any other song and it still works. A log says what was tried and what was heard. A diary says how it felt. **That's the difference we're looking for**, and it's the first thing to fix when we turn this entry into a strong one together."
      }
     }
    }
@@ -1980,11 +1980,11 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "A set of progressions and a bank of grooves. You choose one of each and then test whether they actually go together."
+      "text": "You get a set of progressions and a bank of grooves. Choose one of each and test whether they go together."
      },
      {
       "kind": "On your own",
-      "text": "Run the same progression at three tempos and in two metres. This is a deliberate experiment, not clicking about."
+      "text": "Run the same progression at three tempos and in two metres. Treat it as a proper experiment."
      },
      {
       "kind": "In flat.io",
@@ -2043,7 +2043,7 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The chorus is written first, because it carries the hook and it sets the register everything else has to live under."
+      "text": "We write the chorus first, because it carries the hook and sets the register everything else has to sit under."
      },
      {
       "kind": "In flat.io",
@@ -2107,7 +2107,7 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Songs from this term's listening examined for the view they carry, and for how the music agrees with the words rather than only sitting underneath them."
+      "text": "We look at songs from this term's listening for the view they carry, and for how the music backs up the words."
      },
      {
       "kind": "On your own",
@@ -2115,7 +2115,7 @@
      },
      {
       "kind": "In flat.io",
-      "text": "Draft the lyric against the scaffold and log what the song is about, in your own words."
+      "text": "Draft the lyric using the scaffold and log in your own words what the song is about."
      }
     ],
     "criteria": [
@@ -2170,11 +2170,11 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Note entry is taken seriously for the first time: rhythm values, rests, ties, and where the melody sits against the chord underneath it."
+      "text": "This is where we get serious about note entry. We cover rhythm values, rests, ties, and where the melody sits against the chord underneath it."
      },
      {
       "kind": "In the room",
-      "text": "A supplied file full of the usual errors is fixed on the board, and every error is named before it is corrected."
+      "text": "We fix a file full of the usual errors on the board, naming each error before we correct it."
      },
      {
       "kind": "In flat.io",
@@ -2203,21 +2203,21 @@
      "title": "Getting the rhythm right on the page",
      "body": [
       {
-       "p": "A melody you can sing but cannot write down is not notation yet. Getting it onto the page correctly matters because someone else, including you in six months, has to be able to play it back from the symbols alone."
+       "p": "If you can sing a melody but can't write it down, it isn't notation yet. It needs to be right on the page because someone else, or you in six months, has to be able to play it from the symbols alone."
       },
       {
        "h": "The usual errors"
       },
       {
        "ul": [
-        "**Wrong rhythm values.** A note held for the wrong length looks fine on the page and sounds wrong the moment it is played back — check note values against what you actually sang, not what looks tidy.",
-        "**Missing rests.** Silence is part of the rhythm. Leaving a rest out shortens every note after it by the same amount, and the error compounds the further you go.",
+        "**Wrong rhythm values.** A note held for the wrong length looks fine on the page and sounds wrong as soon as it's played back. Check note values against what you sang.",
+        "**Missing rests.** Silence is part of the rhythm. If you leave a rest out, every note after it is shortened by the same amount, and the error gets worse the further you go.",
         "**Ties across the beat.** A note held over a barline or across a strong beat needs a tie, not a single note value that happens to be the right length.",
-        "**Melody against the chord.** Check the notes you have written actually sit inside or make sense against the chord underneath at that bar. If they clash and you did not mean them to, you have probably written the wrong note, not found a deliberate dissonance."
+        "**Melody against the chord.** Check that the notes you've written fit the chord underneath them in that bar. If they clash and you didn't mean them to, you've probably written the wrong note."
        ]
       },
       {
-       "p": "The check is always the same: play it back and listen for the gap between what you meant and what you actually wrote. That gap is where the missing beats are hiding."
+       "p": "To check, play it back and listen for any gap between what you meant and what you wrote. That's where you'll find the missing beats."
       }
      ]
     }
@@ -2255,7 +2255,7 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The verse is written against the chorus: lower, less movement, more words. The contrast is the entire point of it."
+      "text": "We write the verse so it contrasts with the chorus. It's lower, with less movement and more words."
      },
      {
       "kind": "In flat.io",
@@ -2318,11 +2318,11 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Lyric and melody are sung together for the first time. Where the stress lands on the wrong syllable, you hear it immediately."
+      "text": "Today you sing the lyric and melody together for the first time. You'll hear straight away where the stress lands on the wrong syllable."
      },
      {
       "kind": "On your own",
-      "text": "Decide whether the music supports the view the lyric carries. Where it does not, one of the two has to change, and you choose which one."
+      "text": "Decide whether the music supports the view the lyric carries. If it doesn't, one of them has to change, and you choose which."
      },
      {
       "kind": "In flat.io",
@@ -2381,11 +2381,11 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Drafts are played to the class and nothing is marked. Two dot points of feedback each, in the language we have been using all term."
+      "text": "You play your draft to the class and nothing is marked. Each draft gets two dot points of feedback, using the language we've used all term."
      },
      {
       "kind": "In the room",
-      "text": "What Term 2 needs from this work is named out loud: notation, structure, and the habit of logging."
+      "text": "In Term 2 you'll need notation, structure and the habit of logging, so we talk about those."
      },
      {
       "kind": "On your own",
