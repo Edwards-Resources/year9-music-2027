@@ -114,6 +114,17 @@ def blueprint_card(site, term):
     return S.section("blueprint", "The blueprint", "plot", None, f'<p class="btns">{links}</p>{soon}')
 
 
+def wall_uid(site, course, term):
+    return f'{shell_site(site, course)["key"]}.{term["id"]}'
+
+
+def lesson_cues(site, course, term, lesson):
+    """The lesson's bump cues, checked against the term's wall list (draft or
+    not). The build stops on a cue naming a word or goal the list lacks."""
+    return S.wall_cues(wall_uid(site, course, term), term.get("wall"), lesson.get("wall"),
+                       where=f'lesson {lesson["number"]:02d}')
+
+
 def lesson_page(site, course, term, lesson, current_no):
     base = site["base"]
     b = lesson["body"]
@@ -153,6 +164,7 @@ def lesson_page(site, course, term, lesson, current_no):
                              zero=(w["zero"]["answer"], w["zero"]["why"]), title="Two takes",
                              labels=("The one that works", "The one that doesn’t")))
     end = [S.keep(lesson["enduring"])] if lesson.get("enduring") else []
+    today = S.wall_today(lesson_cues(site, course, term, lesson)) if S.wall_cues_live(term.get("wall")) else ""
 
     ls = term["lessons"]
     idx = next(i for i, l in enumerate(ls) if l["number"] == n)
@@ -166,7 +178,7 @@ def lesson_page(site, course, term, lesson, current_no):
                                title=term["name"]))
     extras += blueprint_card(site, term)
     return S.page(shell_site(site, course), title=f"{n:02d} {lesson['title']}",
-                  body=S.lesson(hd, it, secs, end), description=b["lead"],
+                  body=S.lesson(hd, it, secs, end, today=today), description=b["lead"],
                   crumbs=[("Home", "/"), (term["name"], f'/{term["id"]}/'), (f"Lesson {n}", None)],
                   nav_current=term["id"], prevnext=pn, extras=extras)
 
@@ -397,9 +409,17 @@ def main():
     shutil.copytree(ASSETS, os.path.join(OUT, "assets"))
     # The unit lists for the Bump It Up Wall's teacher window. Built even
     # before the wall itself is on the site; it names no student.
+    # Every lesson's cues are checked here, gated or not, so a dead cue fails
+    # the build even while the cues are still drafts.
     key = shell_site(site, course)["key"]
+    units = []
+    for t in TERMS:
+        cued = [(l["number"], l["title"], lesson_cues(site, course, t, l)) for l in t["lessons"]]
+        units.append(S.wall_unit(wall_uid(site, course, t), t["name"], S.wall_live(t.get("wall")),
+                                 lessons=cued if S.wall_cues_live(t.get("wall")) else None))
     write(["assets", "wall", "units.json"],
-          S.wall_json(key, [S.wall_unit(f'{key}.{t["id"]}', t["name"], S.wall_live(t.get("wall"))) for t in TERMS]))
+          S.wall_json(key, units, current={"unit": f"{key}.{reading_term}", "lesson": current_no}
+                      if current_no else None))
     open(os.path.join(OUT, ".nojekyll"), "w").close()
 
     total = sum(len(t["lessons"]) for t in TERMS)

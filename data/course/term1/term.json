@@ -19,6 +19,7 @@
  },
  "blueprint": [],
  "wall": {
+  "cuesDraft": true,
   "words": [
    {
     "element": "Duration",
