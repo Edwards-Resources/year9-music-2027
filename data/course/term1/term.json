@@ -22,29 +22,127 @@
   "draft": true,
   "words": [
    {
-    "text": "Four-chord loop",
-    "definition": "The same four chords played over and over, underneath a whole song.",
-    "listen": "Let It Be, Lesson 4"
+    "element": "Duration",
+    "text": "Groove",
+    "definition": "The combined feel of the drums and bass, and the way it makes the beat sit."
    },
    {
+    "element": "Pitch",
+    "text": "Chord progression",
+    "definition": "The order chords move in, and the pattern that order makes when it repeats.",
+    "listen": "Let It Be, With or Without You and Someone Like You, Lesson 4"
+   },
+   {
+    "element": "Pitch",
+    "text": "Roman numerals",
+    "definition": "A way of naming a chord by its position in the key rather than by its letter, so a progression can be moved to any key."
+   },
+   {
+    "element": "Texture",
+    "text": "Texture",
+    "definition": "How many layers of sound there are and how they relate to each other."
+   },
+   {
+    "element": "Texture",
+    "text": "Ensemble role",
+    "definition": "What a player is carrying in a texture: melody, harmony, bass or groove."
+   },
+   {
+    "element": "Performing media and timbre",
+    "text": "Timbre",
+    "definition": "What makes two instruments or voices sound different when they play the same pitch at the same volume."
+   },
+   {
+    "element": "Dynamics and expression",
+    "text": "Dynamics",
+    "definition": "How loud or soft the music is, and how that changes."
+   },
+   {
+    "element": "Dynamics and expression",
     "text": "Balance",
-    "definition": "How loud each part is next to the others, so the most important part can be heard.",
-    "listen": ""
+    "definition": "The relative loudness of the parts in an ensemble, and whether the part that matters can be heard."
    },
    {
-    "text": "Cover",
-    "definition": "A new version of someone else's song that changes some things and keeps the rest.",
-    "listen": "Lesson 10"
+    "element": "Dynamics and expression",
+    "text": "Articulation",
+    "definition": "How a note is started and released: short, smooth, accented or held."
+   },
+   {
+    "element": "Dynamics and expression",
+    "text": "Phrasing",
+    "definition": "How a performer shapes a line into musical sentences."
+   },
+   {
+    "element": "Structure",
+    "text": "Structure",
+    "definition": "The order and proportion of a song's sections, most often intro, verse, chorus, bridge and outro."
+   },
+   {
+    "element": "Structure",
+    "text": "Hook",
+    "definition": "The short, memorable idea a song is built to deliver."
+   },
+   {
+    "element": "Covers",
+    "text": "Cover version",
+    "definition": "A new performance or recording of a song already recorded by somebody else."
+   },
+   {
+    "element": "Covers",
+    "text": "Original",
+    "definition": "The first released version of a song, the one a cover is measured against."
+   },
+   {
+    "element": "Covers",
+    "text": "Arrangement",
+    "definition": "The decisions about who plays what, in what order and with what texture, when a song is prepared for performance."
+   },
+   {
+    "element": "Reading and writing",
+    "text": "Lead sheet",
+    "definition": "A single page carrying the melody, the chord symbols and the lyrics of a song, and nothing else."
+   },
+   {
+    "element": "Reading and writing",
+    "text": "Chord chart",
+    "definition": "A chart of the chords and their order, without the melody written out."
+   },
+   {
+    "element": "Reading and writing",
+    "text": "Well-formed dot point",
+    "definition": "One element, what it sounds like and where in the excerpt, then why it is there."
    }
   ],
   "goals": [
    {
-    "text": "I can play my part through the loop without stopping.",
-    "detail": "You keep going when you slip, and come back in on the next chord."
+    "id": "perform-my-cover",
+    "text": "I can perform my cover with control and expression.",
+    "detail": "Tone, timing and expression hold up from start to finish, and the part that matters can be heard."
    },
    {
-    "text": "I can name my role in the band and who I listen to.",
-    "detail": "Melody, harmony, bass or groove, and the player you lock in with."
+    "id": "follow-a-chart",
+    "text": "I can rehearse from a chord chart or lead sheet.",
+    "detail": "You follow it through a whole song without losing your place, and without a recording."
+   },
+   {
+    "id": "spot-the-change",
+    "text": "I can name the element a cover changed.",
+    "detail": "You say which element changed and describe the change accurately."
+   },
+   {
+    "id": "dot-point",
+    "text": "I can write a well-formed dot point.",
+    "detail": "It names one feature, says what it sounds like and where, then why it is there."
+   },
+   {
+    "id": "fix-in-rehearsal",
+    "text": "I can fix a problem in rehearsal using musical terms.",
+    "detail": "You name the problem in musical terms and run a step that fixes it."
+   },
+   {
+    "id": "verse-and-chorus",
+    "text": "I can write a short verse and chorus song in flat.io.",
+    "detail": "The chorus lands as a hook, the verse sounds different, and the rhythm has no missing beats."
    }
   ]
  },

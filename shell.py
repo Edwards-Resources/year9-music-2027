@@ -1,4 +1,4 @@
-# Copied from music-shell 73e477ad8e, body b201ffcfc6. Do not edit here: edit Sites/music-shell and run sync.py.
+# Copied from music-shell c594b806ab, body 8d68eda29b. Do not edit here: edit Sites/music-shell and run sync.py.
 """The shared page shell for the music sites (Years 8, 9, 10 and 11).
 
 One look, one accent per year group: direction B, Stage Card, chosen 19 October
@@ -668,7 +668,7 @@ def wall_unit(uid, name, wall):
     carry its own id, which keeps its marks when its wording is changed."""
     out = {"id": uid, "name": name, "words": [], "goals": []}
     seen = set()
-    for kind, tag, extra in (("words", "w", ("definition", "listen")), ("goals", "g", ("detail",))):
+    for kind, tag, extra in (("words", "w", ("element", "definition", "listen")), ("goals", "g", ("detail",))):
         for it in (wall or {}).get(kind) or []:
             text = (it.get("text") or "").strip()
             if not text:
@@ -694,27 +694,40 @@ def wall_json(key, units):
 def words_goals(wall, *, title=None, label="Words and goals", brief=""):
     """The unit's words and goals for students, as plain lists. The class's
     progress is never here: that lives on the board in the room. Returns ""
-    when the unit has no wall block yet, so a hub can always call it."""
+    when the unit has no wall block yet, so a hub can always call it.
+
+    A word may name its element ("Pitch", "Texture"); words are then grouped
+    under each element in the order the data first names them, which the
+    site sets to the syllabus order. Words with no element sit in one group
+    with no heading."""
     words = (wall or {}).get("words") or []
     goals = (wall or {}).get("goals") or []
     if not words and not goals:
         return ""
-    cols = []
+    parts = []
     if words:
-        rows = []
+        groups, order = {}, []
         for w in words:
+            el = w.get("element") or ""
+            if el not in groups:
+                groups[el] = []
+                order.append(el)
             d = f'<dd>{rich(w["definition"])}</dd>' if w.get("definition") else ""
             h = f'<dd class="wg-hear">Hear it: {rich(w["listen"])}</dd>' if w.get("listen") else ""
-            rows.append(f'<div class="wg-item"><dt>{rich(w["text"])}</dt>{d}{h}</div>')
-        cols.append(f'<div class="wg-col"><h3 class="grp">Words</h3><dl class="wg-list">{"".join(rows)}</dl></div>')
+            groups[el].append(f'<div class="wg-item"><dt>{rich(w["text"])}</dt>{d}{h}</div>')
+        blocks = []
+        for el in order:
+            eh = f'<h4 class="wg-el">{e(el)}</h4>' if el else ""
+            blocks.append(f'<div class="wg-group">{eh}<dl class="wg-list">{"".join(groups[el])}</dl></div>')
+        parts.append(f'<h3 class="grp">Words</h3><div class="wg-groups">{"".join(blocks)}</div>')
     if goals:
         rows = []
         for g in goals:
             d = f'<span class="wg-detail">{rich(g["detail"])}</span>' if g.get("detail") else ""
             rows.append(f'<li class="wg-item wg-goal"><span class="wg-t">{rich(g["text"])}</span>{d}</li>')
-        cols.append(f'<div class="wg-col"><h3 class="grp">Goals</h3><ul class="wg-list">{"".join(rows)}</ul></div>')
+        parts.append(f'<h3 class="grp">Goals</h3><ul class="wg-list wg-goals">{"".join(rows)}</ul>')
     b = f'<p class="brief">{rich(brief)}</p>' if brief else ""
-    return section("wall", label, "target", title, f'{b}<div class="wg">{"".join(cols)}</div>')
+    return section("wall", label, "target", title, f'{b}<div class="wg">{"".join(parts)}</div>')
 
 
 def card_grid(cards, *, base):
