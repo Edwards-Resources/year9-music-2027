@@ -9,7 +9,7 @@
   "name": "AT2: Blues to Jazz",
   "type": "Composition and performance",
   "issued": "Week 1",
-  "due": "Part A Week 7, Part B Weeks 9 to 10",
+  "due": "Part A Week 5, Part B Week 7",
   "weighting": "25%",
   "marks": 20,
   "outcomes": [
@@ -26,7 +26,7 @@
    "deck": "Every blues in this unit is built on this frame. It's written in numbers, so it moves to whatever key you compose in.",
    "rules": [
     "There are twelve bars in three systems of four. Bar 1 is home (I), bar 5 moves away (IV) and bar 9 pulls back (V).",
-    "The numbers stay the same when the key changes. You checked that in three keys in Lesson 4.",
+    "The numbers stay the same when the key changes. You checked that in a second key in Lesson 4.",
     "F is the key we all share, and it's written in small type under each numeral. Your own piece can be in any key that suits the players in your band."
    ]
   },
@@ -49,7 +49,7 @@
    "rules": [
     "The ride swings, so play it long-short, long-short, twice a bar. Don't play four even quarter notes.",
     "Hi-hat and snare land together on beats 2 and 4. That's the backbeat. It always stays on 2 and 4.",
-    "Play the pattern from the notation once, then close the book and play it from memory. We start doing this in Lesson 15."
+    "Play the pattern from the notation once, then close the book and play it from memory. We start doing this in Lesson 8."
    ]
   },
   {
@@ -61,7 +61,7 @@
     "Root on the change. The first note after a chord changes is always that chord's root. Play it where your hand can already reach it.",
     "Approach by step or by semitone. The note right before a change leads into the next root from a step or a semitone away. Don't leap to it.",
     "Everything between the root and the approach note is up to you. It could be a scale step, a chord tone or a passing note.",
-    "Everybody in the band can play a walking line, at pitch or in octaves. Everyone does Lesson 12, whatever they play."
+    "Everybody in the band can play a walking line, at pitch or in octaves. Everyone does Lesson 8, whatever they play."
    ]
   }
  ],
@@ -84,7 +84,7 @@
    "steps": [
     "Assessment Task 2 issued, both parts published together so students know from the first lesson that the piece they write is the piece they will play.",
     "The blueprint handed over with the notification: the progression, the piano voicings, the drum pattern and the walking bass rules.",
-    "The process log restarted for this task, with checkpoints set for Weeks 3, 6 and 8."
+    "The process log restarted for this task, with checkpoints set for Weeks 3, 4 and 6."
    ],
    "resources": [
     "AT2 notification and criteria.",
@@ -106,7 +106,7 @@
      },
      {
       "kind": "On your own",
-      "text": "Start your process log for this task with one line on what you want your piece to sound like. The checkpoints are in Weeks 3, 6 and 8."
+      "text": "Start your process log for this task with one line on what you want your piece to sound like. The checkpoints are in Weeks 3, 4 and 6."
      }
     ],
     "criteria": [
@@ -342,7 +342,7 @@
   {
    "number": 4,
    "week": 2,
-   "title": "Roman numerals I, IV and V",
+   "title": "Roman numerals and the blues scale",
    "contentCode": "L10",
    "contentPoint": "How genre and style are characterised",
    "assessmentEvent": false,
@@ -350,41 +350,43 @@
     "MU5-LIS-01",
     "MU5-LIS-02"
    ],
-   "intention": "We are learning to name chords by their function in the key.",
+   "intention": "We are learning chord functions and the blues scale.",
    "criteria": [
-    "I can label a progression with Roman numerals and transpose it."
+    "I can label the blues I, IV and V and play the blues scale."
    ],
    "steps": [
-    "Roman numerals attached to chords the class already plays, then to the blues form.",
-    "Why numerals rather than letters: the form transposed to two more keys in the same lesson.",
-    "Written work: label the chords in three supplied progressions."
+    "Roman numerals I, IV and V on chords the class already plays, then the form moved to a second key.",
+    "The blues scale played in one key across the room, blue notes found and leaned on.",
+    "Call and response on the scale. From here every lesson opens with two minutes of improvising."
    ],
    "resources": [
     "Numeral chart.",
-    "flat.io worksheets.",
-    "Keyboards."
+    "Scale sheets.",
+    "Backing track."
    ],
-   "enduring": "Naming a chord by its function is what lets a form move between keys.",
+   "enduring": "Naming a chord by its function lets a form move between keys.",
    "body": {
-    "lead": "We are learning to name chords by what they do in the key.",
-    "bring": "Headphones",
+    "lead": "We are learning what the blues chords do in the key, and the scale we improvise with.",
+    "repertoire": "Jazz",
+    "bring": "Your instrument",
+    "plot": "band",
     "clauses": [
      {
       "kind": "In the room",
-      "text": "We put Roman numerals on chords you already play, then on the blues form. I is home, IV moves away and V pulls back."
+      "text": "We put Roman numerals on chords you already play, then on the blues form. I is home, IV moves away and V pulls back. Then we move the form into a second key, and the numbers stay the same."
      },
      {
       "kind": "In the room",
-      "text": "Why use numerals instead of letters? We move the same form into two more keys this lesson, and the numbers stay the same."
+      "text": "You learn the blues scale in one key on whatever instrument you're on today. Find the blue notes, then lean on them or bend them. You'll hear the sound before anyone explains it."
      },
      {
-      "kind": "On your own",
-      "text": "Label the chords in the three progressions I give you, then play one of them in a key you choose."
+      "kind": "With the band",
+      "text": "We do call and response using only the scale. I play, you answer, and the backing keeps going. From today every lesson opens with two minutes of improvising like this."
      }
     ],
     "criteria": [
-     "I can label a progression with Roman numerals.",
-     "I can play the same progression in a new key."
+     "I can label the chords of the blues I, IV and V.",
+     "I can play the blues scale in one key."
     ],
     "patched": [
      {
@@ -393,16 +395,19 @@
      },
      {
       "n": "R2",
-      "text": "flat.io worksheets"
+      "text": "Scale sheets, one per instrument"
      },
      {
       "n": "R3",
-      "text": "Keyboards"
+      "text": "Backing track"
      }
     ],
     "explain": {
-     "title": "Why the numbers work in any key",
+     "title": "Numbers for the chords, degrees for the scale",
      "body": [
+      {
+       "h": "Why the numbers work in any key"
+      },
       {
        "p": "You already know that a Roman numeral names what a chord does in the key. Chord I is home, whatever key you're in. The blues uses three of those numbers, I, IV and V."
       },
@@ -418,72 +423,10 @@
       },
       {
        "p": "Labelling a progression means writing each chord's number instead of its letter. Playing the same progression in a new key shows you understand how the chords relate, and haven't just learnt the shape under your fingers in one key."
-      }
-     ]
-    }
-   }
-  },
-  {
-   "number": 5,
-   "week": 2,
-   "title": "The blues scale in the hands",
-   "contentCode": "P15",
-   "contentPoint": "Conventions of a period, genre or style",
-   "assessmentEvent": false,
-   "outcomes": [
-    "MU5-PER-01",
-    "MU5-PER-02"
-   ],
-   "intention": "We are learning to play the blues scale and hear its blue notes.",
-   "criteria": [
-    "I can play the blues scale in one key and find the blue notes in it."
-   ],
-   "steps": [
-    "The blues scale learned by playing it in one key across the room's instruments, then heard in the repertoire.",
-    "Blue notes located and bent or leaned on, so the sound is experienced before it is defined.",
-    "Call and response using only the scale, teacher to class."
-   ],
-   "resources": [
-    "Scale sheets per instrument.",
-    "Backing track."
-   ],
-   "enduring": "The scale is a sound before it is a set of notes.",
-   "body": {
-    "lead": "We are learning to play the blues scale and hear the notes that make it sound like the blues.",
-    "repertoire": "Jazz",
-    "bring": "Your instrument",
-    "plot": "band",
-    "clauses": [
-     {
-      "kind": "In the room",
-      "text": "You learn the scale by playing it in one key on whatever instrument you're on today."
-     },
-     {
-      "kind": "In the room",
-      "text": "Find the blue notes and then lean on them or bend them. You'll hear the sound before anyone explains it."
-     },
-     {
-      "kind": "With the band",
-      "text": "We do call and response using only the scale. I play, you answer, and the backing keeps going."
-     }
-    ],
-    "criteria": [
-     "I can play the blues scale in one key.",
-     "I can find the blue notes in it and make them sound blue."
-    ],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "Scale sheets, one per instrument"
-     },
-     {
-      "n": "R2",
-      "text": "Backing track"
-     }
-    ],
-    "explain": {
-     "title": "The blues scale, by degree",
-     "body": [
+      },
+      {
+       "h": "The blues scale, by degree"
+      },
       {
        "p": "The blues scale is the minor pentatonic with one extra note added. Its six degrees are **1, b3, 4, #4, 5, b7**. You can use all six over all three chords of the form, so you don't need to change scale when the harmony moves to IV or V."
       },
@@ -505,9 +448,9 @@
    }
   },
   {
-   "number": 6,
+   "number": 5,
    "week": 2,
-   "title": "Aural routine: swing, syncopation and backbeat",
+   "title": "Swing, and riffs transcribed by ear",
    "contentCode": "L10",
    "contentPoint": "How genre and style are characterised",
    "assessmentEvent": false,
@@ -515,22 +458,23 @@
     "MU5-LIS-01",
     "MU5-LIS-02"
    ],
-   "intention": "We are learning to hear and name the rhythmic features of this style.",
+   "intention": "We are learning to hear this style's features and write down what we hear.",
    "criteria": [
-    "I can tell a swung excerpt from a straight one and say what makes it swing."
+    "I can tell swung from straight and transcribe a two-bar riff."
    ],
    "steps": [
-    "Aural routine continues from Term 1 with this term's content: straight against swung quavers, identified by ear.",
-    "Syncopation and backbeat named in short excerpts and clapped back.",
-    "Written into the flat.io aural notebook."
+    "Straight and swung quavers told apart by ear; syncopation and backbeat clapped back.",
+    "Riffs transcribed by ear into flat.io: first note, shape, then rhythm.",
+    "Both kept in the flat.io aural notebook."
    ],
    "resources": [
     "flat.io aural notebook.",
-    "Paired excerpts, straight and swung."
+    "Paired excerpts.",
+    "Slowed-down audio."
    ],
-   "enduring": "The features that define a style can be heard, named and reproduced.",
+   "enduring": "Transcription is listening made permanent.",
    "body": {
-    "lead": "We are learning to hear and name the rhythmic features of this style.",
+    "lead": "We are learning to hear the rhythmic features of this style and write down what we hear.",
     "repertoire": "Jazz",
     "bring": "Headphones",
     "clauses": [
@@ -543,14 +487,17 @@
       "text": "To test for syncopation, clap on beats 1 and 3 while the melody plays and count how many melody notes start with your clap. If most do, the melody sits on the beat. If very few do, it's syncopated. Then find the backbeat by clapping 2 and 4 with the snare, and clap each excerpt back."
      },
      {
+      "kind": "In the room",
+      "text": "Then we take short riffs straight from the recording. Do it in the same order every time. Find the first note, find the shape, then fix the rhythm."
+     },
+     {
       "kind": "In flat.io",
-      "text": "Write each excerpt into your aural notebook, with the test you used and what you heard."
+      "text": "Write each excerpt into your aural notebook with the test you used. Transcribe one two-bar riff accurately enough that somebody else can play it off your screen."
      }
     ],
     "criteria": [
-     "I can tell a swung excerpt from a straight one.",
-     "I can say what makes it swing.",
-     "I can test a melody for syncopation by clapping on 1 and 3."
+     "I can tell a swung excerpt from a straight one, and say what makes it swing.",
+     "I can transcribe a two-bar riff by ear."
     ],
     "patched": [
      {
@@ -560,6 +507,10 @@
      {
       "n": "R2",
       "text": "Paired excerpts, straight and swung"
+     },
+     {
+      "n": "R3",
+      "text": "Slowed-down audio"
      }
     ],
     "explain": {
@@ -583,77 +534,9 @@
    }
   },
   {
-   "number": 7,
-   "week": 3,
-   "title": "Riffs and bass lines transcribed by ear",
-   "contentCode": "L5",
-   "contentPoint": "Transcribing using relevant notations",
-   "assessmentEvent": false,
-   "outcomes": [
-    "MU5-LIS-01",
-    "MU5-LIS-02"
-   ],
-   "intention": "We are learning to write down what we hear using the right notation.",
-   "criteria": [
-    "I can transcribe a two-bar riff accurately enough for someone to play it."
-   ],
-   "steps": [
-    "Short riffs and bass lines transcribed by ear straight into flat.io, in the notation the style actually uses.",
-    "Transcription method taught: find the first note, find the shape, then fix the rhythm.",
-    "Checkpoint 1 of the process log."
-   ],
-   "resources": [
-    "flat.io.",
-    "Slowed-down audio.",
-    "Transcription sheets."
-   ],
-   "enduring": "Transcription is listening made permanent.",
-   "body": {
-    "lead": "We are learning to write down what we hear in the notation the style uses.",
-    "repertoire": "Jazz",
-    "bring": "Headphones",
-    "clauses": [
-     {
-      "kind": "In the room",
-      "text": "We take short riffs and bass lines straight from the recording into flat.io, written the way these players would write them."
-     },
-     {
-      "kind": "In the room",
-      "text": "Do it in the same order every time. Find the first note, find the shape, then fix the rhythm."
-     },
-     {
-      "kind": "In flat.io",
-      "text": "Transcribe a two-bar riff accurately enough that somebody else can play it off your screen. Checkpoint 1 of the process log is due at the end of the lesson."
-     }
-    ],
-    "criteria": [
-     "I can transcribe a two-bar riff by ear.",
-     "I can write it accurately enough for someone else to play it."
-    ],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "flat.io"
-     },
-     {
-      "n": "R2",
-      "text": "Slowed-down audio"
-     },
-     {
-      "n": "R3",
-      "text": "Transcription sheets"
-     },
-     {
-      "n": "R4",
-      "text": "Process log"
-     }
-    ]
-   }
-  },
-  {
-   "number": 8,
-   "week": 3,
-   "title": "The blues' West African roots",
+   "number": 6,
+   "week": 2,
+   "title": "The blues' West African roots, and what it carried",
    "contentCode": "L12",
    "contentPoint": "Music influencing and challenging ideas",
    "assessmentEvent": false,
@@ -661,22 +544,23 @@
     "MU5-LIS-01",
     "MU5-LIS-02"
    ],
-   "intention": "We are learning where the blues came from and what it carried with it.",
+   "intention": "We are learning where the blues came from and what it changed.",
    "criteria": [
-    "I can describe two features of the blues and trace each to its source."
+    "I can trace two features of the blues to their source and name one effect it had."
    ],
    "steps": [
-    "Where this music came from: call and response, blue notes and the relationship between work song, spiritual and the blues.",
-    "West African musical practice studied in its own right, from the repertoire register, not only as a source.",
-    "This carries the global music culture repertoire area for Year 9."
+    "Where the blues came from: call and response, blue notes, work song and spiritual, with West African practice studied in its own right.",
+    "How the music changed ideas far from where it started, through one example from the register.",
+    "Two dot points on context. This carries the global music culture area."
    ],
    "resources": [
-    "Listening set from the repertoire register.",
-    "Timeline handout."
+    "Listening set from the register.",
+    "Timeline.",
+    "ALARM matrix."
    ],
    "enduring": "Music carries the history of the people who made it.",
    "body": {
-    "lead": "We are learning where the blues came from and what it carried with it.",
+    "lead": "We are learning where the blues came from and what it changed.",
     "repertoire": "Global music culture",
     "bring": "Headphones",
     "clauses": [
@@ -686,16 +570,16 @@
      },
      {
       "kind": "In the room",
-      "text": "We study West African musical practice in its own right, as well as a source for what came later."
+      "text": "We study West African musical practice in its own right, as well as a source for what came later. Then we look at how far this music travelled from where it started, and what changed because of it. Knowing who was singing the work song, and where, changes what you hear in it."
      },
      {
       "kind": "On your own",
-      "text": "Choose two features of the blues and trace each one back. Write one sentence for each that names the feature and says where it came from."
+      "text": "Write two dot points on context. Each one names a feature or a work, says where it came from or what it did, and gives your evidence."
      }
     ],
     "criteria": [
-     "I can describe two features of the blues.",
-     "I can trace each one to where it came from."
+     "I can trace two features of the blues to where they came from.",
+     "I can name one effect the music had on the people who heard it."
     ],
     "listen": [
      {
@@ -719,6 +603,10 @@
      {
       "n": "R2",
       "text": "Timeline handout"
+     },
+     {
+      "n": "R3",
+      "text": "ALARM matrix"
      }
     ],
     "explain": {
@@ -742,87 +630,9 @@
    }
   },
   {
-   "number": 9,
+   "number": 7,
    "week": 3,
-   "title": "Music that carried a people's story",
-   "contentCode": "L12",
-   "contentPoint": "Music influencing and challenging ideas",
-   "assessmentEvent": false,
-   "outcomes": [
-    "MU5-LIS-01",
-    "MU5-LIS-02"
-   ],
-   "intention": "We are learning how music can influence and challenge ideas.",
-   "criteria": [
-    "I can explain how a piece of music affected the people who heard it."
-   ],
-   "steps": [
-    "How this music influenced and challenged ideas well beyond where it started, at local, national and international levels.",
-    "One recorded example examined for what it was for, who it was for, and what changed because of it.",
-    "Written response: two well-formed dot points on context."
-   ],
-   "resources": [
-    "Listening set.",
-    "ALARM matrix.",
-    "Context word bank."
-   ],
-   "enduring": "Music does work in the world, not only in the room.",
-   "body": {
-    "lead": "We are learning how music can influence and challenge the ideas people hold.",
-    "repertoire": "Global music culture",
-    "bring": "Headphones",
-    "clauses": [
-     {
-      "kind": "In the room",
-      "text": "We look at how this music travelled a long way from where it started, and what it did locally, nationally and internationally."
-     },
-     {
-      "kind": "In the room",
-      "text": "We look closely at one recording. What was it for, who was it for, and what changed because of it? Knowing who was singing the work song, and where, changes what you hear in it."
-     },
-     {
-      "kind": "On your own",
-      "text": "Write two dot points on context. Each one names the work, says what it did and gives your evidence."
-     }
-    ],
-    "criteria": [
-     "I can explain how a piece of music affected the people who heard it.",
-     "I can back the claim with evidence from the music or its history."
-    ],
-    "listen": [
-     {
-      "title": "Rosie",
-      "artist": "Alan Lomax field recording",
-      "meta": "Work song",
-      "embed": "Tab5CQOPcBk"
-     },
-     {
-      "title": "Wade in the Water",
-      "artist": "Fisk Jubilee Singers",
-      "meta": "Spiritual",
-      "embed": "M3tKJ8gSKSk"
-     }
-    ],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "Listening set, work song and spiritual"
-     },
-     {
-      "n": "R2",
-      "text": "ALARM matrix"
-     },
-     {
-      "n": "R3",
-      "text": "Context word bank"
-     }
-    ]
-   }
-  },
-  {
-   "number": 10,
-   "week": 4,
-   "title": "Improvising over the form: first choruses",
+   "title": "Improvising every lesson: first choruses",
    "contentCode": "P8",
    "contentPoint": "Improvising to develop ideas",
    "assessmentEvent": false,
@@ -837,11 +647,12 @@
    "steps": [
     "Everyone improvises. One chorus each over the backing, using the blues scale and nothing else.",
     "The rule taught first: play fewer notes and leave space, because the form is doing half the work.",
-    "Recorded, so students hear their own first attempt."
+    "Recorded, so students hear their own first attempt. Checkpoint 1 of the process log."
    ],
    "resources": [
     "Backing tracks at two tempos.",
-    "Recording device."
+    "Recording device.",
+    "Process log."
    ],
    "enduring": "Improvising is composing at speed inside rules everyone knows.",
    "body": {
@@ -852,7 +663,7 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Everybody improvises one chorus over the backing, using only the blues scale."
+      "text": "Everybody improvises one chorus over the backing, using only the blues scale. From now on you do this at the start of every lesson."
      },
      {
       "kind": "In the room",
@@ -860,7 +671,7 @@
      },
      {
       "kind": "With the band",
-      "text": "I record your chorus so you can listen back to your first attempt instead of trying to remember it."
+      "text": "I record your chorus so you can listen back to your first attempt instead of trying to remember it. Write what you heard in your process log. That's checkpoint 1."
      }
     ],
     "criteria": [
@@ -875,102 +686,42 @@
      {
       "n": "R2",
       "text": "Recording device"
-     }
-    ]
-   }
-  },
-  {
-   "number": 11,
-   "week": 4,
-   "title": "Head, solos, head",
-   "contentCode": "P22",
-   "contentPoint": "Manipulating elements when improvising and performing",
-   "assessmentEvent": false,
-   "outcomes": [
-    "MU5-PER-01",
-    "MU5-PER-02"
-   ],
-   "intention": "We are learning to manipulate the elements while improvising.",
-   "criteria": [
-    "I can change one element deliberately during my solo and name it afterwards."
-   ],
-   "steps": [
-    "The structure of a jazz performance: head, solos, head, and who signals each change.",
-    "The class plays the whole structure with three soloists, then swaps.",
-    "Elements manipulated deliberately in the solo: dynamics and register chosen in advance."
-   ],
-   "resources": [
-    "Backing tracks.",
-    "Head chart.",
-    "Running order."
-   ],
-   "enduring": "A solo is shaped, not simply filled.",
-   "body": {
-    "lead": "We are learning to give a solo a shape.",
-    "repertoire": "Jazz",
-    "bring": "Your instrument",
-    "plot": "band",
-    "clauses": [
-     {
-      "kind": "In the room",
-      "text": "A jazz performance goes head, solos, head. We look at how that's built and who signals each change."
-     },
-     {
-      "kind": "With the band",
-      "text": "We play the whole structure with three soloists, then swap so everybody has a turn at both jobs."
-     },
-     {
-      "kind": "On your own",
-      "text": "Before you play, choose one element to change in your solo (dynamics or register). Name it afterwards."
-     }
-    ],
-    "criteria": [
-     "I can play my part in the head, solos, head structure.",
-     "I can change one element on purpose in my solo and name it."
-    ],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "Backing tracks"
-     },
-     {
-      "n": "R2",
-      "text": "Head chart"
      },
      {
       "n": "R3",
-      "text": "Running order"
+      "text": "Process log"
      }
     ]
    }
   },
   {
-   "number": 12,
-   "week": 4,
-   "title": "Walking bass: root on the change",
-   "contentCode": "P22",
-   "contentPoint": "Manipulating elements when improvising and performing",
+   "number": 8,
+   "week": 3,
+   "title": "Walking bass and jazz drum notation",
+   "contentCode": "C4",
+   "contentPoint": "Sound sources and digital technologies",
    "assessmentEvent": false,
    "outcomes": [
-    "MU5-PER-01",
-    "MU5-PER-02"
+    "MU5-COM-01",
+    "MU5-COM-02"
    ],
-   "intention": "We are learning how a walking bass line is built.",
+   "intention": "We are learning how a walking bass and a jazz drum part are built.",
    "criteria": [
-    "I can build a walking bass line that lands on the root at every change."
+    "I can build a walking bass and notate the supplied drum pattern."
    ],
    "steps": [
-    "The walking bass rules supplied and applied: root on the change, approach the next chord by step or semitone.",
-    "Everyone plays a walking bass line on their own instrument, at pitch or in octaves.",
-    "The rules written into the process log for use in Part A."
+    "Walking bass rules applied on each student's instrument: root on the change, approach the next chord by step or semitone.",
+    "Jazz drum notation out of Year 8's beat grids: ride pattern and hi-hat on two and four, entered on the flat.io drum staff.",
+    "Both written into the process log for Part A."
    ],
    "resources": [
-    "Walking bass rule card.",
-    "Bass, keys and low register instruments."
+    "Bass rule card.",
+    "flat.io drum staff.",
+    "Kit and practice pads."
    ],
    "enduring": "A simple rule, applied consistently, produces a line that works.",
    "body": {
-    "lead": "We are learning how a walking bass line is built.",
+    "lead": "We are learning how a walking bass and a jazz drum part are built.",
     "repertoire": "Jazz",
     "bring": "Instrument and log",
     "plot": "band",
@@ -984,13 +735,17 @@
       "text": "Everybody plays a walking line on their own instrument, at pitch or in octaves. Everyone needs to understand it, whatever they play."
      },
      {
-      "kind": "On your own",
-      "text": "Write the rules into your process log. You'll need them again in Part A, and that's where you'll look for them."
+      "kind": "In the room",
+      "text": "Then we turn the beat grids you used in Year 8 into proper drum notation. We write the ride pattern, the backbeat and the hi-hat on two and four."
+     },
+     {
+      "kind": "In flat.io",
+      "text": "Enter the supplied pattern on a drum staff. Then write the walking bass rules and the pattern into your process log. You'll need both in Part A, and that's where you'll look for them."
      }
     ],
     "criteria": [
-     "I can build a walking bass line over the form.",
-     "I can land on the root at every change."
+     "I can build a walking bass line that lands on the root at every change.",
+     "I can notate the supplied jazz drum pattern on a drum staff."
     ],
     "patched": [
      {
@@ -999,43 +754,47 @@
      },
      {
       "n": "R2",
-      "text": "Bass, keys and low instruments"
+      "text": "flat.io drum staff"
      },
      {
       "n": "R3",
+      "text": "Kit and practice pads"
+     },
+     {
+      "n": "R4",
       "text": "Process log"
      }
     ]
    }
   },
   {
-   "number": 13,
-   "week": 5,
-   "title": "Comping, and the voicings supplied",
-   "contentCode": "P22",
-   "contentPoint": "Manipulating elements when improvising and performing",
+   "number": 9,
+   "week": 3,
+   "title": "Comping, and recreating two supplied heads",
+   "contentCode": "C20",
+   "contentPoint": "Manipulating elements to create musical ideas",
    "assessmentEvent": false,
    "outcomes": [
-    "MU5-PER-01",
-    "MU5-PER-02"
+    "MU5-COM-01",
+    "MU5-COM-02"
    ],
-   "intention": "We are learning to accompany a soloist rather than to play under them.",
+   "intention": "We are learning how a blues head and its accompaniment are built before we write one.",
    "criteria": [
-    "I can comp behind a soloist without covering them."
+    "I can comp the supplied voicings and reproduce a supplied head accurately."
    ],
    "steps": [
-    "The supplied piano and guitar voicings taught and played, with the rhythmic placement that makes them comping rather than strumming.",
-    "Comping behind a soloist: listening for space and staying out of the melody's register.",
-    "Elements manipulated while accompanying: dynamics, texture and density."
+    "The supplied piano and guitar voicings played as comping, not strumming.",
+    "Two supplied blues heads recreated note for note in flat.io, before any original writing.",
+    "What each head does with range, rhythm and repetition, annotated with what students intend to borrow."
    ],
    "resources": [
     "Voicing sheets.",
-    "Keys and guitars.",
-    "Backing tracks."
+    "flat.io files of the two heads.",
+    "Annotation sheet."
    ],
-   "enduring": "Accompaniment is a set of decisions made in real time.",
+   "enduring": "Copying a model accurately is how the model becomes usable.",
    "body": {
-    "lead": "We are learning to accompany a soloist and leave them room.",
+    "lead": "We are learning how a blues head and its accompaniment are built, before we write one.",
     "repertoire": "Jazz",
     "bring": "Your instrument",
     "plot": "band",
@@ -1049,265 +808,17 @@
       "text": "When you comp behind a soloist, listen for the gaps and stay out of the register the melody is in."
      },
      {
-      "kind": "On your own",
-      "text": "Change one thing on purpose while you accompany. It could be dynamics, texture or how much you're playing."
-     }
-    ],
-    "criteria": [
-     "I can play the supplied voicings.",
-     "I can comp behind a soloist without covering them."
-    ],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "Voicing sheets"
-     },
-     {
-      "n": "R2",
-      "text": "Keys and guitars"
-     },
-     {
-      "n": "R3",
-      "text": "Backing tracks"
-     }
-    ]
-   }
-  },
-  {
-   "number": 14,
-   "week": 5,
-   "title": "Trading fours",
-   "contentCode": "P8",
-   "contentPoint": "Improvising to develop ideas",
-   "assessmentEvent": false,
-   "outcomes": [
-    "MU5-PER-01",
-    "MU5-PER-02"
-   ],
-   "intention": "We are learning to improvise responsively rather than in turn.",
-   "criteria": [
-    "I can answer another player's four bars with something related to them."
-   ],
-   "steps": [
-    "Four-bar phrases traded between players, then between a player and the drums.",
-    "Listening as the condition of the exercise: the answer has to respond to the question.",
-    "Recorded and played back, with two dot points on what was answered."
-   ],
-   "resources": [
-    "Backing tracks.",
-    "Recording device.",
-    "Trading order."
-   ],
-   "enduring": "Improvisation is a conversation when the players are listening.",
-   "body": {
-    "lead": "We are learning to improvise in response to another player.",
-    "repertoire": "Jazz",
-    "bring": "Your instrument",
-    "plot": "band",
-    "clauses": [
-     {
-      "kind": "In the room",
-      "text": "Players trade four-bar phrases with each other, then with the drums."
-     },
-     {
-      "kind": "With the band",
-      "text": "You have to listen for this to work. Your four bars have to answer the four bars before them."
-     },
-     {
-      "kind": "On your own",
-      "text": "Listen to the playback and write two dot points. One says what you were asked and the other says what you answered with."
-     }
-    ],
-    "criteria": [
-     "I can answer another player's four bars with something related to them.",
-     "I can say afterwards what the relationship was."
-    ],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "Backing tracks"
-     },
-     {
-      "n": "R2",
-      "text": "Recording device"
-     },
-     {
-      "n": "R3",
-      "text": "Trading order"
-     }
-    ]
-   }
-  },
-  {
-   "number": 15,
-   "week": 5,
-   "title": "Jazz drum notation",
-   "contentCode": "L5",
-   "contentPoint": "Transcribing using relevant notations",
-   "assessmentEvent": false,
-   "outcomes": [
-    "MU5-LIS-01",
-    "MU5-LIS-02"
-   ],
-   "intention": "We are learning to read and write drum notation on a staff.",
-   "criteria": [
-    "I can read the supplied jazz drum pattern and notate it correctly."
-   ],
-   "steps": [
-    "Jazz drum notation formalised out of Year 8's beat grids: the ride pattern, the backbeat, the hi-hat on two and four.",
-    "The supplied drum pattern read from notation and played, then written out from memory.",
-    "Notation entered into flat.io using the drum staff."
-   ],
-   "resources": [
-    "flat.io drum staff.",
-    "Kit and practice pads.",
-    "Pattern sheet."
-   ],
-   "enduring": "A grid and a staff say the same thing, and the staff travels further.",
-   "body": {
-    "lead": "We are learning to read and write drum parts on a staff.",
-    "repertoire": "Jazz",
-    "bring": "Headphones",
-    "clauses": [
-     {
-      "kind": "In the room",
-      "text": "We turn the beat grids you used in Year 8 into proper drum notation. We write the ride pattern, the backbeat and the hi-hat on two and four."
-     },
-     {
-      "kind": "In the room",
-      "text": "Read the supplied pattern off the notation and play it, then write it out again from memory."
-     },
-     {
-      "kind": "In flat.io",
-      "text": "Enter the pattern on a drum staff. A grid and a staff say the same thing, but the staff is the one other musicians can read."
-     }
-    ],
-    "criteria": [
-     "I can read the supplied jazz drum pattern.",
-     "I can notate it correctly on a drum staff."
-    ],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "flat.io drum staff"
-     },
-     {
-      "n": "R2",
-      "text": "Kit and practice pads"
-     },
-     {
-      "n": "R3",
-      "text": "Pattern sheet"
-     }
-    ]
-   }
-  },
-  {
-   "number": 16,
-   "week": 6,
-   "title": "Taking a risk in a solo",
-   "contentCode": "P16",
-   "contentPoint": "Creative risk and audience response",
-   "assessmentEvent": false,
-   "outcomes": [
-    "MU5-PER-01",
-    "MU5-PER-02"
-   ],
-   "intention": "We are learning to take creative risks and strengthen musical intent.",
-   "criteria": [
-    "I can take a deliberate risk in a solo and carry it through."
-   ],
-   "steps": [
-    "Creative risk in improvisation: what happens when a player leaves the scale, and how they get back.",
-    "Each student takes one deliberate risk in a chorus, and the class names what it did to the audience.",
-    "Discussion: a wrong note held with confidence and a wrong note flinched at are different events."
-   ],
-   "resources": [
-    "Backing tracks.",
-    "Recording device."
-   ],
-   "enduring": "Risk taken deliberately is part of performing, not a failure of accuracy.",
-   "body": {
-    "lead": "We are learning to take a deliberate risk in a solo and carry it through.",
-    "repertoire": "Jazz",
-    "bring": "Your instrument",
-    "plot": "band",
-    "clauses": [
-     {
-      "kind": "In the room",
-      "text": "We look at what happens when a player leaves the scale, and how they get back."
-     },
-     {
-      "kind": "With the band",
-      "text": "Take one deliberate risk in your chorus. Then the class says how it sounded to them as listeners."
-     },
-     {
-      "kind": "In the room",
-      "text": "A wrong note you hold with confidence sounds different from one you flinch at. That's what we'll talk about."
-     }
-    ],
-    "criteria": [
-     "I can take a deliberate risk in a solo.",
-     "I can carry it through instead of stopping."
-    ],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "Backing tracks"
-     },
-     {
-      "n": "R2",
-      "text": "Recording device"
-     }
-    ]
-   }
-  },
-  {
-   "number": 17,
-   "week": 6,
-   "title": "Recreating two supplied melodies",
-   "contentCode": "C20",
-   "contentPoint": "Manipulating elements to create musical ideas",
-   "assessmentEvent": false,
-   "outcomes": [
-    "MU5-COM-01",
-    "MU5-COM-02"
-   ],
-   "intention": "We are learning how a blues head is built before we write one.",
-   "criteria": [
-    "I can reproduce a supplied head accurately and describe how it is made."
-   ],
-   "steps": [
-    "Two supplied blues heads recreated note for note in flat.io, before any original writing.",
-    "What each head does with the elements: range, rhythm, repetition and where it leaves space for the response.",
-    "Students annotate both with what they intend to borrow."
-   ],
-   "resources": [
-    "flat.io files of the two heads.",
-    "Annotation sheet."
-   ],
-   "enduring": "Copying a model accurately is how the model becomes usable.",
-   "body": {
-    "lead": "We are learning how a blues head is built, before we write one.",
-    "repertoire": "Jazz",
-    "bring": "Headphones",
-    "clauses": [
-     {
       "kind": "In flat.io",
       "text": "Recreate the two supplied heads note for note. We're not writing anything original today."
      },
      {
-      "kind": "In the room",
-      "text": "Look at what each head does with the elements. Check its range, its rhythm, what it repeats and where it leaves space for the answer."
-     },
-     {
       "kind": "On your own",
-      "text": "Annotate both files with what you intend to borrow when you write your own."
+      "text": "Look at what each head does with its range, its rhythm, what it repeats and where it leaves space. Annotate both files with what you intend to borrow when you write your own."
      }
     ],
     "criteria": [
-     "I can reproduce a supplied head accurately.",
-     "I can describe how it is made."
+     "I can comp the supplied voicings behind a soloist without covering them.",
+     "I can reproduce a supplied head accurately."
     ],
     "listen": [
      {
@@ -1326,96 +837,22 @@
     "patched": [
      {
       "n": "R1",
-      "text": "flat.io files of the two heads"
+      "text": "Voicing sheets"
      },
      {
       "n": "R2",
+      "text": "flat.io files of the two heads"
+     },
+     {
+      "n": "R3",
       "text": "Annotation sheet"
      }
     ]
    }
   },
   {
-   "number": 18,
-   "week": 6,
-   "title": "The class band plays a standard",
-   "contentCode": "P16",
-   "contentPoint": "Creative risk and audience response",
-   "assessmentEvent": false,
-   "outcomes": [
-    "MU5-PER-01",
-    "MU5-PER-02"
-   ],
-   "intention": "We are learning to perform a complete piece with intent.",
-   "criteria": [
-    "I can play a full performance with the band and say what we set out to communicate."
-   ],
-   "steps": [
-    "The class band plays one jazz standard from the register end to end, with solos.",
-    "Performance intent named before playing: what should this audience feel by bar 24?",
-    "Checkpoint 2 of the process log."
-   ],
-   "resources": [
-    "Charts.",
-    "Room kit.",
-    "Recording device.",
-    "Process log."
-   ],
-   "enduring": "A performance is aimed at somebody.",
-   "body": {
-    "lead": "We are learning to perform a whole piece with an intention behind it.",
-    "repertoire": "Jazz",
-    "bring": "Instrument and log",
-    "plot": "band",
-    "clauses": [
-     {
-      "kind": "With the band",
-      "text": "The class band plays one standard from start to finish, with solos. Play it together as a band instead of as a set of separate parts."
-     },
-     {
-      "kind": "In the room",
-      "text": "Name the intent before you play. What should this audience feel by bar 24?"
-     },
-     {
-      "kind": "On your own",
-      "text": "Checkpoint 2 of the process log. Write what the band did well and what your own part still needs."
-     }
-    ],
-    "criteria": [
-     "I can play a full performance with the band.",
-     "I can say what we set out to communicate."
-    ],
-    "listen": [
-     {
-      "title": "C Jam Blues",
-      "artist": "Duke Ellington",
-      "meta": "The standard",
-      "embed": "dLrC-BZiFuA"
-     }
-    ],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "Charts"
-     },
-     {
-      "n": "R2",
-      "text": "Room kit"
-     },
-     {
-      "n": "R3",
-      "text": "Recording device"
-     },
-     {
-      "n": "R4",
-      "text": "Process log"
-     }
-    ]
-   }
-  },
-  {
-   "number": 19,
-   "week": 7,
+   "number": 10,
+   "week": 4,
    "title": "Composing the 16-bar blues: melody first",
    "contentCode": "C4",
    "contentPoint": "Sound sources and digital technologies",
@@ -1495,8 +932,8 @@
    }
   },
   {
-   "number": 20,
-   "week": 7,
+   "number": 11,
+   "week": 4,
    "title": "Writing the bass and the drum part",
    "contentCode": "C14",
    "contentPoint": "Writing for the performers' capabilities",
@@ -1576,8 +1013,76 @@
    }
   },
   {
-   "number": 21,
-   "week": 7,
+   "number": 12,
+   "week": 4,
+   "title": "Is it playable? Checking before it is handed in",
+   "contentCode": "C7",
+   "contentPoint": "Working safely and respectfully with others",
+   "assessmentEvent": false,
+   "outcomes": [
+    "MU5-COM-01",
+    "MU5-COM-02"
+   ],
+   "intention": "We are learning to work on each other's music respectfully and usefully.",
+   "criteria": [
+    "I can give and take feedback on a piece without taking over it."
+   ],
+   "steps": [
+    "Players and composers work in pairs, and the player reads the part aloud on their instrument.",
+    "Protocols for working on somebody else's work: what may be suggested and what is the composer's call. Sharing and crediting: whose progression, whose recording, what may be posted.",
+    "Revised files saved as a new version. Checkpoint 2 of the process log."
+   ],
+   "resources": [
+    "flat.io versions.",
+    "Instruments.",
+    "Pairing list.",
+    "Process log."
+   ],
+   "enduring": "Working respectfully with others is a condition of workshopping music.",
+   "body": {
+    "lead": "We are learning to work on each other's music respectfully and usefully.",
+    "bring": "Your instrument",
+    "clauses": [
+     {
+      "kind": "In pairs",
+      "text": "Part A goes in next week, so today the player checks it first. They play through your part on their instrument while you listen."
+     },
+     {
+      "kind": "In the room",
+      "text": "Here's the protocol. A player can say what's hard and what would be easier. What the piece is trying to do is still up to the composer. Credit anything that isn't yours: whose progression, whose recording."
+     },
+     {
+      "kind": "In flat.io",
+      "text": "Save the revision as a new version so the change shows up in your log as well as the file. That's checkpoint 2 of the process log."
+     }
+    ],
+    "criteria": [
+     "I can give feedback on a piece without taking it over.",
+     "I can take feedback and act on it."
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "flat.io versions"
+     },
+     {
+      "n": "R2",
+      "text": "Instruments"
+     },
+     {
+      "n": "R3",
+      "text": "Pairing list"
+     },
+     {
+      "n": "R4",
+      "text": "Process log"
+     }
+    ]
+   }
+  },
+  {
+   "number": 13,
+   "week": 5,
    "title": "AT2 Part A due",
    "contentCode": "C5",
    "contentPoint": "Reflecting on and documenting process",
@@ -1639,24 +1144,154 @@
    }
   },
   {
-   "number": 22,
-   "week": 8,
-   "title": "Part A feedback: is it playable",
-   "contentCode": "C14",
-   "contentPoint": "Writing for the performers' capabilities",
+   "number": 14,
+   "week": 5,
+   "title": "Head, solos, head",
+   "contentCode": "P22",
+   "contentPoint": "Manipulating elements when improvising and performing",
+   "assessmentEvent": false,
+   "outcomes": [
+    "MU5-PER-01",
+    "MU5-PER-02"
+   ],
+   "intention": "We are learning to manipulate the elements while improvising.",
+   "criteria": [
+    "I can change one element deliberately during my solo and name it afterwards."
+   ],
+   "steps": [
+    "The structure of a jazz performance: head, solos, head, and who signals each change.",
+    "The class plays the whole structure with three soloists, then swaps.",
+    "Elements manipulated deliberately in the solo: dynamics and register chosen in advance."
+   ],
+   "resources": [
+    "Backing tracks.",
+    "Head chart.",
+    "Running order."
+   ],
+   "enduring": "A solo is shaped, not simply filled.",
+   "body": {
+    "lead": "We are learning to give a solo a shape.",
+    "repertoire": "Jazz",
+    "bring": "Your instrument",
+    "plot": "band",
+    "clauses": [
+     {
+      "kind": "In the room",
+      "text": "A jazz performance goes head, solos, head. We look at how that's built and who signals each change."
+     },
+     {
+      "kind": "With the band",
+      "text": "We play the whole structure with three soloists, then swap so everybody has a turn at both jobs."
+     },
+     {
+      "kind": "On your own",
+      "text": "Before you play, choose one element to change in your solo (dynamics or register). Name it afterwards."
+     }
+    ],
+    "criteria": [
+     "I can play my part in the head, solos, head structure.",
+     "I can change one element on purpose in my solo and name it."
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "Backing tracks"
+     },
+     {
+      "n": "R2",
+      "text": "Head chart"
+     },
+     {
+      "n": "R3",
+      "text": "Running order"
+     }
+    ]
+   }
+  },
+  {
+   "number": 15,
+   "week": 5,
+   "title": "Trading fours",
+   "contentCode": "P22",
+   "contentPoint": "Manipulating elements when improvising and performing",
+   "assessmentEvent": false,
+   "outcomes": [
+    "MU5-PER-01",
+    "MU5-PER-02"
+   ],
+   "intention": "We are learning to improvise responsively rather than in turn.",
+   "criteria": [
+    "I can answer another player's four bars with something related to them."
+   ],
+   "steps": [
+    "Four-bar phrases traded between players, then between a player and the drums.",
+    "Listening as the condition of the exercise: the answer has to respond to the question.",
+    "Recorded and played back, with two dot points on what was answered."
+   ],
+   "resources": [
+    "Backing tracks.",
+    "Recording device.",
+    "Trading order."
+   ],
+   "enduring": "Improvisation is a conversation when the players are listening.",
+   "body": {
+    "lead": "We are learning to improvise in response to another player.",
+    "repertoire": "Jazz",
+    "bring": "Your instrument",
+    "plot": "band",
+    "clauses": [
+     {
+      "kind": "In the room",
+      "text": "Players trade four-bar phrases with each other, then with the drums."
+     },
+     {
+      "kind": "With the band",
+      "text": "You have to listen for this to work. Your four bars have to answer the four bars before them."
+     },
+     {
+      "kind": "On your own",
+      "text": "Listen to the playback and write two dot points. One says what you were asked and the other says what you answered with."
+     }
+    ],
+    "criteria": [
+     "I can answer another player's four bars with something related to them.",
+     "I can say afterwards what the relationship was."
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "Backing tracks"
+     },
+     {
+      "n": "R2",
+      "text": "Recording device"
+     },
+     {
+      "n": "R3",
+      "text": "Trading order"
+     }
+    ]
+   }
+  },
+  {
+   "number": 16,
+   "week": 6,
+   "title": "Part A returned: fixing the unplayable",
+   "contentCode": "C11",
+   "contentPoint": "Evaluating success and using feedback",
    "assessmentEvent": false,
    "outcomes": [
     "MU5-COM-01",
     "MU5-COM-02"
    ],
-   "intention": "We are learning to judge our own writing against what a player can do.",
+   "intention": "We are learning to use feedback to make our writing playable.",
    "criteria": [
-    "I can identify what in my piece is unplayable and say how I will fix it."
+    "I can identify what in my piece is unplayable and fix it."
    ],
    "steps": [
-    "Marked Part A returned this week, a fortnight before Part B, so an unplayable piece can still be fixed.",
+    "Marked Part A returned this week, a week before Part B, so an unplayable piece can still be fixed.",
     "Feedback focused on playability: range, tempo, page turns, and whether the drum part is humanly possible.",
-    "Each student logs the feedback and the plan."
+    "Each student logs the feedback and makes the fix in a new version."
    ],
    "resources": [
     "Marked scores.",
@@ -1665,12 +1300,12 @@
    ],
    "enduring": "Marking Part A before Part B is played is what makes the fix possible.",
    "body": {
-    "lead": "We are learning to judge our own writing against what a player can do.",
+    "lead": "We are learning to use feedback to make our writing playable.",
     "bring": "Process log",
     "clauses": [
      {
       "kind": "In the room",
-      "text": "You get your marked Part A back this week. That's a fortnight before Part B, so there's still time to fix a piece that can't be played."
+      "text": "You get your marked Part A back this week. That's a week before Part B, so there's still time to fix a piece that can't be played."
      },
      {
       "kind": "In the room",
@@ -1678,12 +1313,12 @@
      },
      {
       "kind": "On your own",
-      "text": "Write the feedback in your log with your plan next to it. Say what you'll change and when."
+      "text": "Write the feedback in your log, then make the fix in a new version of your file."
      }
     ],
     "criteria": [
      "I can identify what in my piece is unplayable.",
-     "I can say how I will fix it."
+     "I can fix it."
     ],
     "patched": [
      {
@@ -1702,71 +1337,68 @@
    }
   },
   {
-   "number": 23,
-   "week": 8,
-   "title": "Fixing the unplayable",
-   "contentCode": "C7",
-   "contentPoint": "Working safely and respectfully with others",
+   "number": 17,
+   "week": 6,
+   "title": "Taking a risk in a solo",
+   "contentCode": "P16",
+   "contentPoint": "Creative risk and audience response",
    "assessmentEvent": false,
    "outcomes": [
-    "MU5-COM-01",
-    "MU5-COM-02"
+    "MU5-PER-01",
+    "MU5-PER-02"
    ],
-   "intention": "We are learning to work on each other's music respectfully and usefully.",
+   "intention": "We are learning to take creative risks and strengthen musical intent.",
    "criteria": [
-    "I can give and take feedback on a piece without taking over it."
+    "I can take a deliberate risk in a solo and carry it through."
    ],
    "steps": [
-    "Revision workshop. Players and composers work in pairs, and the player reads the part aloud on their instrument.",
-    "Protocols for working on somebody else's work: what may be suggested and what is the composer's call.",
-    "Revised files saved as a new version so the change is visible in the log."
+    "Creative risk in improvisation: what happens when a player leaves the scale, and how they get back.",
+    "Each student takes one deliberate risk in a chorus, and the class names what it did to the audience.",
+    "Discussion: a wrong note held with confidence and a wrong note flinched at are different events."
    ],
    "resources": [
-    "flat.io versions.",
-    "Instruments.",
-    "Pairing list."
+    "Backing tracks.",
+    "Recording device."
    ],
-   "enduring": "Working respectfully with others is a condition of workshopping music.",
+   "enduring": "Risk taken deliberately is part of performing, not a failure of accuracy.",
    "body": {
-    "lead": "We are learning to work on each other's music respectfully and usefully.",
+    "lead": "We are learning to take a deliberate risk in a solo and carry it through.",
+    "repertoire": "Jazz",
     "bring": "Your instrument",
+    "plot": "band",
     "clauses": [
      {
-      "kind": "In pairs",
-      "text": "Today is a revision workshop. The player plays through your part on their instrument while you listen."
+      "kind": "In the room",
+      "text": "We look at what happens when a player leaves the scale, and how they get back."
+     },
+     {
+      "kind": "With the band",
+      "text": "Take one deliberate risk in your chorus. Then the class says how it sounded to them as listeners."
      },
      {
       "kind": "In the room",
-      "text": "Here's the protocol. A player can say what's hard and what would be easier. What the piece is trying to do is still up to the composer."
-     },
-     {
-      "kind": "In flat.io",
-      "text": "Save the revision as a new version so the change shows up in your log as well as the file."
+      "text": "A wrong note you hold with confidence sounds different from one you flinch at. That's what we'll talk about."
      }
     ],
     "criteria": [
-     "I can give feedback on a piece without taking it over.",
-     "I can take feedback and act on it."
+     "I can take a deliberate risk in a solo.",
+     "I can carry it through instead of stopping."
     ],
     "patched": [
      {
       "n": "R1",
-      "text": "flat.io versions"
+      "text": "Backing tracks"
      },
      {
       "n": "R2",
-      "text": "Instruments"
-     },
-     {
-      "n": "R3",
-      "text": "Pairing list"
+      "text": "Recording device"
      }
     ]
    }
   },
   {
-   "number": 24,
-   "week": 8,
+   "number": 18,
+   "week": 6,
    "title": "Rehearsing your own blues",
    "contentCode": "P3",
    "contentPoint": "Performing in a range of styles, including own compositions",
@@ -1780,9 +1412,9 @@
     "I can rehearse my own piece with the band and direct the tempo and feel."
    ],
    "steps": [
-    "The class band rehearses the student compositions, two or three per lesson from here on.",
+    "The class band rehearses the student compositions, as many as the lesson allows, so every piece has been played once before Week 7.",
     "Performing your own composition: the composer counts it in and takes responsibility for the tempo.",
-    "Checkpoint 3 of the process log."
+    "Running order for Part B set. Checkpoint 3 of the process log."
    ],
    "resources": [
     "Printed parts.",
@@ -1797,7 +1429,7 @@
     "clauses": [
      {
       "kind": "With the band",
-      "text": "From now on we rehearse two or three pieces a lesson. The band rehearses your piece with you in it."
+      "text": "We rehearse as many pieces as we can today, so every piece has been played once before the performances in Week 7. The band rehearses your piece with you in it."
      },
      {
       "kind": "In the room",
@@ -1805,7 +1437,7 @@
      },
      {
       "kind": "On your own",
-      "text": "Checkpoint 3 of the process log. Write what changed once you heard real people play your piece."
+      "text": "Checkpoint 3 of the process log. Write what changed once you heard real people play your piece. The running order for Part B is set today."
      }
     ],
     "criteria": [
@@ -1829,8 +1461,8 @@
    }
   },
   {
-   "number": 25,
-   "week": 9,
+   "number": 19,
+   "week": 7,
    "title": "AT2 Part B performances, day 1",
    "contentCode": "P3",
    "contentPoint": "Performing in a range of styles, including own compositions",
@@ -1839,14 +1471,14 @@
     "MU5-PER-01",
     "MU5-PER-02"
    ],
-   "intention": "We are learning to perform our own composition in a range of styles.",
+   "intention": "We are learning to present and perform our own composition.",
    "criteria": [
-    "I can perform my own piece with the band, including an improvised chorus."
+    "I can introduce and perform my own piece with the band, including an improvised chorus."
    ],
    "steps": [
-    "Part B begins: each student's own blues performed with the class band, including one improvised chorus.",
-    "Assessed against the criteria issued in Week 1.",
-    "Audience protocol maintained, and every performance recorded."
+    "Part B: each student's own blues performed with the class band, including one improvised chorus.",
+    "Each composer introduces their piece in one sentence: what it is for and what to listen for.",
+    "Assessed against the criteria issued in Week 1, and every performance recorded."
    ],
    "resources": [
     "AT2 criteria.",
@@ -1856,7 +1488,7 @@
    ],
    "enduring": "The piece a student wrote and the piece a student plays should be the same piece.",
    "body": {
-    "lead": "We are learning to perform our own composition with the band.",
+    "lead": "We are learning to present and perform our own composition.",
     "repertoire": "Jazz",
     "bring": "Instrument and printed parts",
     "plot": "band",
@@ -1866,17 +1498,17 @@
       "text": "Part B starts. The class band plays your blues and you take one improvised chorus."
      },
      {
-      "kind": "Assessed",
-      "text": "It's marked against the criteria you got in Week 1. They haven't changed."
+      "kind": "On your own",
+      "text": "Before you play, introduce your piece in one sentence. Say what it's for and what to listen for."
      },
      {
-      "kind": "In the room",
-      "text": "The audience protocol applies to every performance, and I record every one."
+      "kind": "Assessed",
+      "text": "It's marked against the criteria you got in Week 1. They haven't changed. The audience protocol applies to every performance, and I record every one."
      }
     ],
     "criteria": [
-     "I can perform my own piece with the band.",
-     "I can take one improvised chorus inside it."
+     "I can introduce my piece in one sentence.",
+     "I can perform it with the band, including one improvised chorus."
     ],
     "patched": [
      {
@@ -1899,137 +1531,9 @@
    }
   },
   {
-   "number": 26,
-   "week": 9,
+   "number": 20,
+   "week": 7,
    "title": "AT2 Part B performances, day 2",
-   "contentCode": "P3",
-   "contentPoint": "Performing in a range of styles, including own compositions",
-   "assessmentEvent": true,
-   "outcomes": [
-    "MU5-PER-01",
-    "MU5-PER-02"
-   ],
-   "intention": "We are learning to present and perform our own work to an audience.",
-   "criteria": [
-    "I can introduce my piece and perform it under assessment conditions."
-   ],
-   "steps": [
-    "Performances continue.",
-    "Each composer introduces their piece in one sentence: what it is for and what to listen for.",
-    "Marking notes taken live against the criteria."
-   ],
-   "resources": [
-    "AT2 criteria.",
-    "Recording setup."
-   ],
-   "enduring": "Presenting the work is part of performing it.",
-   "body": {
-    "lead": "We are learning to present our own work as well as play it.",
-    "repertoire": "Jazz",
-    "bring": "Your instrument",
-    "plot": "band",
-    "clauses": [
-     {
-      "kind": "With the band",
-      "text": "Performances keep going in the running order."
-     },
-     {
-      "kind": "On your own",
-      "text": "Before you play, introduce your piece in one sentence. Say what it's for and what to listen for."
-     },
-     {
-      "kind": "Assessed",
-      "text": "I take marking notes against the criteria while you play."
-     }
-    ],
-    "criteria": [
-     "I can introduce my piece in one sentence.",
-     "I can perform it under assessment conditions."
-    ],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "AT2 criteria"
-     },
-     {
-      "n": "R2",
-      "text": "Recording setup"
-     }
-    ]
-   }
-  },
-  {
-   "number": 27,
-   "week": 9,
-   "title": "Listening back to your own performance",
-   "contentCode": "L9",
-   "contentPoint": "Evaluating own performances and compositions",
-   "assessmentEvent": false,
-   "outcomes": [
-    "MU5-LIS-01",
-    "MU5-LIS-02"
-   ],
-   "intention": "We are learning to evaluate our own performances and compositions from a recording.",
-   "criteria": [
-    "I can separate what my piece does from how I played it."
-   ],
-   "steps": [
-    "Each student listens to their own recording and writes two dot points on it, one on the composition and one on the performance.",
-    "Reflection distinguishing the two: a good piece played badly and a weak piece played well sound different.",
-    "Entries filed in the process log."
-   ],
-   "resources": [
-    "Recordings.",
-    "Headphones.",
-    "Process log.",
-    "AT2 criteria."
-   ],
-   "enduring": "You hear your own work differently once it is a recording.",
-   "body": {
-    "lead": "We are learning to evaluate our own work from a recording.",
-    "bring": "Headphones and log",
-    "clauses": [
-     {
-      "kind": "On your own",
-      "text": "Listen back to your own recording. Write two dot points, one on the composition and one on the performance."
-     },
-     {
-      "kind": "In the room",
-      "text": "Keep the two apart. A good piece played badly doesn't sound the same as a weak piece played well."
-     },
-     {
-      "kind": "On your own",
-      "text": "Put both dot points in your process log and check them against the criteria."
-     }
-    ],
-    "criteria": [
-     "I can separate what my piece does from how I played it.",
-     "I can write a dot point on each."
-    ],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "Recordings"
-     },
-     {
-      "n": "R2",
-      "text": "Headphones"
-     },
-     {
-      "n": "R3",
-      "text": "Process log"
-     },
-     {
-      "n": "R4",
-      "text": "AT2 criteria"
-     }
-    ]
-   }
-  },
-  {
-   "number": 28,
-   "week": 10,
-   "title": "AT2 Part B performances, day 3",
    "contentCode": "P3",
    "contentPoint": "Performing in a range of styles, including own compositions",
    "assessmentEvent": true,
@@ -2042,11 +1546,12 @@
     "I can perform my piece as a finished item rather than as a draft."
    ],
    "steps": [
-    "Final performances, including any deferred or rescheduled.",
-    "The class band plays two of the strongest student pieces again for the room.",
-    "Recording archived for the process log and for the Year 10 handover."
+    "Performances continue, including any deferred or rescheduled.",
+    "Marking notes taken live against the criteria.",
+    "Recordings archived for the process log and for the Year 10 handover."
    ],
    "resources": [
+    "AT2 criteria.",
     "Room kit.",
     "Recording setup."
    ],
@@ -2059,28 +1564,627 @@
     "clauses": [
      {
       "kind": "With the band",
-      "text": "This is the last round of performances, including any that were deferred or rescheduled."
+      "text": "Performances keep going in the running order, including any that were deferred or rescheduled."
      },
      {
-      "kind": "With the band",
-      "text": "We play two of the strongest pieces from this term again for the class."
+      "kind": "Assessed",
+      "text": "I take marking notes against the criteria while you play."
      },
      {
       "kind": "In the room",
-      "text": "I keep the recordings for your log and for Year 10."
+      "text": "Play it as a finished piece, not a draft. If something slips, keep going the way you would on stage."
      }
     ],
     "criteria": [
-     "I can perform my piece as a finished item."
+     "I can perform my piece as a finished item.",
+     "I can keep going through a mistake."
     ],
     "patched": [
      {
       "n": "R1",
-      "text": "Room kit"
+      "text": "AT2 criteria"
      },
      {
       "n": "R2",
+      "text": "Room kit"
+     },
+     {
+      "n": "R3",
       "text": "Recording setup"
+     }
+    ]
+   }
+  },
+  {
+   "number": 21,
+   "week": 7,
+   "title": "Listening back: the elements in our blues",
+   "contentCode": "L9",
+   "contentPoint": "Evaluating own performances and compositions",
+   "assessmentEvent": false,
+   "outcomes": [
+    "MU5-LIS-01",
+    "MU5-LIS-02"
+   ],
+   "intention": "We are learning to evaluate our own and each other's work from a recording.",
+   "criteria": [
+    "I can separate what my piece does from how I played it, and show what I changed because of feedback."
+   ],
+   "steps": [
+    "Each student listens to their own recording and writes two dot points, one on the composition and one on the performance.",
+    "Two student pieces analysed by the class for how the elements were used, with the composer present and answering.",
+    "Final log entry: what the feedback said, what was changed because of it, and what would change in the next piece."
+   ],
+   "resources": [
+    "Recordings.",
+    "Headphones.",
+    "Element checklist.",
+    "Process log."
+   ],
+   "enduring": "Analysing your own work is the same skill as analysing anyone else's.",
+   "body": {
+    "lead": "We are learning to evaluate our own work and each other's from a recording.",
+    "bring": "Headphones and log",
+    "clauses": [
+     {
+      "kind": "On your own",
+      "text": "Listen back to your own recording. Write two dot points, one on the composition and one on the performance. Keep them apart: a good piece played badly doesn't sound the same as a weak piece played well."
+     },
+     {
+      "kind": "In the room",
+      "text": "As a class we analyse two pieces for how the elements were used, and each composer answers questions about theirs. Use this term's vocabulary precisely."
+     },
+     {
+      "kind": "On your own",
+      "text": "Write your final log entry for AT2. Say what the feedback said, what you changed because of it, and what you'd change in the next piece."
+     }
+    ],
+    "criteria": [
+     "I can separate what my piece does from how I played it.",
+     "I can show what I changed because of feedback."
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "Recordings"
+     },
+     {
+      "n": "R2",
+      "text": "Headphones"
+     },
+     {
+      "n": "R3",
+      "text": "Element checklist"
+     },
+     {
+      "n": "R4",
+      "text": "Process log"
+     }
+    ]
+   }
+  },
+  {
+   "number": 22,
+   "week": 8,
+   "title": "From the blues to the big band",
+   "contentCode": "L2",
+   "contentPoint": "Analysing and comparing repertoire",
+   "assessmentEvent": false,
+   "outcomes": [
+    "MU5-LIS-01",
+    "MU5-LIS-02"
+   ],
+   "intention": "We are learning how the blues grew into swing.",
+   "criteria": [
+    "I can name two things a big band does with the blues that a small group does not."
+   ],
+   "steps": [
+    "The 12-bar form and riffs the class has played, heard scaled up for a big band, in recordings from the register.",
+    "What changes: sections, written arrangements, riffs passed between saxophones, trumpets and trombones.",
+    "One swing recording compared with a blues recording from Week 1."
+   ],
+   "resources": [
+    "Listening set from the register.",
+    "Big band seating diagram."
+   ],
+   "enduring": "A style grows out of the one before it and keeps some of its features.",
+   "body": {
+    "lead": "We are learning how the blues grew into swing.",
+    "repertoire": "Jazz",
+    "bring": "Headphones",
+    "clauses": [
+     {
+      "kind": "In the room",
+      "text": "We hear the 12-bar blues you've been playing, scaled up for a big band in One O'Clock Jump. Count the form while you listen, and listen for the riffs."
+     },
+     {
+      "kind": "In the room",
+      "text": "Use the seating diagram. Which section plays each riff, and which section answers it?"
+     },
+     {
+      "kind": "On your own",
+      "text": "Compare it with Hoochie Coochie Man from Week 1. Write down two things the big band does with the blues that a small group doesn't."
+     }
+    ],
+    "criteria": [
+     "I can name the sections of a big band.",
+     "I can name two things a big band does with the blues that a small group does not."
+    ],
+    "listen": [
+     {
+      "title": "One O'Clock Jump",
+      "artist": "Count Basie and His Orchestra",
+      "meta": "1937",
+      "embed": "bVZLx-Y4OV8"
+     },
+     {
+      "title": "Hoochie Coochie Man",
+      "artist": "Muddy Waters",
+      "meta": "1950s",
+      "embed": "sSnxwnPkgas"
+     }
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "Listening set"
+     },
+     {
+      "n": "R2",
+      "text": "Big band seating diagram"
+     }
+    ],
+    "explain": {
+     "title": "How a big band is built",
+     "body": [
+      {
+       "p": "A swing big band takes what you've already played in the blues and makes it bigger. The 12-bar form is still there, and so are the riffs and the call and response. What changes is how many people play them and how they're organised."
+      },
+      {
+       "ul": [
+        "**Sections.** The players sit in groups: saxophones, trumpets, trombones, and a rhythm section of piano, guitar, double bass and drums. Each section plays as one voice, usually in harmony.",
+        "**Riffs passed between sections.** One section plays a short riff and another answers it, or plays a different riff over the top. It's call and response again, the idea you traced back to work songs in Week 2, now played between groups of instruments.",
+        "**The arranger.** With fifteen or so players, nobody can just jam. Somebody decides who plays when, and most bands read from written parts. Basie's band was known for working riffs out by ear and memorising them. That's called a head arrangement.",
+        "**The soloist and the band.** Behind a soloist the band backs off, or plays a quiet riff underneath. Near the end the whole band often plays loud together. That's the shout chorus."
+       ]
+      },
+      {
+       "p": "Swing was dance music. Big bands played in dance halls from the mid-1930s, so they needed volume and a steady beat a crowd could dance to. Keep that in mind, because bebop, which you meet next week, partly turned its back on it."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "number": 23,
+   "week": 8,
+   "title": "Swing through the elements",
+   "contentCode": "L21",
+   "contentPoint": "Evaluating how elements are manipulated and combined",
+   "assessmentEvent": false,
+   "outcomes": [
+    "MU5-LIS-01",
+    "MU5-LIS-02"
+   ],
+   "intention": "We are learning how the elements are combined in a swing arrangement.",
+   "criteria": [
+    "I can explain how two elements work together at one moment in a swing recording."
+   ],
+   "steps": [
+    "One swing recording heard four times, each time for a different element: performing media and timbre, texture, dynamics and expression, structure.",
+    "How the arranger combines the elements: sections in call and response, the band dropping out behind a soloist, the shout chorus at the end.",
+    "Element grid filled in during the listening."
+   ],
+   "resources": [
+    "Recording from the register.",
+    "Element grid.",
+    "Timestamps."
+   ],
+   "enduring": "An arrangement is a set of decisions about the elements.",
+   "body": {
+    "lead": "We are learning how the elements are combined in a swing arrangement.",
+    "repertoire": "Jazz",
+    "bring": "Headphones",
+    "clauses": [
+     {
+      "kind": "In the room",
+      "text": "We hear In the Mood four times, listening for one element each time: performing media and timbre, then texture, then dynamics and expression, then structure."
+     },
+     {
+      "kind": "In the room",
+      "text": "Listen for the arranger's decisions. The saxophones play the riff and the brass answer. The band backs off behind the soloists. Near the end the riff comes back quieter and quieter, then the whole band comes in loud."
+     },
+     {
+      "kind": "On your own",
+      "text": "Fill in the element grid while it plays. Write the time next to anything you note, so you can find it again."
+     }
+    ],
+    "criteria": [
+     "I can describe how one element is used in a swing recording.",
+     "I can explain how two elements work together at one moment."
+    ],
+    "listen": [
+     {
+      "title": "In the Mood",
+      "artist": "Glenn Miller and His Orchestra",
+      "meta": "1939",
+      "embed": "dVh3ZzVDZik"
+     }
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "Element grid"
+     },
+     {
+      "n": "R2",
+      "text": "Headphones"
+     }
+    ]
+   }
+  },
+  {
+   "number": 24,
+   "week": 8,
+   "title": "Writing about swing: dot points on the elements",
+   "contentCode": "L8",
+   "contentPoint": "Terminology and text structures",
+   "assessmentEvent": false,
+   "outcomes": [
+    "MU5-LIS-01",
+    "MU5-LIS-02"
+   ],
+   "intention": "We are learning to write about music using the right terms and structure.",
+   "criteria": [
+    "I can write a dot point that names an element, explains its use and gives evidence."
+   ],
+   "steps": [
+    "How a dot point is built: name the element, say how it is used, say the effect, give the evidence with a timestamp.",
+    "Students write three dot points on the swing recording, using the term's vocabulary.",
+    "Marked and returned the next lesson, in the form the Term 3 aural task uses."
+   ],
+   "resources": [
+    "ALARM dot-point scaffold.",
+    "Vocabulary list.",
+    "Recording."
+   ],
+   "enduring": "Precise words make a listening claim checkable.",
+   "body": {
+    "lead": "We are learning to write about music using the right terms and structure.",
+    "repertoire": "Jazz",
+    "bring": "Headphones and log",
+    "clauses": [
+     {
+      "kind": "In the room",
+      "text": "We build a dot point together in four parts. Name the element, say how it's used, say what effect it has, and give the evidence with a time."
+     },
+     {
+      "kind": "On your own",
+      "text": "Write three dot points on In the Mood, each on a different element. Use the words on this term's vocabulary list."
+     },
+     {
+      "kind": "In the room",
+      "text": "I mark them and give them back next lesson, set out the same way the Term 3 aural task is marked."
+     }
+    ],
+    "criteria": [
+     "I can write a dot point that names an element, explains its use and gives evidence.",
+     "I can use this term's vocabulary correctly."
+    ],
+    "listen": [
+     {
+      "title": "In the Mood",
+      "artist": "Glenn Miller and His Orchestra",
+      "meta": "1939",
+      "embed": "dVh3ZzVDZik"
+     }
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "ALARM dot-point scaffold"
+     },
+     {
+      "n": "R2",
+      "text": "Vocabulary list"
+     },
+     {
+      "n": "R3",
+      "text": "Your element grid from last lesson"
+     }
+    ]
+   }
+  },
+  {
+   "number": 25,
+   "week": 9,
+   "title": "Bebop: what changed",
+   "contentCode": "L2",
+   "contentPoint": "Analysing and comparing repertoire",
+   "assessmentEvent": false,
+   "outcomes": [
+    "MU5-LIS-01",
+    "MU5-LIS-02"
+   ],
+   "intention": "We are learning how bebop differed from swing.",
+   "criteria": [
+    "I can name three differences between a swing recording and a bebop recording."
+   ],
+   "steps": [
+    "Bebop heard against swing: faster tempos, a small group instead of a big band, longer improvised lines and more complex harmony.",
+    "Why the change happened: musicians playing for listeners rather than for dancers.",
+    "Students list three differences they can hear, then check them against a second bebop recording."
+   ],
+   "resources": [
+    "Listening set from the repertoire register.",
+    "Comparison table."
+   ],
+   "enduring": "A style is defined partly by what it rejects from the one before.",
+   "body": {
+    "lead": "We are learning how bebop differed from swing.",
+    "repertoire": "Jazz",
+    "bring": "Headphones",
+    "clauses": [
+     {
+      "kind": "In the room",
+      "text": "We hear Salt Peanuts straight after In the Mood. Listen for the tempo, the size of the group, how long the solos are and how busy the harmony sounds."
+     },
+     {
+      "kind": "In the room",
+      "text": "Why did it change? Swing was played for dancers. Bebop was played for people who came to sit and listen."
+     },
+     {
+      "kind": "On your own",
+      "text": "List three differences you can hear. Then check each one against a second bebop recording, Groovin' High, and cross out any that don't hold."
+     }
+    ],
+    "criteria": [
+     "I can name three differences between a swing recording and a bebop recording.",
+     "I can check them against a second bebop recording."
+    ],
+    "listen": [
+     {
+      "title": "Salt Peanuts",
+      "artist": "Dizzy Gillespie",
+      "meta": "1945, with Charlie Parker",
+      "embed": "QnF0YyPgJTE"
+     },
+     {
+      "title": "Groovin' High",
+      "artist": "Dizzy Gillespie",
+      "meta": "1945, with Charlie Parker",
+      "embed": "J2IPyGv_sx8"
+     }
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "Listening set"
+     },
+     {
+      "n": "R2",
+      "text": "Comparison table"
+     }
+    ],
+    "explain": {
+     "title": "What bebop changed",
+     "body": [
+      {
+       "p": "Bebop grew up in New York in the early 1940s, mostly among younger players from the swing bands. They kept the blues and the head, solos, head structure, and changed nearly everything else."
+      },
+      {
+       "ul": [
+        "**A small group.** A quintet or sextet instead of a big band, usually trumpet, saxophone, piano, double bass and drums. With fewer players there's room for longer solos.",
+        "**Faster tempos.** Many bebop tunes are far too fast to dance to, and that was partly the point.",
+        "**Longer improvised lines.** Solos run in long strings of quavers across the bar lines, with wide leaps and chromatic notes between the chord notes.",
+        "**Busier harmony.** Players added notes to the chords and changed chord more often, so a soloist has more to think about in every bar.",
+        "**The head in unison.** Trumpet and saxophone often play the melody together, then the solos take over.",
+        "**Drums keep time on the ride cymbal.** The bass drum stops marking every beat and is used for accents instead."
+       ]
+      },
+      {
+       "p": "The biggest change was who the music was for. Swing was played for dancers. Bebop was played for people who sat and listened, by musicians who wanted to be heard as artists. You've already met one of them. Charlie Parker recorded Now's the Time, the head you recreated in Week 3."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "number": 26,
+   "week": 9,
+   "title": "Bebop through the elements",
+   "contentCode": "L21",
+   "contentPoint": "Evaluating how elements are manipulated and combined",
+   "assessmentEvent": false,
+   "outcomes": [
+    "MU5-LIS-01",
+    "MU5-LIS-02"
+   ],
+   "intention": "We are learning how the elements are combined in bebop.",
+   "criteria": [
+    "I can explain how tempo and the improvised line work together in a bebop recording."
+   ],
+   "steps": [
+    "One bebop recording heard for duration, pitch and texture: tempo, the length and range of the improvised lines, how the rhythm section supports the soloist.",
+    "The head played in unison, then solos, then the head again: the same structure the class played in Week 5.",
+    "Element grid filled in during the listening."
+   ],
+   "resources": [
+    "Recording from the register.",
+    "Element grid.",
+    "Timestamps."
+   ],
+   "enduring": "The structure the class played is the structure the professionals use.",
+   "body": {
+    "lead": "We are learning how the elements are combined in bebop.",
+    "repertoire": "Jazz",
+    "bring": "Headphones",
+    "clauses": [
+     {
+      "kind": "In the room",
+      "text": "We hear Salt Peanuts three times, for duration, pitch and texture. How fast is it? How long and how wide are the improvised lines? What are the piano, bass and drums doing while somebody solos?"
+     },
+     {
+      "kind": "In the room",
+      "text": "Listen for the structure. The head is played in unison, then come the solos, then the head again. It's the same structure you played in Week 5."
+     },
+     {
+      "kind": "On your own",
+      "text": "Fill in the element grid while it plays, with a time next to each note. Then write how the tempo and the improvised line work together."
+     }
+    ],
+    "criteria": [
+     "I can describe the tempo, the improvised line and the rhythm section in a bebop recording.",
+     "I can explain how the tempo and the improvised line work together."
+    ],
+    "listen": [
+     {
+      "title": "Salt Peanuts",
+      "artist": "Dizzy Gillespie",
+      "meta": "1945, with Charlie Parker",
+      "embed": "QnF0YyPgJTE"
+     }
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "Element grid"
+     },
+     {
+      "n": "R2",
+      "text": "Headphones"
+     }
+    ]
+   }
+  },
+  {
+   "number": 27,
+   "week": 9,
+   "title": "Comparing swing and bebop in writing",
+   "contentCode": "L8",
+   "contentPoint": "Terminology and text structures",
+   "assessmentEvent": false,
+   "outcomes": [
+    "MU5-LIS-01",
+    "MU5-LIS-02"
+   ],
+   "intention": "We are learning to compare two pieces of music in writing.",
+   "criteria": [
+    "I can write two dot points that compare how the same element is used in two styles."
+   ],
+   "steps": [
+    "One swing and one bebop excerpt played back to back, twice each.",
+    "Students write a comparison in dot points: the same element, two different uses, and the effect of each.",
+    "Peer check against the dot-point frame before handing in."
+   ],
+   "resources": [
+    "Two excerpts.",
+    "Dot-point frame.",
+    "Vocabulary list."
+   ],
+   "enduring": "Comparing is sharper than describing, because each piece explains the other.",
+   "body": {
+    "lead": "We are learning to compare two pieces of music in writing.",
+    "repertoire": "Jazz",
+    "bring": "Headphones and log",
+    "clauses": [
+     {
+      "kind": "In the room",
+      "text": "You hear an excerpt of In the Mood and an excerpt of Salt Peanuts, back to back, twice each."
+     },
+     {
+      "kind": "On your own",
+      "text": "Write two dot points that compare. Each one takes one element, says how it's used in both pieces, and says what effect each use has."
+     },
+     {
+      "kind": "In pairs",
+      "text": "Check your partner's dot points against the frame before you hand them in. Is the same element named in both halves?"
+     }
+    ],
+    "criteria": [
+     "I can write two dot points that compare how the same element is used in two styles."
+    ],
+    "listen": [
+     {
+      "title": "In the Mood",
+      "artist": "Glenn Miller and His Orchestra",
+      "meta": "1939",
+      "embed": "dVh3ZzVDZik"
+     },
+     {
+      "title": "Salt Peanuts",
+      "artist": "Dizzy Gillespie",
+      "meta": "1945, with Charlie Parker",
+      "embed": "QnF0YyPgJTE"
+     }
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "Dot-point frame"
+     },
+     {
+      "n": "R2",
+      "text": "Vocabulary list"
+     }
+    ]
+   }
+  },
+  {
+   "number": 28,
+   "week": 10,
+   "title": "Unseen excerpt: which style, and how do you know",
+   "contentCode": "L21",
+   "contentPoint": "Evaluating how elements are manipulated and combined",
+   "assessmentEvent": false,
+   "outcomes": [
+    "MU5-LIS-01",
+    "MU5-LIS-02"
+   ],
+   "intention": "We are learning to identify a style by ear and justify it.",
+   "criteria": [
+    "I can name the style of an unseen excerpt and give two pieces of evidence."
+   ],
+   "steps": [
+    "Three short unseen excerpts: blues, swing or bebop, identified by ear.",
+    "Each answer justified by the elements that gave it away.",
+    "Answers checked together, and the most reliable clues listed on the board."
+   ],
+   "resources": [
+    "Three excerpts from the register.",
+    "Answer sheet."
+   ],
+   "enduring": "A style is recognised by a cluster of features, not one.",
+   "body": {
+    "lead": "We are learning to identify a style by ear and justify it.",
+    "repertoire": "Jazz",
+    "bring": "Headphones and log",
+    "clauses": [
+     {
+      "kind": "In the room",
+      "text": "You hear three short excerpts you haven't met before. Each one is blues, swing or bebop. I've checked all three against the register, so none of you have heard them."
+     },
+     {
+      "kind": "On your own",
+      "text": "Name the style of each one and give two pieces of evidence from the music. Name the element each time: the tempo, the size of the group, the form, how the melody moves."
+     },
+     {
+      "kind": "In the room",
+      "text": "We check the answers together and list on the board the clues that gave each style away most reliably."
+     }
+    ],
+    "criteria": [
+     "I can name the style of an excerpt I haven't heard before.",
+     "I can give two pieces of evidence from the music for my answer."
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "Three unseen excerpts, checked against the register"
+     },
+     {
+      "n": "R2",
+      "text": "Answer sheet"
      }
     ]
    }
@@ -2088,62 +2192,71 @@
   {
    "number": 29,
    "week": 10,
-   "title": "Evaluating the elements in our blues",
-   "contentCode": "C19",
-   "contentPoint": "Analysing elements in own and others' compositions",
+   "title": "Dot points under time: practice for AT3",
+   "contentCode": "L8",
+   "contentPoint": "Terminology and text structures",
    "assessmentEvent": false,
    "outcomes": [
-    "MU5-COM-01",
-    "MU5-COM-02"
+    "MU5-LIS-01",
+    "MU5-LIS-02"
    ],
-   "intention": "We are learning to analyse the elements of music in our own and each other's compositions.",
+   "intention": "We are learning to write about music under time pressure.",
    "criteria": [
-    "I can discuss how the elements were used in a classmate's piece and in my own."
+    "I can write three accurate dot points in ten minutes."
    ],
    "steps": [
-    "Three student pieces analysed by the class for how the elements were used, with the composer present and answering.",
-    "The same analysis applied by each student to their own piece in writing.",
-    "Vocabulary from the term used precisely, and corrected where it is not."
+    "One excerpt, played three times, with ten minutes to write three dot points.",
+    "Marked against criteria in the form AT3 will use, and returned with one thing to fix.",
+    "Students record their mark and the fix in the aural notebook."
    ],
    "resources": [
-    "Scores and recordings.",
-    "Element checklist.",
-    "Term vocabulary list."
+    "Excerpt.",
+    "Timer.",
+    "Marking criteria in the AT3 form.",
+    "Aural notebook."
    ],
-   "enduring": "Analysing your own work is the same skill as analysing anyone else's.",
+   "enduring": "Practising under the real conditions takes the fear out of them.",
    "body": {
-    "lead": "We are learning to analyse how the elements of music were used, in our work and each other's.",
-    "bring": "Process log",
+    "lead": "We are learning to write about music under time pressure.",
+    "repertoire": "Jazz",
+    "bring": "Headphones and log",
     "clauses": [
      {
       "kind": "In the room",
-      "text": "As a class we analyse three pieces, and each composer answers questions about theirs."
+      "text": "This is practice for the Term 3 aural task. You hear Groovin' High three times, and you have ten minutes to write three dot points."
      },
      {
       "kind": "On your own",
-      "text": "Apply the same analysis to your own piece, in writing."
+      "text": "Give each playing a different job. Get your bearings first, then listen for detail, then check what you've written."
      },
      {
-      "kind": "In the room",
-      "text": "Use this term's vocabulary precisely. If you don't, I'll correct it on the spot."
+      "kind": "Assessed",
+      "text": "I mark them against the criteria the Term 3 task uses and give them back with one thing to fix. Write your mark and the fix in your aural notebook."
      }
     ],
     "criteria": [
-     "I can discuss how the elements were used in a classmate's piece.",
-     "I can do the same for my own."
+     "I can write three accurate dot points in ten minutes."
+    ],
+    "listen": [
+     {
+      "title": "Groovin' High",
+      "artist": "Dizzy Gillespie",
+      "meta": "1945, with Charlie Parker",
+      "embed": "J2IPyGv_sx8"
+     }
     ],
     "patched": [
      {
       "n": "R1",
-      "text": "Scores and recordings"
+      "text": "Timer"
      },
      {
       "n": "R2",
-      "text": "Element checklist"
+      "text": "Marking criteria"
      },
      {
       "n": "R3",
-      "text": "Term vocabulary list"
+      "text": "flat.io aural notebook"
      }
     ]
    }
@@ -2151,62 +2264,85 @@
   {
    "number": 30,
    "week": 10,
-   "title": "Feedback used: what would change next time",
-   "contentCode": "C11",
-   "contentPoint": "Evaluating success and using feedback",
+   "title": "From blues to jazz: the term in review",
+   "contentCode": "L2",
+   "contentPoint": "Analysing and comparing repertoire",
    "assessmentEvent": false,
    "outcomes": [
-    "MU5-COM-01",
-    "MU5-COM-02"
+    "MU5-LIS-01",
+    "MU5-LIS-02"
    ],
-   "intention": "We are learning to use feedback to refine and improve our work.",
+   "intention": "We are learning to connect the styles we have studied into one story.",
    "criteria": [
-    "I can show what I changed because of feedback and what I would change next."
+    "I can place blues, swing and bebop in order and explain how each led to the next."
    ],
    "steps": [
-    "Final log entry for AT2: what the feedback said, what was changed because of it, and what would change in the next piece.",
-    "Success in communicating intent evaluated against what the student said they were aiming at in Week 1.",
-    "Term closed by naming what Term 3 needs: the writing, and the aural routine that makes the paper survivable."
+    "A timeline built by the class: the blues' roots, the 12-bar blues, swing and bebop, with one recording on each.",
+    "Term vocabulary checked, and the Bump It Up Wall words moved where the class has earned it.",
+    "What Term 3 needs: the writing, and the aural routine that makes the paper survivable."
    ],
    "resources": [
-    "Process log.",
-    "Marked criteria.",
-    "Week 1 statement of intent."
+    "Timeline strip.",
+    "Recordings from the term.",
+    "Vocabulary list."
    ],
-   "enduring": "Feedback that does not produce a change has not been used.",
+   "enduring": "Styles are connected, and knowing the connection helps you hear each one.",
    "body": {
-    "lead": "We are learning to use the feedback we get.",
-    "bring": "Process log",
+    "lead": "We are learning to connect the styles we have studied into one story.",
+    "repertoire": "Jazz",
+    "bring": "Headphones and log",
     "clauses": [
      {
+      "kind": "In the room",
+      "text": "We build a timeline as a class: the blues' roots, the 12-bar blues, swing and bebop, with one recording on each."
+     },
+     {
       "kind": "On your own",
-      "text": "Write your final log entry for AT2. Say what the feedback said, what you changed because of it, and what you'd change in the next piece."
+      "text": "Write one sentence for each step on the timeline that says how it led to the next."
      },
      {
       "kind": "In the room",
-      "text": "Judge how you went against the aim you wrote in your own words in Week 1."
-     },
-     {
-      "kind": "In the room",
-      "text": "We look ahead to Term 3. There's more writing, and an aural routine to get you ready for a written paper."
+      "text": "We go through the term's vocabulary and move words on the wall where the class has earned it. Then we look ahead to Term 3: more writing, and the aural routine that gets you ready for a written paper."
      }
     ],
     "criteria": [
-     "I can show what I changed because of feedback.",
-     "I can name what I would change next time."
+     "I can put blues, swing and bebop in order.",
+     "I can explain how each one led to the next."
+    ],
+    "listen": [
+     {
+      "title": "Rosie",
+      "artist": "Alan Lomax field recording",
+      "meta": "Work song",
+      "embed": "Tab5CQOPcBk"
+     },
+     {
+      "title": "Hoochie Coochie Man",
+      "artist": "Muddy Waters",
+      "meta": "1950s",
+      "embed": "sSnxwnPkgas"
+     },
+     {
+      "title": "One O'Clock Jump",
+      "artist": "Count Basie and His Orchestra",
+      "meta": "1937",
+      "embed": "bVZLx-Y4OV8"
+     },
+     {
+      "title": "Salt Peanuts",
+      "artist": "Dizzy Gillespie",
+      "meta": "1945, with Charlie Parker",
+      "embed": "QnF0YyPgJTE"
+     }
     ],
     "patched": [
      {
       "n": "R1",
-      "text": "Process log"
+      "text": "Timeline strip"
      },
      {
       "n": "R2",
-      "text": "Marked criteria"
-     },
-     {
-      "n": "R3",
-      "text": "Week 1 statement of intent"
+      "text": "Vocabulary list"
      }
     ]
    }

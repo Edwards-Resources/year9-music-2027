@@ -11,7 +11,7 @@
 
 Nothing is owed on the build. Pick from:
 
-1. **A content review** now that the site is complete. Worth Matthew's eyes before students see it: the drum pattern, the voicings and the walking bass excerpt on the blueprint sheets are musically standard but were written from the term's own lesson text, not from a lesson plan or notation he supplied. Week 4 (lesson 12, walking bass) and Week 5 (lesson 13, comping and voicings) are where they are taught.
+1. **A content review** now that the site is complete. Worth Matthew's eyes before students see it: the drum pattern, the voicings and the walking bass excerpt on the blueprint sheets are musically standard but were written from the term's own lesson text, not from a lesson plan or notation he supplied. Week 3 is where they are taught: lesson 8 (walking bass and drum notation) and lesson 9 (comping and voicings).
 2. **No AT3 exam paper.** Program work, not this repo's. Needs Matthew's AT3 materials first.
 3. **Hoochie Coochie Man's harmonic rhythm** (Term 2 lesson 02's Listen). Not urgent; it reads fine as a plain row.
 

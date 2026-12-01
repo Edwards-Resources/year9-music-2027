@@ -11,6 +11,14 @@ workshopped" was folded into T4 #10 and is gone; T4 #23, "Dress rehearsal and th
 order", is new and was rehearsal, so it would have been rejected. One consequence: Term 3
 now holds two guides (#14 and #26) and Term 4 none.
 
+**Renumbered again 1 December 2026 for the AT2 move.** AT2 Part A is now due in Term 2
+Week 5 and Part B performed in Week 7. Seven pairs of Term 2 lessons were merged, two
+lessons were dropped (the class band standard and the third performance day), and Weeks 8
+to 10 are nine new jazz-listening lessons. Merged lessons kept the explains of both halves;
+T2 #04 carries the two former explains as one block with two headings. Two of the new
+lessons, T2 #22 and #25, pass test 1 and were written with an explain, approved by the
+teacher the same day.
+
 ## The test, unchanged from Year 10
 
 Two questions, asked of every one of the 123 inputs:
@@ -38,7 +46,7 @@ template, a motif bank). A sheet holds the *what*: the chart, the shapes, the ru
 pattern, laid out to be read while playing. An explain holds the *why*: how the thing
 works and what decision it lets you make. Where this list marks an explain beside a
 declared sheet, the two are split on that line and neither repeats the other. Four inputs
-were **rejected** on exactly this ground: T2 #12 walking bass, T2 #13 voicings,
+were **rejected** on exactly this ground: T2 #08 walking bass, T2 #09 voicings,
 T4 #02 the motif bank, T4 #03 shares the timing sheet.
 
 **No explain may name repertoire in the Term 3 Weeks 4 to 6 block.** T3 #11, #12 and #16
@@ -57,16 +65,16 @@ test 1 on content and is rejected on teaching grounds.
 | | Inputs | `explain` A | `explain` B | `guide` |
 | --- | --- | --- | --- | --- |
 | Term 1, Like a Version | 33 | 7 | 5 | 1 |
-| Term 2, Blues to Jazz | 30 | 7 | 3 | 1 |
+| Term 2, Blues to Jazz | 30 | 8 | 2 | 1 |
 | Term 3, Sounds of Australia | 30 | 13 | 4 | 2 |
 | Term 4, Level Up | 30 | 7 | 1 | 0 |
-| **Total** | **123** | **34** | **13** | **4** |
+| **Total** | **123** | **35** | **12** | **4** |
 
 **A** means an absent student cannot do the input or the assessment without it, and the
 content exists nowhere else they can reach. **B** means it is worth having, but the
 clauses plus a blueprint sheet or a neighbouring explain already get most of the way.
 
-- **A only: 34 explains, about 8,500 words.**
+- **A only: 35 explains, about 8,750 words** (34 as first signed off; the AT2 move added two and merged two).
 - **A and B: 47 explains, about 11,750 words.**
 - Either way, **76 of 123 inputs are untouched**, and the four guides are extra.
 
@@ -106,23 +114,27 @@ its mixing content duplicates #13.
 | # | Wk | Input | Block | What the explain has to carry |
 | --- | --- | --- | --- | --- |
 | 02 | 1 | The 12-bar blues, heard and counted | **A** | How to hear and count the form, and what makes a listener call it a blues within two bars. The chart itself is the blueprint sheet's job, not this block's. |
-| 04 | 2 | Roman numerals I, IV and V | **A** | Function against letter name, why I is home, IV moves away and V pulls back, and why numbers survive a change of key. |
-| 05 | 2 | The blues scale in the hands | **A** | The scale written out in the key taught, and what a blue note is doing. A student at home needs the notes on the page. |
-| 06 | 2 | Aural routine: swing, syncopation, backbeat | **A** | Straight against swung, syncopation, and the backbeat, defined so they can be told apart by ear and named on a paper. |
-| 07 | 3 | Riffs and bass lines transcribed by ear | B | The method in order: first note, shape, rhythm. |
-| 08 | 3 | The blues' West African roots | **A** | Call and response, blue notes, and the line from work song and spiritual into the blues. Historical content that exists nowhere the student can reach. |
-| 11 | 4 | Head, solos, head | B | How a jazz performance is built and who signals each change. |
-| 15 | 5 | Jazz drum notation | B | Which line on the staff is which drum. The pattern is the blueprint sheet; the convention is this. |
-| 19 | 7 | Composing the 16-bar blues: melody first | **A** | The four decisions made on purpose: register, rhythm, what repeats, where the phrase stops. This is the framework Part A is written against. |
-| 20 | 7 | Writing the bass and the drum part | **A** | Writing to a player's range, hand position and tempo, with the ranges actually written out. A student composing at home has no one to ask. |
+| 04 | 2 | Roman numerals and the blues scale | **A** | Two halves under one heading each. Function against letter name, why I is home, IV moves away and V pulls back, and why numbers survive a change of key. Then the scale by degree and what a blue note is doing, because a student at home needs the notes on the page. |
+| 05 | 2 | Swing, and riffs transcribed by ear | **A** | Straight against swung, syncopation, and the backbeat, defined so they can be told apart by ear and named on a paper. The transcription method (first note, shape, rhythm), once a B of its own, rides in the clauses. |
+| 06 | 2 | The blues' West African roots, and what it carried | **A** | Call and response, blue notes, and the line from work song and spiritual into the blues. Historical content that exists nowhere the student can reach. |
+| 08 | 3 | Walking bass and jazz drum notation | B | Which line on the staff is which drum. The pattern and the bass rules are blueprint sheets; the drum convention is this. |
+| 10 | 4 | Composing the 16-bar blues: melody first | **A** | The four decisions made on purpose: register, rhythm, what repeats, where the phrase stops. This is the framework Part A is written against. |
+| 11 | 4 | Writing the bass and the drum part | **A** | Writing to a player's range, hand position and tempo, with the ranges actually written out. A student composing at home has no one to ask. |
+| 14 | 5 | Head, solos, head | B | How a jazz performance is built and who signals each change. |
+| 22 | 8 | From the blues to the big band | **A** | Sections, riffs passed between them, the arranger and the head arrangement, the shout chorus, and why swing needed all of it: it was dance music. New on 1 December 2026. |
+| 25 | 9 | Bebop: what changed | **A** | The six changes a listener can hear (group size, tempo, line, harmony, unison head, ride cymbal) and the one behind them: music for listeners rather than dancers. New on 1 December 2026. |
 
 **Guide: #02, the 12-bar blues counted.** The best guide candidate in the year. The input
 already asks a student to count a full chorus alone and mark where IV and V fall, and a cue
-table is the only way that instruction works without the teacher in the room.
+table is the only way that instruction works without the teacher in the room. **#23, swing
+through the elements,** is the next-best candidate and would pass test 2, but Term 2 keeps
+its one guide, and a cue table there would need the recording timed by ear first.
 
-Rejected: 01, 03, 09, 10, 12, 13, 14, 16, 17, 18, 21 to 30. **#12 and #13** are rejected as
-blueprint-sheet work, not because the content does not matter. **#09** is rejected because
-its scales-of-effect idea is carried better at T3 #15, and #08 already holds the context.
+Rejected: 01, 03, 07, 09, 12, 13, 15 to 21, 23, 24, 26 to 30. **#08's walking bass half and
+#09** are rejected as blueprint-sheet work, not because the content does not matter.
+**#24, #27 and #29** are dot-point writing practice, and T1 #11 and T3 #02 already carry
+the dot point itself. **#28's** three excerpts are unseen and are named only in the
+repertoire register, so the page cannot carry them in any block.
 
 ## Term 3: Sounds of Australia
 
@@ -222,3 +234,6 @@ and `worked` yes / `check` no.
 Written as at 18 August 2026: all four guides, 33 of the 35 explains, and all three worked
 blocks (T3 #09, T1 #26 and T4 #10). The explains on T3 #09 and T4 #10 were never owed,
 because both take a worked block instead. Nothing from this list is outstanding.
+
+Added 1 December 2026 with the AT2 move: the explains on T2 #22 and #25, written with the
+nine new listening lessons. Nothing from this list is outstanding.
