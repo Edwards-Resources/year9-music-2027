@@ -186,6 +186,16 @@
      "cues": []
     },
     {
+     "n": 6,
+     "title": "AT1 issued, and the first performance to the room",
+     "cues": [
+      {
+       "id": "y9-2027.term1.g.perform-my-cover",
+       "to": "met_it"
+      }
+     ]
+    },
+    {
      "n": 3,
      "title": "flat.io opens, and the weekly aural routine begins",
      "cues": []
@@ -205,6 +215,16 @@
      ]
     },
     {
+     "n": 9,
+     "title": "Aural routine: metre, beat and the chord change",
+     "cues": [
+      {
+       "id": "y9-2027.term1.w.chord-progression",
+       "to": "hear_it"
+      }
+     ]
+    },
+    {
      "n": 5,
      "title": "Reading a chart, reading a lead sheet",
      "cues": [
@@ -218,16 +238,6 @@
       },
       {
        "id": "y9-2027.term1.g.follow-a-chart",
-       "to": "met_it"
-      }
-     ]
-    },
-    {
-     "n": 6,
-     "title": "AT1 issued, and the first performance to the room",
-     "cues": [
-      {
-       "id": "y9-2027.term1.g.perform-my-cover",
        "to": "met_it"
       }
      ]
@@ -261,16 +271,6 @@
      ]
     },
     {
-     "n": 9,
-     "title": "Aural routine: metre, beat and the chord change",
-     "cues": [
-      {
-       "id": "y9-2027.term1.w.chord-progression",
-       "to": "hear_it"
-      }
-     ]
-    },
-    {
      "n": 10,
      "title": "Cover versus original: the one changed element",
      "cues": [
@@ -285,6 +285,20 @@
       {
        "id": "y9-2027.term1.g.spot-the-change",
        "to": "met_it"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "title": "AT1 repertoire locked, and why this song",
+     "cues": [
+      {
+       "id": "y9-2027.term1.w.arrangement",
+       "to": "met_it"
+      },
+      {
+       "id": "y9-2027.term1.w.cover-version",
+       "to": "explain_it"
       }
      ]
     },
@@ -307,15 +321,15 @@
      ]
     },
     {
-     "n": 12,
-     "title": "AT1 repertoire locked, and why this song",
+     "n": 14,
+     "title": "A cover from outside the anglophone mainstream",
      "cues": [
       {
-       "id": "y9-2027.term1.w.arrangement",
-       "to": "met_it"
+       "id": "y9-2027.term1.g.spot-the-change",
+       "to": "explain_it"
       },
       {
-       "id": "y9-2027.term1.w.cover-version",
+       "id": "y9-2027.term1.w.well-formed-dot-point",
        "to": "explain_it"
       }
      ]
@@ -331,20 +345,6 @@
       {
        "id": "y9-2027.term1.w.dynamics",
        "to": "hear_it"
-      }
-     ]
-    },
-    {
-     "n": 14,
-     "title": "A cover from outside the anglophone mainstream",
-     "cues": [
-      {
-       "id": "y9-2027.term1.g.spot-the-change",
-       "to": "explain_it"
-      },
-      {
-       "id": "y9-2027.term1.w.well-formed-dot-point",
-       "to": "explain_it"
       }
      ]
     },

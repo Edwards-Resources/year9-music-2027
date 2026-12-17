@@ -84,14 +84,16 @@ def term_schedule(term, current_no):
     """The term's lessons grouped by week, for S.schedule. `now` is where the
     class is up to; an assessment lesson says so in words."""
     groups, order = {}, []
-    for l in term["lessons"]:
+    # Taught order is list order, not lesson number: Term 1 takes some lessons out of turn.
+    at = next((i for i, l in enumerate(term["lessons"]) if l["number"] == current_no), None)
+    for i, l in enumerate(term["lessons"]):
         if l["week"] not in groups:
             groups[l["week"]] = []
             order.append(l["week"])
         st = None
         if current_no is not None and l["number"] == current_no:
             st = "now"
-        elif current_no is not None and l["number"] < current_no:
+        elif at is not None and i < at:
             st = "done"
         built = bool(l.get("body"))
         groups[l["week"]].append({
@@ -125,6 +127,18 @@ def lesson_cues(site, course, term, lesson):
                        where=f'lesson {lesson["number"]:02d}')
 
 
+WRITE_WHERE = ("Words go in your exercise book: dot points, tables and your process log. "
+               "Notation goes in flat.io.")
+
+
+def bring_chip(bring):
+    """The process log lives in the exercise book, so the book is the thing to bring."""
+    if bring == "Pens":                     # the aural paper: nothing else comes in
+        return "Bring: Pens"
+    things = [x for x in bring.replace(" and log", "").split(" and ") if x not in ("Process log", "log")]
+    return "Bring: " + ", ".join(things + ["Exercise book"])
+
+
 def lesson_page(site, course, term, lesson, current_no):
     base = site["base"]
     b = lesson["body"]
@@ -136,7 +150,7 @@ def lesson_page(site, course, term, lesson, current_no):
     if b.get("repertoire"):
         meta += f' · {b["repertoire"]}'
     hd = S.head(lesson["title"], kicker=kicker, num=n, meta=meta,
-                chips=[f'Bring: {b["bring"]}'] if b.get("bring") else ())
+                chips=[bring_chip(b["bring"])] if b.get("bring") else ())
     it = S.intent(b["lead"], criteria=b.get("criteria") or (), outcomes=lesson.get("outcomes") or ())
 
     side = ""
@@ -225,7 +239,8 @@ def term_page(site, course, term, current_no, reading_term):
     note = "" if built == len(ls) else f"{built} of {len(ls)} lessons have a page so far."
     sched = S.schedule(term_schedule(term, current_no if live else None), base=base,
                        label="Every lesson", note=note)
-    return S.page(shell_site(site, course), title=term["name"], body=hd + up + plan + wg + at + sched,
+    where = S.section("where", "Where you write", "book", None, f"<p>{S.rich(WRITE_WHERE)}</p>")
+    return S.page(shell_site(site, course), title=term["name"], body=hd + up + where + plan + wg + at + sched,
                   description=f"{term['name']}, lesson by lesson.",
                   crumbs=[("Home", "/"), (term["name"], None)], nav_current=term["id"],
                   extras=blueprint_card(site, term))

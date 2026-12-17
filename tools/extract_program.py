@@ -63,7 +63,7 @@ STRAND_OUTCOMES = {
 }
 
 # Authored fields the extractor must never clobber on a rerun.
-AUTHORED = ("body", "listen", "plot", "bring", "repertoire")
+AUTHORED = ("body", "listen", "plot", "bring", "repertoire", "wall")
 
 
 def cell_paras(tc):
@@ -172,11 +172,16 @@ def extract(term_id, filename):
 
 def merge(existing, fresh):
     """The program is the spine, so its fields win on a rerun. Anything authored
-    into the lesson by hand is carried across untouched."""
-    by_number = {l["number"]: l for l in existing.get("lessons", [])}
+    into the lesson by hand is carried across untouched. Lessons match on title,
+    and an existing lesson keeps its number wherever the program puts it, because
+    Canvas frames point at the numbers."""
+    by_title = {l["title"]: l for l in existing.get("lessons", [])}
     out = []
     for l in fresh:
-        old = by_number.get(l["number"], {})
+        old = by_title.get(l["title"], {})
+        if by_title and not old:
+            raise SystemExit(f"{l['title']!r} is not a lesson on the site. Rename it there first.")
+        l["number"] = old.get("number", l["number"])
         for k in AUTHORED:
             if k in old:
                 l[k] = old[k]
@@ -195,7 +200,7 @@ def main():
         term["lessons"] = merge(term, fresh)
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding="utf-8") as f:
-            json.dump(term, f, ensure_ascii=False, indent=2)
+            json.dump(term, f, ensure_ascii=False, indent=1)
             f.write("\n")
         authored = sum(1 for l in term["lessons"] if l.get("body"))
         weeks = sorted({l["week"] for l in term["lessons"] if l["week"]})

@@ -148,7 +148,7 @@
  "lessons": [
   {
    "number": 1,
-   "week": 1,
+   "week": 2,
    "title": "The room becomes a band",
    "contentCode": "P7",
    "contentPoint": "Ensemble role, function and balance",
@@ -186,7 +186,7 @@
      },
      {
       "kind": "On your own",
-      "text": "Write down which role you are carrying and who else in the room is carrying it. Those are the people you listen to first."
+      "text": "In your book, write down which role you are carrying and who else in the room is carrying it. Those are the people you listen to first."
      }
     ],
     "criteria": [
@@ -217,7 +217,7 @@
   },
   {
    "number": 2,
-   "week": 1,
+   "week": 2,
    "title": "Safe practice, set-up and pack-down",
    "contentCode": "P12",
    "contentPoint": "Safe vocal and instrumental practices",
@@ -280,8 +280,74 @@
    }
   },
   {
+   "number": 6,
+   "week": 2,
+   "title": "AT1 issued, and the first performance to the room",
+   "contentCode": "P1",
+   "contentPoint": "Singing with melodic and harmonic awareness",
+   "assessmentEvent": false,
+   "outcomes": [
+    "MU5-PER-01",
+    "MU5-PER-02"
+   ],
+   "intention": "We are learning what AT1 asks for and starting to perform to the room.",
+   "criteria": [
+    "I can perform a short piece to the class and say what I would fix next time."
+   ],
+   "steps": [
+    "Assessment Task 1 issued: a performance of a chosen cover, solo or ensemble, due Week 8. The notification and criteria are read together and the criteria language is used from here on.",
+    "The performance cycle opens. Every student plays or sings something short to the room this lesson, unmarked.",
+    "Whole-class singing with the band, attending to tuning against the harmony."
+   ],
+   "resources": [
+    "AT1 notification and marking criteria.",
+    "Class repertoire."
+   ],
+   "enduring": "Performing to the room is a routine, so that the assessment is not the first time.",
+   "body": {
+    "lead": "We are learning what AT1 asks for and starting to perform to the room.",
+    "repertoire": "Popular music",
+    "bring": "Your instrument",
+    "plot": "band",
+    "clauses": [
+     {
+      "kind": "In the room",
+      "text": "AT1 is issued today. You perform a cover in Week 8, on your own or in a group. We read the notification and the criteria together, and from now on we use the words in them."
+     },
+     {
+      "kind": "In the room",
+      "text": "The performance cycle starts today. Everybody plays or sings something short to the class. It's not marked, and everyone has to do it."
+     },
+     {
+      "kind": "With the band",
+      "text": "The whole class sings with the band behind it. Listen for whether you're in tune with the harmony as well as with yourself."
+     }
+    ],
+    "criteria": [
+     "I can perform something short to the class.",
+     "I can say one thing I would fix next time."
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "AT1 notification and marking criteria"
+     },
+     {
+      "n": "R2",
+      "text": "Class repertoire"
+     }
+    ]
+   },
+   "wall": [
+    {
+     "item": "perform-my-cover",
+     "to": "met_it"
+    }
+   ]
+  },
+  {
    "number": 3,
-   "week": 1,
+   "week": 3,
    "title": "flat.io opens, and the weekly aural routine begins",
    "contentCode": "L19",
    "contentPoint": "Aurally identifying the elements",
@@ -295,7 +361,7 @@
     "I can hear the metre of an excerpt and write it down correctly."
    ],
    "steps": [
-    "Students log in to flat.io and set up the class notebook. Nothing is composed: this is where bookwork lives.",
+    "Students log in to flat.io and set up the class notebook. Nothing is composed: this is where notation and aural work live.",
     "The weekly aural routine starts and does not stop for the rest of the year. Ten minutes: metre, beat and pulse, identified by ear and written up.",
     "Note entry drill: pitches placed on the stave from dictation, checked against the answer."
    ],
@@ -310,7 +376,7 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "We open flat.io today and set up the class notebook. You won't compose anything in it yet. It's where your bookwork lives for the rest of the year."
+      "text": "We open flat.io today and set up the class notebook. You won't compose anything in it yet. It's where your notation and aural work live for the rest of the year. Anything you write in words goes in your exercise book."
      },
      {
       "kind": "In the room",
@@ -339,7 +405,7 @@
   },
   {
    "number": 4,
-   "week": 2,
+   "week": 3,
    "title": "The four-chord loop, heard then played",
    "contentCode": "L6",
    "contentPoint": "Identifying, singing or playing patterns",
@@ -500,8 +566,73 @@
    ]
   },
   {
+   "number": 9,
+   "week": 3,
+   "title": "Aural routine: metre, beat and the chord change",
+   "contentCode": "L6",
+   "contentPoint": "Identifying, singing or playing patterns",
+   "assessmentEvent": false,
+   "outcomes": [
+    "MU5-LIS-01",
+    "MU5-LIS-02"
+   ],
+   "intention": "We are learning to hear where harmony changes and to write down what we hear.",
+   "criteria": [
+    "I can mark the beat a chord changes on and notate a two-bar rhythm."
+   ],
+   "steps": [
+    "Aural routine: identifying where the chord changes fall against the beat.",
+    "Rhythmic dictation of a two-bar pattern from the class repertoire, written into flat.io.",
+    "Students sing back a four-note melodic pattern and then play it."
+   ],
+   "resources": [
+    "flat.io aural notebook.",
+    "Aural routine sheet 3."
+   ],
+   "enduring": "The ear is trained by naming what it already hears.",
+   "body": {
+    "lead": "We are learning to hear where the harmony changes and to write down what we hear.",
+    "repertoire": "Popular music",
+    "bring": "Headphones",
+    "clauses": [
+     {
+      "kind": "In the room",
+      "text": "This is the aural routine again. We find which beat each chord change falls on, but we don't name the chords yet."
+     },
+     {
+      "kind": "In flat.io",
+      "text": "Write a two-bar rhythm from the class repertoire into your aural notebook, from dictation."
+     },
+     {
+      "kind": "On your own",
+      "text": "Sing back a four-note pattern, then play it. Singing it first makes it easier to play."
+     }
+    ],
+    "criteria": [
+     "I can mark the beat a chord changes on.",
+     "I can notate a two-bar rhythm from dictation."
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "flat.io aural notebook"
+     },
+     {
+      "n": "R2",
+      "text": "Aural routine sheet 3"
+     }
+    ]
+   },
+   "wall": [
+    {
+     "item": "Chord progression",
+     "to": "hear_it"
+    }
+   ]
+  },
+  {
    "number": 5,
-   "week": 2,
+   "week": 3,
    "title": "Reading a chart, reading a lead sheet",
    "contentCode": "P4",
    "contentPoint": "Performing from a range of scores",
@@ -598,74 +729,8 @@
    ]
   },
   {
-   "number": 6,
-   "week": 2,
-   "title": "AT1 issued, and the first performance to the room",
-   "contentCode": "P1",
-   "contentPoint": "Singing with melodic and harmonic awareness",
-   "assessmentEvent": false,
-   "outcomes": [
-    "MU5-PER-01",
-    "MU5-PER-02"
-   ],
-   "intention": "We are learning what AT1 asks for and starting to perform to the room.",
-   "criteria": [
-    "I can perform a short piece to the class and say what I would fix next time."
-   ],
-   "steps": [
-    "Assessment Task 1 issued: a performance of a chosen cover, solo or ensemble, due Week 8. The notification and criteria are read together and the criteria language is used from here on.",
-    "The performance cycle opens. Every student plays or sings something short to the room this lesson, unmarked.",
-    "Whole-class singing with the band, attending to tuning against the harmony."
-   ],
-   "resources": [
-    "AT1 notification and marking criteria.",
-    "Class repertoire."
-   ],
-   "enduring": "Performing to the room is a routine, so that the assessment is not the first time.",
-   "body": {
-    "lead": "We are learning what AT1 asks for and starting to perform to the room.",
-    "repertoire": "Popular music",
-    "bring": "Your instrument",
-    "plot": "band",
-    "clauses": [
-     {
-      "kind": "In the room",
-      "text": "AT1 is issued today. You perform a cover in Week 8, on your own or in a group. We read the notification and the criteria together, and from now on we use the words in them."
-     },
-     {
-      "kind": "In the room",
-      "text": "The performance cycle starts today. Everybody plays or sings something short to the class. It's not marked, and everyone has to do it."
-     },
-     {
-      "kind": "With the band",
-      "text": "The whole class sings with the band behind it. Listen for whether you're in tune with the harmony as well as with yourself."
-     }
-    ],
-    "criteria": [
-     "I can perform something short to the class.",
-     "I can say one thing I would fix next time."
-    ],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "AT1 notification and marking criteria"
-     },
-     {
-      "n": "R2",
-      "text": "Class repertoire"
-     }
-    ]
-   },
-   "wall": [
-    {
-     "item": "perform-my-cover",
-     "to": "met_it"
-    }
-   ]
-  },
-  {
    "number": 7,
-   "week": 3,
+   "week": 4,
    "title": "Balance in the room",
    "contentCode": "P7",
    "contentPoint": "Ensemble role, function and balance",
@@ -744,7 +809,7 @@
   },
   {
    "number": 8,
-   "week": 3,
+   "week": 4,
    "title": "Singing the top line, playing the parts",
    "contentCode": "P1",
    "contentPoint": "Singing with melodic and harmonic awareness",
@@ -809,71 +874,6 @@
    ]
   },
   {
-   "number": 9,
-   "week": 3,
-   "title": "Aural routine: metre, beat and the chord change",
-   "contentCode": "L6",
-   "contentPoint": "Identifying, singing or playing patterns",
-   "assessmentEvent": false,
-   "outcomes": [
-    "MU5-LIS-01",
-    "MU5-LIS-02"
-   ],
-   "intention": "We are learning to hear where harmony changes and to write down what we hear.",
-   "criteria": [
-    "I can mark the beat a chord changes on and notate a two-bar rhythm."
-   ],
-   "steps": [
-    "Aural routine, week 3: identifying where the chord changes fall against the beat.",
-    "Rhythmic dictation of a two-bar pattern from the class repertoire, written into flat.io.",
-    "Students sing back a four-note melodic pattern and then play it."
-   ],
-   "resources": [
-    "flat.io aural notebook.",
-    "Aural routine sheet 3."
-   ],
-   "enduring": "The ear is trained by naming what it already hears.",
-   "body": {
-    "lead": "We are learning to hear where the harmony changes and to write down what we hear.",
-    "repertoire": "Popular music",
-    "bring": "Headphones",
-    "clauses": [
-     {
-      "kind": "In the room",
-      "text": "This is week 3 of the aural routine. We find which beat each chord change falls on, but we don't name the chords yet."
-     },
-     {
-      "kind": "In flat.io",
-      "text": "Write a two-bar rhythm from the class repertoire into your aural notebook, from dictation."
-     },
-     {
-      "kind": "On your own",
-      "text": "Sing back a four-note pattern, then play it. Singing it first makes it easier to play."
-     }
-    ],
-    "criteria": [
-     "I can mark the beat a chord changes on.",
-     "I can notate a two-bar rhythm from dictation."
-    ],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "flat.io aural notebook"
-     },
-     {
-      "n": "R2",
-      "text": "Aural routine sheet 3"
-     }
-    ]
-   },
-   "wall": [
-    {
-     "item": "Chord progression",
-     "to": "hear_it"
-    }
-   ]
-  },
-  {
    "number": 10,
    "week": 4,
    "title": "Cover versus original: the one changed element",
@@ -913,7 +913,7 @@
      },
      {
       "kind": "On your own",
-      "text": "Fill in the class comparison table for both pairs. Write the changed element as a full sentence."
+      "text": "Copy the class comparison table into your book and fill it in for both pairs. Write the changed element as a full sentence."
      }
     ],
     "criteria": [
@@ -947,8 +947,77 @@
    ]
   },
   {
-   "number": 11,
+   "number": 12,
    "week": 4,
+   "title": "AT1 repertoire locked, and why this song",
+   "contentCode": "P14",
+   "contentPoint": "Interpreting a range of genres and styles",
+   "assessmentEvent": false,
+   "outcomes": [
+    "MU5-PER-01",
+    "MU5-PER-02"
+   ],
+   "intention": "We are learning that a performance is an interpretation made for an audience.",
+   "criteria": [
+    "I can explain why I chose this song and what I want the audience to hear."
+   ],
+   "steps": [
+    "AT1 repertoire locked. Each student or group states the song, the version and the parts.",
+    "The same song discussed from three positions: what the composer wrote, what the performer decided, and what the audience receives.",
+    "Interpretation as a decision: two performances of one piece in different genres, and what each is for."
+   ],
+   "resources": [
+    "AT1 repertoire form.",
+    "Interpretation listening set."
+   ],
+   "enduring": "Composer, performer and audience are three different positions on the same work.",
+   "body": {
+    "lead": "We are learning that a performance is an interpretation made for an audience.",
+    "repertoire": "Popular music",
+    "bring": "Headphones",
+    "clauses": [
+     {
+      "kind": "In the room",
+      "text": "Your AT1 repertoire is locked in today. Tell me the song, which version, and who's playing what. After today it doesn't change."
+     },
+     {
+      "kind": "In the room",
+      "text": "We talk about one song from three points of view. What did the writer put down, what did the performer decide, and what does the audience hear?"
+     },
+     {
+      "kind": "On your own",
+      "text": "In your book, write why you chose this song and what you want the room to hear in it. I'll hold you to that in Week 8."
+     }
+    ],
+    "criteria": [
+     "I can explain why I chose this song.",
+     "I can say what I want the audience to hear."
+    ],
+    "patched": [
+     {
+      "n": "R1",
+      "text": "AT1 repertoire form"
+     },
+     {
+      "n": "R2",
+      "text": "Interpretation listening set"
+     }
+    ]
+   },
+   "wall": [
+    {
+     "item": "Arrangement",
+     "to": "met_it"
+    },
+    {
+     "item": "Cover version",
+     "to": "explain_it"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "week": 5,
    "title": "ALARM and the well-formed dot point",
    "contentCode": "L7",
    "contentPoint": "Written, verbal and multimodal analysis",
@@ -987,7 +1056,7 @@
      },
      {
       "kind": "In pairs",
-      "text": "Write three dot points on one comparison. Then swap and mark each other's against the model."
+      "text": "In your book, write three dot points on one comparison. Then swap and mark each other's against the model."
      }
     ],
     "criteria": [
@@ -1049,70 +1118,73 @@
    ]
   },
   {
-   "number": 12,
-   "week": 4,
-   "title": "AT1 repertoire locked, and why this song",
-   "contentCode": "P14",
-   "contentPoint": "Interpreting a range of genres and styles",
+   "number": 14,
+   "week": 5,
+   "title": "A cover from outside the anglophone mainstream",
+   "contentCode": "L16",
+   "contentPoint": "Aesthetic qualities across styles",
    "assessmentEvent": false,
    "outcomes": [
-    "MU5-PER-01",
-    "MU5-PER-02"
+    "MU5-LIS-01",
+    "MU5-LIS-02"
    ],
-   "intention": "We are learning that a performance is an interpretation made for an audience.",
+   "intention": "We are learning that different musical cultures value different qualities.",
    "criteria": [
-    "I can explain why I chose this song and what I want the audience to hear."
+    "I can describe what this style values and compare it with what I expected."
    ],
    "steps": [
-    "AT1 repertoire locked. Each student or group states the song, the version and the parts.",
-    "The same song discussed from three positions: what the composer wrote, what the performer decided, and what the audience receives.",
-    "Interpretation as a decision: two performances of one piece in different genres, and what each is for."
+    "One cover studied from outside the anglophone mainstream, chosen from the register. The global music culture area is first met here.",
+    "What is aesthetically valued in this style, and how that differs from what the class assumed.",
+    "Written comparison of the two aesthetics, one dot point each."
    ],
    "resources": [
-    "AT1 repertoire form.",
-    "Interpretation listening set."
+    "Global music culture listening set from the repertoire register."
    ],
-   "enduring": "Composer, performer and audience are three different positions on the same work.",
+   "enduring": "Aesthetic judgement is cultural, and naming that is part of listening well.",
    "body": {
-    "lead": "We are learning that a performance is an interpretation made for an audience.",
-    "repertoire": "Popular music",
+    "lead": "We are learning that different musical cultures value different qualities.",
+    "repertoire": "Global music culture",
     "bring": "Headphones",
     "clauses": [
      {
       "kind": "In the room",
-      "text": "Your AT1 repertoire is locked in today. Tell me the song, which version, and who's playing what. After today it doesn't change."
+      "text": "We listen to one cover from outside the English-speaking mainstream. It's Angélique Kidjo's version of Once in a Lifetime, a song the Talking Heads recorded first. This starts the global music culture area for the year."
      },
      {
       "kind": "In the room",
-      "text": "We talk about one song from three points of view. What did the writer put down, what did the performer decide, and what does the audience hear?"
+      "text": "What does this style value, and how is that different from what you thought this kind of music was for? Name the difference without ranking them."
      },
      {
       "kind": "On your own",
-      "text": "Write why you chose this song and what you want the room to hear in it. I'll hold you to that in Week 8."
+      "text": "In your book, write two dot points, one on what each style values. Leave out which one you prefer."
      }
     ],
     "criteria": [
-     "I can explain why I chose this song.",
-     "I can say what I want the audience to hear."
+     "I can describe what this style values.",
+     "I can compare it with what I expected to hear."
+    ],
+    "listen": [
+     {
+      "title": "Once in a Lifetime",
+      "artist": "Angélique Kidjo",
+      "meta": "Kidjo, 2018",
+      "embed": "zvHorNgDxE4"
+     }
     ],
     "patched": [
      {
       "n": "R1",
-      "text": "AT1 repertoire form"
-     },
-     {
-      "n": "R2",
-      "text": "Interpretation listening set"
+      "text": "Global music culture listening set"
      }
     ]
    },
    "wall": [
     {
-     "item": "Arrangement",
-     "to": "met_it"
+     "item": "spot-the-change",
+     "to": "explain_it"
     },
     {
-     "item": "Cover version",
+     "item": "Well-formed dot point",
      "to": "explain_it"
     }
    ]
@@ -1183,78 +1255,6 @@
     {
      "item": "Dynamics",
      "to": "hear_it"
-    }
-   ]
-  },
-  {
-   "number": 14,
-   "week": 5,
-   "title": "A cover from outside the anglophone mainstream",
-   "contentCode": "L16",
-   "contentPoint": "Aesthetic qualities across styles",
-   "assessmentEvent": false,
-   "outcomes": [
-    "MU5-LIS-01",
-    "MU5-LIS-02"
-   ],
-   "intention": "We are learning that different musical cultures value different qualities.",
-   "criteria": [
-    "I can describe what this style values and compare it with what I expected."
-   ],
-   "steps": [
-    "One cover studied from outside the anglophone mainstream, chosen from the register. The global music culture area is first met here.",
-    "What is aesthetically valued in this style, and how that differs from what the class assumed.",
-    "Written comparison of the two aesthetics, one dot point each."
-   ],
-   "resources": [
-    "Global music culture listening set from the repertoire register."
-   ],
-   "enduring": "Aesthetic judgement is cultural, and naming that is part of listening well.",
-   "body": {
-    "lead": "We are learning that different musical cultures value different qualities.",
-    "repertoire": "Global music culture",
-    "bring": "Headphones",
-    "clauses": [
-     {
-      "kind": "In the room",
-      "text": "We listen to one cover from outside the English-speaking mainstream. It's Angélique Kidjo's version of Once in a Lifetime, a song the Talking Heads recorded first. This starts the global music culture area for the year."
-     },
-     {
-      "kind": "In the room",
-      "text": "What does this style value, and how is that different from what you thought this kind of music was for? Name the difference without ranking them."
-     },
-     {
-      "kind": "On your own",
-      "text": "Write one dot point comparing the two aesthetics. Leave out which one you prefer."
-     }
-    ],
-    "criteria": [
-     "I can describe what this style values.",
-     "I can compare it with what I expected to hear."
-    ],
-    "listen": [
-     {
-      "title": "Once in a Lifetime",
-      "artist": "Angélique Kidjo",
-      "meta": "Kidjo, 2018",
-      "embed": "zvHorNgDxE4"
-     }
-    ],
-    "patched": [
-     {
-      "n": "R1",
-      "text": "Global music culture listening set"
-     }
-    ]
-   },
-   "wall": [
-    {
-     "item": "spot-the-change",
-     "to": "explain_it"
-    },
-    {
-     "item": "Well-formed dot point",
-     "to": "explain_it"
     }
    ]
   },
@@ -1461,7 +1461,7 @@
      },
      {
       "kind": "On your own",
-      "text": "Write two dot points about what you can hear on your own recording. Leave out how it felt to play."
+      "text": "In your book, write two dot points about what you can hear on your own recording. Leave out how it felt to play."
      }
     ],
     "criteria": [
@@ -1532,7 +1532,7 @@
      },
      {
       "kind": "On your own",
-      "text": "Watch yourself back and write one technical target for the fortnight. Make it specific enough to check."
+      "text": "Watch yourself back and write one technical target for the fortnight in your book. Make it specific enough to check."
      }
     ],
     "criteria": [
@@ -1675,7 +1675,7 @@
      },
      {
       "kind": "On your own",
-      "text": "Check your own group's recording against the protocols and write down what would have to happen before it could be posted anywhere."
+      "text": "Check your own group's recording against the protocols and write down in your book what would have to happen before it could be posted anywhere."
      }
     ],
     "criteria": [
@@ -2041,7 +2041,7 @@
      },
      {
       "kind": "On your own",
-      "text": "Map the structure of your own AT1 song and mark what changes at each boundary."
+      "text": "In your book, map the structure of your own AT1 song and mark what changes at each boundary."
      }
     ],
     "criteria": [
@@ -2113,7 +2113,8 @@
     "Students experiment with two openings for their song and log both."
    ],
    "resources": [
-    "Process log template in flat.io or the class book."
+    "Process log template.",
+    "Exercise book."
    ],
    "enduring": "The record of how a work was made is evidence in its own right.",
    "body": {
@@ -2122,7 +2123,7 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The process log starts today and runs to the end of Year 9. Write a few sentences for each draft about what you tried, what changed and what you kept."
+      "text": "The process log starts today and runs to the end of Year 9. Keep it in your exercise book. Write a few sentences for each draft about what you tried, what changed and what you kept."
      },
      {
       "kind": "In the room",
@@ -2140,7 +2141,7 @@
     "patched": [
      {
       "n": "R1",
-      "text": "Process log template in flat.io or the class book"
+      "text": "Process log template"
      }
     ],
     "worked": {
