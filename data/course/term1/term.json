@@ -367,7 +367,7 @@
      },
      {
       "kind": "With the band",
-      "text": "The whole class sings with the band behind it. Listen for whether you're in tune with the harmony as well as with yourself."
+      "text": "The whole class sings Stand By Me with the band behind it. The chords are C, A minor, F and G, the same four shapes as the Lesson 1 loop in a different order: two bars of C, two of A minor, one of F, one of G, then two of C. Listen for whether you're in tune with the harmony as well as with yourself."
      }
     ],
     "criteria": [
@@ -381,7 +381,15 @@
      },
      {
       "n": "R2",
-      "text": "Class repertoire"
+      "text": "Stand By Me words and chords, printed"
+     }
+    ],
+    "listen": [
+     {
+      "title": "Stand By Me",
+      "artist": "Ben E. King",
+      "meta": "Ben E. King, 1961",
+      "embed": "TJx9E-rUqhg"
      }
     ]
    },
@@ -718,7 +726,7 @@
      },
      {
       "kind": "On your own",
-      "text": "Follow a full lead sheet while the recording plays, and mark the bar where you lost your place. That bar is the one to practise."
+      "text": "Follow the Stand By Me lead sheet while the recording plays, and mark the bar where you lost your place. That bar is the one to practise."
      }
     ],
     "criteria": [
@@ -732,7 +740,7 @@
      },
      {
       "n": "R2",
-      "text": "Printed lead sheets for the class repertoire"
+      "text": "Stand By Me lead sheet, printed"
      }
     ],
     "explain": {
@@ -758,7 +766,15 @@
        "p": "You usually lose your place in the same spot each time. So the fix is to look one bar earlier at the turn you keep missing."
       }
      ]
-    }
+    },
+    "listen": [
+     {
+      "title": "Stand By Me",
+      "artist": "Ben E. King",
+      "meta": "Ben E. King, 1961",
+      "embed": "TJx9E-rUqhg"
+     }
+    ]
    },
    "wall": [
     {
@@ -808,11 +824,11 @@
     "clauses": [
      {
       "kind": "With the band",
-      "text": "We play the class piece three times, once too loud, once with the melody buried and once balanced. You name the difference yourself."
+      "text": "We play Stand By Me three times, once too loud, once with the melody buried and once balanced. You name the difference yourself."
      },
      {
       "kind": "With the band",
-      "text": "Build the class piece up one section at a time: drums, then bass, then chords, then the melody. As each section comes in, say what job it does: rhythmic, harmonic or melodic. Then drop one section at a time while the rest keep playing, and say what the song lost."
+      "text": "Build Stand By Me up one section at a time: drums, then bass, then chords, then the melody. As each section comes in, say what job it does: rhythmic, harmonic or melodic. Then drop one section at a time while the rest keep playing, and say what the song lost."
      },
      {
       "kind": "In the room",
@@ -887,11 +903,11 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "The whole class sings the melody with the harmony underneath. Listen for the places where the harmony pulls the tune somewhere you didn't expect."
+      "text": "The whole class sings the melody of Stand By Me with the harmony underneath. Listen for the places where the harmony pulls the tune somewhere you didn't expect."
      },
      {
       "kind": "In pairs",
-      "text": "We take a short section in two parts. Hearing the other line against yours is how you learn to hear harmony."
+      "text": "We take the chorus in two parts. One group sings the tune and the other answers with \"stand by me\". Hearing the other line against yours is how you learn to hear harmony."
      },
      {
       "kind": "On your own",
@@ -909,7 +925,7 @@
      },
      {
       "n": "R2",
-      "text": "Class repertoire in two parts"
+      "text": "Stand By Me chorus in two parts"
      }
     ]
    },
@@ -1338,7 +1354,7 @@
     "clauses": [
      {
       "kind": "With the band",
-      "text": "Play one section twice and change a single element each time. You're analysing it from the inside, as the player making the change."
+      "text": "Play one section of Stand By Me twice and change a single element each time. You're analysing it from the inside, as the player making the change."
      },
      {
       "kind": "In the room",
@@ -1356,7 +1372,7 @@
     "patched": [
      {
       "n": "R1",
-      "text": "Class repertoire"
+      "text": "Stand By Me words and chords"
      },
      {
       "n": "R2",
