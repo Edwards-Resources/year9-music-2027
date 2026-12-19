@@ -911,12 +911,12 @@
      },
      {
       "kind": "On your own",
-      "text": "Write into your log which conventions your own cue will borrow, and what you expect each one to do for it."
+      "text": "In your log, name the conventions your AT4 cue borrowed. Then name one a second version could borrow instead, and what it would do for the cue."
      }
     ],
     "criteria": [
-     "I can name the conventions my cue borrows.",
-     "I can say why I am borrowing each one."
+     "I can name the conventions my cue borrowed.",
+     "I can say what a second version could borrow instead, and why."
     ],
     "listen": [
      {
@@ -1124,10 +1124,14 @@
    ],
    "enduring": "Writing in layers is writing several versions of the same music at once.",
    "body": {
-    "lead": "We are learning to write layers that work in more than one combination.",
+    "lead": "We are learning to use feedback and to write layers that work in more than one combination.",
     "repertoire": "Popular music",
     "bring": "Headphones",
     "clauses": [
+     {
+      "kind": "On your own",
+      "text": "Your AT4 cue comes back today with feedback. Read it against the criteria and pick one thing it names to work on while you build your layers."
+     },
      {
       "kind": "In the room",
       "text": "If you're doing the game brief, you build layers that can be switched on and off. If you're doing the film brief, you build a texture that thins and thickens with the scene. It's the same skill either way."
@@ -1142,16 +1146,20 @@
      }
     ],
     "criteria": [
-     "I can build layers that still work when one is removed.",
-     "I can test the combinations instead of assuming they work."
+     "I can choose one thing from my feedback and work on it.",
+     "I can build layers that still work when one is removed."
     ],
     "patched": [
      {
       "n": "R1",
-      "text": "flat.io"
+      "text": "Your marked AT4"
      },
      {
       "n": "R2",
+      "text": "flat.io"
+     },
+     {
+      "n": "R3",
       "text": "Export and playback"
      }
     ]
