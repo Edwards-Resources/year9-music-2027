@@ -622,11 +622,201 @@ def bp_walking_bass():
     return "".join(o)
 
 
+
+# ------------------------------------------------- Term 1's three sheets
+# Room paperwork rather than chart paperwork: the cards a player holds, the
+# routine on the wall and the set-up map. Same frame, ink and lettering as the
+# Term 2 sheets.
+
+BPW3, BPH3 = 900, 430
+BPW4, BPH4 = 900, 250
+BPW5, BPH5 = 900, 370
+
+
+def _bptext(x, y, text, size=12, bold=False, fill=None, anchor="start"):
+    w = ' font-weight="700"' if bold else ""
+    return (f'<text x="{x}" y="{y}" fill="{fill or BP_INK}" '
+            f'font-family="Atkinson Hyperlegible, sans-serif" font-size="{size}"{w} '
+            f'text-anchor="{anchor}">{text}</text>')
+
+
+ROLE_CARDS = [
+    ("MELODY", ["Voices, and keys", "right hand"],
+     ["E, D, C, C", "one long note a bar", "sung on “oo”"],
+     ["The harmony, so you", "stay in tune"]),
+    ("HARMONY", ["Guitars and keys"],
+     ["C, G, Am, F", "four strums a bar", "guitar F: play Fmaj7"],
+     ["The bass, for the", "chord change"]),
+    ("BASS", ["Bass guitar, and keys", "left hand"],
+     ["C, G, A, F", "the root note on", "every beat"],
+     ["The kick drum"]),
+    ("GROOVE", ["Drums, shakers and", "body percussion"],
+     ["Kick on 1 and 3", "snare on 2 and 4", "hi-hat: eight a bar"],
+     ["The bass, so you", "lock together"]),
+]
+
+
+def bp_role_cards():
+    """The loop across the top, then one card per role. The loop is drawn
+    once, above all four, because the whole room is playing the same four
+    bars and the cards only differ in what each role does with them."""
+    left, right = 60, 840
+    o = [_bpframe(BPW3, BPH3, "ROLE CARDS"),
+         _bphead(left, right, "One loop in C, four roles", "4/4 · one chord a bar · about 80 bpm")]
+    y = 104
+    barw = (right - left) / 4
+    o.append(f'<line x1="{left}" y1="{y}" x2="{right}" y2="{y}" stroke="{BP_INK}" stroke-width="1"/>')
+    for i, (ch, rn) in enumerate([("C", "I"), ("G", "V"), ("Am", "vi"), ("F", "IV")]):
+        bx = left + barw * i
+        o.append(f'<line x1="{bx:.1f}" y1="{y - 16}" x2="{bx:.1f}" y2="{y + 16}" '
+                 f'stroke="{BP_INK}" stroke-width="1"/>')
+        o.append(_bptext(bx + barw / 2, y - 22, ch, size=18, bold=True, anchor="middle"))
+        o.append(_bptext(bx + barw / 2, y + 30, rn, size=11, fill=BP_DIM, anchor="middle"))
+    # a repeat sign at the end: the loop goes round
+    o.append(f'<line x1="{right - 6}" y1="{y - 16}" x2="{right - 6}" y2="{y + 16}" '
+             f'stroke="{BP_INK}" stroke-width="1"/>'
+             f'<line x1="{right}" y1="{y - 16}" x2="{right}" y2="{y + 16}" '
+             f'stroke="{BP_INK}" stroke-width="3"/>'
+             f'<circle cx="{right - 14}" cy="{y - 6}" r="2.2" fill="{BP_INK}"/>'
+             f'<circle cx="{right - 14}" cy="{y + 6}" r="2.2" fill="{BP_INK}"/>')
+    top, h, w, gap = 160, 246, 180, 20
+    for k, (role, who, play, listen) in enumerate(ROLE_CARDS):
+        x = left + k * (w + gap)
+        o.append(f'<rect x="{x}" y="{top}" width="{w}" height="{h}" fill="none" '
+                 f'stroke="{BP_INK}" stroke-width="1"/>'
+                 f'<line x1="{x}" y1="{top + h}" x2="{x + w}" y2="{top + h}" '
+                 f'stroke="{BP_INK}" stroke-width="4"/>')
+        o.append(_bptext(x + 14, top + 28, role, size=14, bold=True))
+        yy = top + 56
+        for label, lines in (("WHO", who), ("PLAY", play), ("LISTEN TO", listen)):
+            o.append(_bplbl(x + 14, yy, label, anchor="start", size=9))
+            for ln in lines:
+                yy += 17
+                o.append(_bptext(x + 14, yy, ln, size=12))
+            yy += 26
+    return "".join(o)
+
+
+WARM_UP = [
+    ("0:00", "STAND", ["Feet apart", "knees soft", "shoulders down"]),
+    ("0:30", "BREATHE", ["In for 4", "hiss out for 8", "three times"]),
+    ("1:30", "SIREN", ["Lip trill or “ng”", "low to high", "and back down"]),
+    ("2:30", "SING", ["Hum 5 4 3 2 1", "then sing “mah”", "start a bit higher"]),
+    ("3:30", "HANDS", ["Shake out", "stretch fingers", "circle wrists"]),
+    ("4:00", "PLAY", ["Your part slowly", "then at tempo"]),
+]
+
+
+def bp_warm_up():
+    """Six steps on a five-minute ruler. Voice first, then hands, then the
+    instrument, so a player never picks up cold."""
+    left, right = 60, 840
+    o = [_bpframe(BPW4, BPH4, "WARM-UP"),
+         _bphead(left, right, "Warm-up, voice then hands", "five minutes · every lesson · no one leads it")]
+    n = len(WARM_UP)
+    colw = (right - left) / n
+    y = 92
+    o.append(f'<line x1="{left}" y1="{y}" x2="{right}" y2="{y}" stroke="{BP_INK}" stroke-width="1"/>')
+    for i, (t, name, lines) in enumerate(WARM_UP):
+        x = left + colw * i
+        o.append(f'<line x1="{x:.1f}" y1="{y - 6}" x2="{x:.1f}" y2="{y + 6}" '
+                 f'stroke="{BP_INK}" stroke-width="1"/>')
+        o.append(_bptext(x + 4, y - 10, t, size=10, fill=BP_DIM))
+        bx, bw = x + 6, colw - 12
+        o.append(f'<rect x="{bx:.1f}" y="{y + 20}" width="{bw:.1f}" height="118" fill="none" '
+                 f'stroke="{BP_INK}" stroke-width="1"/>')
+        o.append(_bptag(bx + 8, y + 30, i + 1))
+        o.append(_bptext(bx + 34, y + 43, name, size=12, bold=True))
+        for j, ln in enumerate(lines):
+            o.append(_bptext(bx + 8, y + 72 + j * 18, ln, size=11))
+    o.append(f'<line x1="{right}" y1="{y - 6}" x2="{right}" y2="{y + 6}" '
+             f'stroke="{BP_INK}" stroke-width="1"/>')
+    o.append(_bptext(right - 4, y - 10, "5:00", size=10, fill=BP_DIM, anchor="end"))
+    return "".join(o)
+
+
+SET_UP = ["Amps and PA in, off, at zero", "Cables along the back wall",
+          "Instruments out, cases to rack", "Plug in, switch on, volume up",
+          "Tune", "Mics on stands, PA up last"]
+PACK_DOWN = ["PA and amp volumes to zero", "Switch off, then unplug",
+             "Coil cables over-under", "Instruments back in the rack",
+             "Stands folded, mics away", "Chairs back, power boards off"]
+
+
+def bp_set_up():
+    """The band corner as a plan, with the set-up order beside it and the
+    pack-down order under that. The plan shows where things go relative to
+    each other, not one room's walls: the stage plot's positions, the cable
+    run along the back and a walkway nothing crosses."""
+    o = [_bpframe(BPW5, BPH5, "SET-UP"),
+         _bphead(60, 840, "Set-up and pack-down", "the same order every lesson")]
+    st = f'fill="none" stroke="{BP_INK}" stroke-width="1"'
+    rx, ry, rw, rh = 60, 78, 470, 270
+    o.append(f'<rect x="{rx}" y="{ry}" width="{rw}" height="{rh}" {st}/>')
+    # back wall: power boards and the cable run, dashed
+    o.append(f'<line x1="{rx}" y1="{ry}" x2="{rx + rw}" y2="{ry}" stroke="{BP_INK}" stroke-width="4"/>')
+    for px in (150, 300, 450):
+        o.append(f'<rect x="{px}" y="{ry + 6}" width="26" height="9" fill="{BP_INK}"/>')
+    o.append(f'<path d="M{rx + 74} {ry + 24} H{rx + rw - 20}" stroke="{BP_INK}" '
+             f'stroke-width="1" stroke-dasharray="5 4" fill="none"/>')
+    o.append(_bplbl(rx + rw - 22, ry + 38, "CABLE RUN", anchor="end", size=9))
+    o.append(_bptag(rx + rw - 18, ry + 15, 2))
+    # the rack and cases, against the side wall
+    o.append(f'<rect x="{rx + 6}" y="{ry + 20}" width="52" height="150" {st}/>')
+    for gy in range(ry + 34, ry + 166, 16):
+        o.append(f'<line x1="{rx + 14}" y1="{gy}" x2="{rx + 50}" y2="{gy}" stroke="{BP_INK}" stroke-width="1"/>')
+    o.append(_bplbl(rx + 32, ry + 188, "RACK", size=9))
+    o.append(_bptag(rx + 22, ry + 196, 3))
+    # backline and kit, stage plot positions
+    o.append(f'<g {st}><rect x="{rx + 80}" y="{ry + 44}" width="56" height="22"/>'
+             f'<rect x="{rx + 380}" y="{ry + 44}" width="56" height="22"/></g>')
+    o.append(_bplbl(rx + 108, ry + 82, "BASS AMP", size=9))
+    o.append(_bplbl(rx + 408, ry + 82, "GTR AMP", size=9))
+    o.append(_bptag(rx + 140, ry + 47, 1))
+    o.append(f'<g {st}><circle cx="{rx + 250}" cy="{ry + 74}" r="16"/>'
+             f'<circle cx="{rx + 228}" cy="{ry + 56}" r="9"/>'
+             f'<circle cx="{rx + 252}" cy="{ry + 48}" r="8"/>'
+             f'<circle cx="{rx + 276}" cy="{ry + 62}" r="10"/></g>')
+    o.append(_bplbl(rx + 250, ry + 108, "DRUMS", size=9))
+    o.append(f'<g {st}><rect x="{rx + 86}" y="{ry + 104}" width="84" height="20"/></g>')
+    o.append(_bplbl(rx + 128, ry + 140, "KEYS", size=9))
+    # mics downstage and the PA either side, facing the seats
+    for mx in (rx + 190, rx + 250, rx + 310):
+        o.append(f'<g {st}><circle cx="{mx}" cy="{ry + 152}" r="6"/>'
+                 f'<path d="M{mx} {ry + 158} v10 M{mx - 8} {ry + 168} h16"/></g>')
+    o.append(_bplbl(rx + 250, ry + 186, "MICS", size=9))
+    o.append(_bptag(rx + 322, ry + 143, 6))
+    for sx in (rx + 76, rx + 418):
+        o.append(f'<rect x="{sx}" y="{ry + 150}" width="26" height="22" {st}/>')
+    o.append(_bplbl(rx + 444, ry + 190, "PA", size=9, anchor="end"))
+    o.append(_bptag(rx + 448, ry + 152, 1))
+    # the walkway nothing crosses, then the seats
+    o.append(f'<rect x="{rx + 66}" y="{ry + 200}" width="{rw - 72}" height="22" fill="none" '
+             f'stroke="{BP_INK}" stroke-width="1" stroke-dasharray="3 3"/>')
+    o.append(_bplbl(rx + 66 + (rw - 72) / 2, ry + 215, "WALKWAY · KEEP CLEAR", size=9))
+    for i in range(9):
+        o.append(f'<rect x="{rx + 90 + i * 40}" y="{ry + 236}" width="22" height="16" {st}/>')
+    o.append(_bplbl(rx + 66 + (rw - 72) / 2, ry + 266, "SEATS", size=9))
+    # the two orders
+    lx = 570
+    o.append(_bplbl(lx, 96, "SET UP", anchor="start", size=10))
+    o.append(_bplbl(lx, 244, "PACK DOWN", anchor="start", size=10))
+    for top, items in ((104, SET_UP), (252, PACK_DOWN)):
+        for i, item in enumerate(items):
+            yy = top + i * 19 + 12
+            o.append(_bptext(lx, yy, str(i + 1), size=11, bold=True))
+            o.append(_bptext(lx + 18, yy, item, size=11))
+    return "".join(o)
+
+
 BP_DRAW = {
     "12-bar-progression": (bp_progression, BPW, BPH),
     "piano-voicings": (bp_voicings, BPW, BPH),
     "drum-pattern": (bp_drum_pattern, BPW, BPH),
     "walking-bass-rules": (bp_walking_bass, BPW2, BPH2),
+    "role-cards": (bp_role_cards, BPW3, BPH3),
+    "warm-up-card": (bp_warm_up, BPW4, BPH4),
+    "set-up-and-pack-down": (bp_set_up, BPW5, BPH5),
 }
 
 BP_ALT = {
@@ -644,6 +834,28 @@ BP_ALT = {
         "progression's first chord change, F7 to B flat 7: F, A, C, A into B "
         "flat, D, F, D, landing on the root at the change and approaching it "
         "by semitone the note before."),
+    "role-cards": ("The class loop in C, one chord a bar: C, G, A minor and F, "
+        "numbered I, V, vi and IV, with a repeat sign. Under it four role cards. "
+        "Melody: voices and keys right hand, sing E, D, C, C on oo, one long note a "
+        "bar, listen to the harmony. Harmony: guitars and keys, C, G, A minor, F, "
+        "four strums a bar, guitar plays F major 7, listen to the bass. Bass: bass "
+        "guitar and keys left hand, roots C, G, A, F on every beat, listen to the kick "
+        "drum. Groove: drums, shakers and body percussion, kick on 1 and 3, snare on "
+        "2 and 4, eight hi-hats a bar, listen to the bass."),
+    "warm-up-card": ("A five-minute warm-up in six steps: stand with feet apart, "
+        "knees soft and shoulders down; breathe in for 4 and hiss out for 8, three "
+        "times; lip trill or ng siren low to high and back; hum 5 4 3 2 1 then sing "
+        "mah, starting a bit higher each time; shake out hands, stretch fingers and "
+        "circle wrists; play your part slowly, then at tempo."),
+    "set-up-and-pack-down": ("A plan of the band corner: power boards and a cable "
+        "run along the back wall, the rack on the side wall, bass amp, drums and "
+        "guitar amp across the back, keys at the side, three mics at the front with "
+        "a PA speaker either side, then a walkway to keep clear and the seats. Set "
+        "up: amps and PA in place, off and at zero; cables along the back wall; "
+        "instruments out and cases to the rack; plug in, switch on, then volume up; "
+        "tune; mics on stands and PA up last. Pack down: PA and amp volumes to zero; "
+        "switch off, then unplug; coil cables over-under; instruments back in the "
+        "rack; stands folded and mics away; chairs back and power boards off."),
 }
 
 

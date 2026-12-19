@@ -1,6 +1,6 @@
 # Design: Year 9 Music 2027
 
-**This site is on the shared music shell**, since 19 October 2026. Every page, the 123 lessons, the four term hubs, the home page and the four blueprint sheets, is built by `shell.py` and styled by `assets/shell.css`. The look belongs to the shell, not to this repo, and is the same across the music sites apart from one accent per year group. Year 9's is green (`#1F7A3A`), set by `data-year="9"`.
+**This site is on the shared music shell**, since 19 October 2026. Every page, the 123 lessons, the four term hubs, the home page and the seven blueprint sheets, is built by `shell.py` and styled by `assets/shell.css`. The look belongs to the shell, not to this repo, and is the same across the music sites apart from one accent per year group. Year 9's is green (`#1F7A3A`), set by `data-year="9"`.
 
 So this file says where the look lives, how this site's data reaches the shell, and what is still Year 9's own: mainly the drawings in `plots.py` and the three read blocks. `DESIGN-NOTES.md` records the decisions made while moving the site across.
 
@@ -34,7 +34,7 @@ The data did not move. `data/course/` is read exactly as before and `build.py` h
 | `body.worked` (3) | Worked example, full form, titled "Two takes", with Year 9's labels "The one that works" and "The one that doesn't" |
 | `enduring` | Worth keeping, the closing card |
 
-Under the lesson, standalone only: the term folded shut as "This term", then the blueprint links on Term 2.
+Under the lesson, standalone only: the term folded shut as "This term", then the blueprint links on Terms 1 and 2.
 
 ### Term hubs (4)
 
@@ -44,9 +44,9 @@ Head card ("Term n · Unit n of 4"), the "Up to here" card (on a term that is no
 
 Head card, then "Up to here" with the current lesson's lead and an "All 30 lessons" button, then the four units as `card_grid` cards on the ground, in teaching order, the live one open. Each says "Now", "Taught" or "Ahead" in words.
 
-### Blueprint sheets (4, Term 2)
+### Blueprint sheets (3 in Term 1, 4 in Term 2)
 
-At `term2/blueprint/{slug}/`: a head card, "The sheet" (the drawing), "How it works" (the sheet's `deck` and `rules`), and previous and next between sheets. The term fold and the blueprint links sit under it, as on a lesson. A blueprint has no week, no content code and no intention, so it has none of those cards.
+At `term1/blueprint/{slug}/` and `term2/blueprint/{slug}/`: a head card, "The sheet" (the drawing), "How it works" (the sheet's `deck` and `rules`), and previous and next between sheets. The term fold and the blueprint links sit under it, as on a lesson. A blueprint has no week, no content code and no intention, so it has none of those cards.
 
 ## What is still this site's own
 
@@ -61,6 +61,7 @@ Year 9 is the year the scaffold starts coming away, and the drawings are why: a 
 | 3 Sounds of Australia | Listening set-up, the equilateral triangle | Hub |
 | 4 Level Up | Cue sheet, timecode across the top, stems down the side | Hub |
 | Any lesson with `plot: "band"` | The stage plot reduced (`small_stage()`) | Lesson side card |
+| Term 1 blueprints | Role cards with the class loop in C, warm-up card, set-up and pack-down map (`blueprint(slug)`) | Blueprint sheet |
 | Term 2 blueprints | Progression, voicings, drum pattern, walking bass (`blueprint(slug)`) | Blueprint sheet |
 
 Rules for them:

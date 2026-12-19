@@ -386,6 +386,7 @@ def assert_worked_complete(terms):
 def main():
     global TERMS
     site = load("site.json")
+    S.set_base(site["base"])  # for [label](/path/) links written in the data
     course = load("course", "course.json")
     TERMS = [load("course", t, "term.json") for t in course["terms"]]
     assert_no_doubled_work(TERMS)

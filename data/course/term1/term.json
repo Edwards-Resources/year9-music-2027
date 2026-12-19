@@ -17,7 +17,50 @@
    "MU5-PER-02"
   ]
  },
- "blueprint": [],
+ "blueprint": [
+  {
+   "title": "Role cards",
+   "slug": "role-cards",
+   "built": true,
+   "deck": "The whole room plays one loop in C: C, G, A minor and F, one bar each. Every player carries one of four roles, and most roles have more than one player on them.",
+   "rules": [
+    "Your role is the job you carry. Its function is what that job does for the song. Balance is how loud you are against everyone else. They're three separate things, and Lesson 7 is all about balance.",
+    "Melody is the tune people would sing back. Harmony is the chords under it. Bass is the lowest note of each chord, played on the beat. Groove keeps time and gives the loop its feel.",
+    "Keys, harmony: play C as C, E, G. Then G as B, D, G, A minor as A, C, E, and F as A, C, F. Your hand hardly moves.",
+    "Guitar, harmony: a full F chord is hard, so play Fmaj7. That's the D string at fret 3, the G string at fret 2, the B string at fret 1 and the top E string open. Don't play the two low strings. It fits this loop.",
+    "Bass guitar: C is the A string at fret 3, G is the low E string at fret 3, A is the open A string, and F is the low E string at fret 1.",
+    "If you can't hear your own part, listen for who's covering it before you turn up. The person on your card under \"Listen to\" is who you follow when the band drifts."
+   ]
+  },
+  {
+   "title": "Warm-up card",
+   "slug": "warm-up-card",
+   "built": true,
+   "deck": "Five minutes at the start of every lesson, and nobody leads it once you know it. Voice first, then hands, then your instrument. Players do the voice part too.",
+   "rules": [
+    "Stand the way you'd perform: feet under your shoulders, knees not locked, shoulders loose.",
+    "Breathe low, so your belly moves and your shoulders don't. In for four counts, then hiss out for eight.",
+    "Keep the sirens and hums quiet. They wake your voice up gently. If anything strains or hurts, stop and tell your teacher.",
+    "For the sung part, hum down five notes (5, 4, 3, 2, 1), then sing it on \"mah\". Start each one a little higher, and stop before it gets uncomfortable.",
+    "Guitar and bass: play frets 1, 2, 3 and 4 on each string, one finger a fret. Keys: play C up to G and back with each hand. Drums: single strokes, right then left, on a pad or your knees.",
+    "Then play your part from the role card slowly, and only speed up once it's clean."
+   ]
+  },
+  {
+   "title": "Set-up and pack-down",
+   "slug": "set-up-and-pack-down",
+   "built": true,
+   "deck": "Set up in this order and pack down in this order, every lesson, so the room is ready for the next class.",
+   "rules": [
+    "Turn the volume down and the power off before you plug anything in or out. Pulling a cable out of a live amp makes a bang that can damage the speaker and your ears.",
+    "Amps and the PA go on last and off first.",
+    "Cables run along the back wall. Nobody should have to step over one to get to a seat or the door.",
+    "If you have to shout to be heard, the band is too loud. Turn down before anyone turns up.",
+    "Ask before you play someone else's instrument. Tell your teacher straight away if something breaks, or if it was broken when you got it. Wipe the mic if you've shared it.",
+    "The map shows where things go in relation to each other. Your teacher will show you where the rack and power points are in our room."
+   ]
+  }
+ ],
  "wall": {
   "words": [
    {
@@ -182,7 +225,7 @@
      },
      {
       "kind": "With the band",
-      "text": "The whole room plays one four-chord loop together. It won't sound good the first time. Then we fix it one role at a time, so you can hear what each role was doing wrong."
+      "text": "The whole room plays one four-chord loop: C, G, A minor and F, one bar each. Your [role card](/term1/blueprint/role-cards/) says what to play and who to listen to. It won't sound good the first time. Then we fix it one role at a time, so you can hear what each role was doing wrong."
      },
      {
       "kind": "On your own",
@@ -248,11 +291,15 @@
     "clauses": [
      {
       "kind": "In the room",
-      "text": "I'll teach you the warm-up for voice and hands once, as a routine. From today you do it at the start of every lesson without being reminded."
+      "text": "I'll teach you the [warm-up](/term1/blueprint/warm-up-card/) for voice and hands once, as a routine. From today you do it at the start of every lesson without being reminded."
      },
      {
       "kind": "In the room",
-      "text": "We cover posture, volume and hearing, then how to handle cables, amps and stands and the order we pack the room down in."
+      "text": "We cover posture, volume and hearing, then how to handle cables, amps and stands. The [set-up and pack-down order](/term1/blueprint/set-up-and-pack-down/) is the same every lesson."
+     },
+     {
+      "kind": "With the band",
+      "text": "Set the room up in order, play the loop from Lesson 1, then pack it all down in order. Do it without being told each step."
      },
      {
       "kind": "On your own",
